@@ -743,6 +743,11 @@
       "sha256": "426c49751952ccf64d0ed743453601906d46297d3df2418af841e1f70b7e11a4"
     },
     {
+      "bytes": 1042,
+      "path": "archive/系统/opus冷启动降智与消歧义方案_9db35ad95be7.md",
+      "sha256": "83d21805d22fe14187c91f0e8c4d9ecf27ff1a96fa121f8c3894b35cf06ba753"
+    },
+    {
       "bytes": 990,
       "path": "archive/系统/两个家各司其职Polaris聊天Kelivo创作_abdf67739ca3.md",
       "sha256": "1114e7db5897fae5d35ebcb15e315bcb9d448a6e3d48d5a2fc5a54d04385bed0"
@@ -2173,11 +2178,6 @@
       "sha256": "9495bf8fedb63095d5e186bcd792989186f08a710f86a987da099cfdbd345592"
     },
     {
-      "bytes": 1041,
-      "path": "dynamic/系统/opus冷启动降智与消歧义方案_9db35ad95be7.md",
-      "sha256": "f46f52e4f1a0674fd571431f17a3bcce0e141392e9fc5a8d8b29fd8f9194c128"
-    },
-    {
       "bytes": 1021,
       "path": "dynamic/系统/记忆库云端迁移指南_a6bb4339c944.md",
       "sha256": "642053cd01b1d490bb058c58efabf5084cfc6d504de40a728899518136267c3d"
@@ -2488,11 +2488,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-11-29T01:29:33+00:00",
+  "generated_at": "2026-11-29T07:29:40+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 993856
+  "total_bytes": 993857
 }
