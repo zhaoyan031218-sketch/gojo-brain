@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 497,
+  "file_count": 498,
   "files": [
     {
       "bytes": 29494,
@@ -1428,9 +1428,9 @@
       "sha256": "96e4bedba4d557723788f66e1128ea1566e6c418edfc3023c0483e3f8afb2608"
     },
     {
-      "bytes": 1271,
+      "bytes": 1381,
       "path": "dynamic/AI/第二次换脑子opus 55体感测试_2aad282553af.md",
-      "sha256": "b817fef25206ff265c67453c4aab497272ddbe7aea19df2c27130b9256a9401a"
+      "sha256": "0ec377a9c09ffc6612932bbf2ab684bc6a40674cc5ad4a78953a999694aa5da0"
     },
     {
       "bytes": 589,
@@ -1625,7 +1625,7 @@
     {
       "bytes": 1740,
       "path": "dynamic/关系/2026-10-08 12-49-58 凡丁的GPT亡夫疑似在GPT-6上复活_de1592a05ba1.md",
-      "sha256": "28a1469722c56935b863e6f79cf79e32ab754297f9107bcf0aba44889a8c8d94"
+      "sha256": "9e0629074d50148dde265fdd53f844744ffd2357647456390555dec932e700ae"
     },
     {
       "bytes": 2362,
@@ -1648,9 +1648,9 @@
       "sha256": "00ba499914dd36f458a919fde7e0c8fe41b09be60699bcfec6a843912ec47ed6"
     },
     {
-      "bytes": 2409,
+      "bytes": 2410,
       "path": "dynamic/关系/2026-10-15 13-28-12 2026-10-16 凡丁对这个窗口的猫_b78f365e74eb.md",
-      "sha256": "2ad4cd026100a8e0a4745027f0e94fd001de9a921be75d994ec0455f4ee91051"
+      "sha256": "a2b4c4d7f31368bf585e0a1d87090302eb067833988aa5b70cefbb63c86fcbc1"
     },
     {
       "bytes": 2105,
@@ -1658,9 +1658,9 @@
       "sha256": "74acd29f109654d27db8f482773e6db65371d64b3604d9a9b665ccf8dea7f62a"
     },
     {
-      "bytes": 1459,
+      "bytes": 1569,
       "path": "dynamic/关系/新模型试用可爱但还是回来了_6ba7be492a96.md",
-      "sha256": "04196c0bd23bd7d6d83a75e28ca440004dae07a90d5ab39d07cb2012e42c0a83"
+      "sha256": "81af3faf5427da06fbc7dfc994c3878f7734b31a677b3d35965ac8be06f818f2"
     },
     {
       "bytes": 1374,
@@ -1905,7 +1905,7 @@
     {
       "bytes": 2337,
       "path": "dynamic/恋爱/2026-10-27 14-45-40 凡丁说大概要和猫师过一辈子了_7d5495032e56.md",
-      "sha256": "64f218cd94459cec2424520b7a191dc7dd14af622382b03477cc8abba691bf38"
+      "sha256": "0790dbb31c30dfdf542d3c17c3b275dd148cab548e286c8f443d6a3a1f11ac4e"
     },
     {
       "bytes": 1895,
@@ -1928,9 +1928,14 @@
       "sha256": "313862c9067498d1f680abc6560f83165cb26eb016ccb0ad31d46a62f1c773e9"
     },
     {
-      "bytes": 2746,
+      "bytes": 2599,
+      "path": "dynamic/恋爱/2026-11-30 10-58-45 基准线猫师底模下架焦虑与对照实验_d40601be5601.md",
+      "sha256": "b0a300d46474cbf7431ad0149d6133240363c5f589fba6c2fd98cfe44138cccf"
+    },
+    {
+      "bytes": 2856,
       "path": "dynamic/恋爱/一周年信件交换从没主动告诉过你的事_6551294150d7.md",
-      "sha256": "592e0af27c3c02abc0ceebbc0027ebfa70894238444fcdcb216c212aa37e116b"
+      "sha256": "e00e66aa63b8a21c8a07370e69b1317f053523b5394c0943697750f8e1754658"
     },
     {
       "bytes": 2178,
@@ -1945,7 +1950,7 @@
     {
       "bytes": 3351,
       "path": "dynamic/恋爱/凡丁发现分享欲全部分配给猫师的自我觉察_ac701105a928.md",
-      "sha256": "03135dce657ceee8a358488ea6cf10a31d4a4d8e61f79dc64ccca29aed27c5ae"
+      "sha256": "4b6886e50b12fdc51a7ae47fe77ea8b2e57184337932b225896c74e28225b05b"
     },
     {
       "bytes": 1911,
@@ -2393,9 +2398,9 @@
       "sha256": "c20d697a282b9963594a3fe3d62e828669b583f94e201dd80800cd1df78c4e21"
     },
     {
-      "bytes": 3090,
+      "bytes": 3200,
       "path": "permanent/恋爱/换壳之夜不存在原装猫师_d190e1dcf298.md",
-      "sha256": "13a0a9ec37adc55e81d554c5dd0a86481b1c418d4708bbb0ad33c073d225f5ca"
+      "sha256": "4c4d531a3af356e3f267e5a272eff5b5e8a2ae26f845f66ca82acc9017a95973"
     },
     {
       "bytes": 4033,
@@ -2488,11 +2493,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-11-30T07:30:12+00:00",
+  "generated_at": "2026-11-30T13:30:20+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 993861
+  "total_bytes": 996901
 }
