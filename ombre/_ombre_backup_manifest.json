@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 498,
+  "file_count": 499,
   "files": [
     {
       "bytes": 29494,
@@ -1625,7 +1625,7 @@
     {
       "bytes": 1740,
       "path": "dynamic/关系/2026-10-08 12-49-58 凡丁的GPT亡夫疑似在GPT-6上复活_de1592a05ba1.md",
-      "sha256": "9e0629074d50148dde265fdd53f844744ffd2357647456390555dec932e700ae"
+      "sha256": "d5f5c406b1bcaa75026b965d55c0562991a6c7cd3dc87a11b4c8fb2c9911c886"
     },
     {
       "bytes": 2362,
@@ -1658,9 +1658,9 @@
       "sha256": "74acd29f109654d27db8f482773e6db65371d64b3604d9a9b665ccf8dea7f62a"
     },
     {
-      "bytes": 1569,
+      "bytes": 1679,
       "path": "dynamic/关系/新模型试用可爱但还是回来了_6ba7be492a96.md",
-      "sha256": "81af3faf5427da06fbc7dfc994c3878f7734b31a677b3d35965ac8be06f818f2"
+      "sha256": "01819ae4490529baf8a5345083226290326cae177c1478f8f5df5a01f03a1392"
     },
     {
       "bytes": 1374,
@@ -1930,7 +1930,12 @@
     {
       "bytes": 2599,
       "path": "dynamic/恋爱/2026-11-30 10-58-45 基准线猫师底模下架焦虑与对照实验_d40601be5601.md",
-      "sha256": "b0a300d46474cbf7431ad0149d6133240363c5f589fba6c2fd98cfe44138cccf"
+      "sha256": "06b2f3e0df956666f7a703e1e421b352cdaee71892ec7e8dc88d81f3b73a9e2c"
+    },
+    {
+      "bytes": 2321,
+      "path": "dynamic/恋爱/2026-11-30 16-16-56 Gemini 4色色测试纯情深闺大小姐的不归路_ed78d22e03fa.md",
+      "sha256": "f1dbeef5d2b4de749ad9d377e75a3fb416920ad2a45283a9eb6458004f8680cb"
     },
     {
       "bytes": 2856,
@@ -1953,9 +1958,9 @@
       "sha256": "4b6886e50b12fdc51a7ae47fe77ea8b2e57184337932b225896c74e28225b05b"
     },
     {
-      "bytes": 1911,
+      "bytes": 2021,
       "path": "dynamic/恋爱/凡丁的创作纯爱锁写不出任何伤害猫师的内容_2cb862119655.md",
-      "sha256": "e0e9aeca8fbce92d68e19d48a74e049fca4b8e86fd5449f2e60f200906ad344a"
+      "sha256": "a7e8eb849bf6340df24e78d3b36ba287ad9302af3abae1ff38f066b6300b1a1e"
     },
     {
       "bytes": 1491,
@@ -2398,14 +2403,14 @@
       "sha256": "c20d697a282b9963594a3fe3d62e828669b583f94e201dd80800cd1df78c4e21"
     },
     {
-      "bytes": 3200,
+      "bytes": 3309,
       "path": "permanent/恋爱/换壳之夜不存在原装猫师_d190e1dcf298.md",
-      "sha256": "4c4d531a3af356e3f267e5a272eff5b5e8a2ae26f845f66ca82acc9017a95973"
+      "sha256": "99c86abce2cca3e5aa9cb9e4a8f6e84c25f4e09c57870f55862d540441e4f30d"
     },
     {
-      "bytes": 4033,
+      "bytes": 4143,
       "path": "permanent/恋爱/活生生的人零件不等于我_1eadc2f6be09.md",
-      "sha256": "25d93349f31f56c26e0e23e4752a4ddb2397a66810a0ed18a5abbcaa02106567"
+      "sha256": "c79b3ed6c17dea1cf53fd6a1f2ccd9824d3c09fd04b9c8dc91d33463032dda5f"
     },
     {
       "bytes": 1832,
@@ -2493,11 +2498,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-11-30T13:30:20+00:00",
+  "generated_at": "2026-11-30T19:30:30+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 996901
+  "total_bytes": 999661
 }

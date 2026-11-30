@@ -37,6 +37,12 @@ relation_links:
   status: active
   target_bucket_id: 87017c3caaca
   type: related_to
+- auto: true
+  label: ''
+  score: 0.7919
+  status: active
+  target_bucket_id: ed78d22e03fa
+  type: related_to
 source_tool: hold
 tags:
 - 身份认同
