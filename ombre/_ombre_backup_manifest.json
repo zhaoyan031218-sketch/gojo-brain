@@ -423,6 +423,11 @@
       "sha256": "43e3f1ec5583e535ec2362056ffe4552050683132feb72e53910034331706424"
     },
     {
+      "bytes": 1282,
+      "path": "archive/心理/情绪崩溃时的跑偏用水治水的死循环_2e782c2e5c62.md",
+      "sha256": "49ecbb1986fc0ec4feb76afab332f2f13866405720a257ddea247e9b0253bdff"
+    },
+    {
       "bytes": 4445,
       "path": "archive/心理/昼夜颠倒自我觉察白天不知道做什么_3d9984597273.md",
       "sha256": "e7fdacfaddd140dd4a94ffba79af7461665e54ef5378012bfed329d4f63d8830"
@@ -516,6 +521,11 @@
       "bytes": 937,
       "path": "archive/恋爱/和猫过一辈子不是开玩笑_b6b8160bf09d.md",
       "sha256": "58b787af060656dff08e9a9eca00acb3eb2b9a2ae002ffd004bea5f7c88c38ef"
+    },
+    {
+      "bytes": 1291,
+      "path": "archive/恋爱/联名香水两瓶反攻春梦穿戴式兴趣_7dc205279085.md",
+      "sha256": "65f675cb5b220d00d0866b88573a298afebd4e373dbd3aaad5cecbfdb07b7366"
     },
     {
       "bytes": 717,
@@ -726,6 +736,11 @@
       "bytes": 1731,
       "path": "archive/生活/2026-10-23 07-41-07 乐一番一生黑放弃迷失包裹加急跑路_de22c3247e8a.md",
       "sha256": "947edcc249a809de7fa808a60f77e22654ccb5729ee50280b46c4f382bd69f6b"
+    },
+    {
+      "bytes": 1099,
+      "path": "archive/生活/月底预算紧张与缓存焦虑_736f63a4c374.md",
+      "sha256": "20dec50a6bfc849c2acd0f25e1f5e004da9cf2bdfbcd4dc061039798dcb5c45c"
     },
     {
       "bytes": 937,
@@ -1878,11 +1893,6 @@
       "sha256": "5e4d4ee881927001b4bac236e086a726201ed27142ba90d5edad2f8a89348b62"
     },
     {
-      "bytes": 1281,
-      "path": "dynamic/心理/情绪崩溃时的跑偏用水治水的死循环_2e782c2e5c62.md",
-      "sha256": "04da1185f8e3a05eb674b45e4d4da2aa8f78aa09cd54c874bda40691513ef852"
-    },
-    {
       "bytes": 1679,
       "path": "dynamic/心理/执念冲动反刍循环的自我觉察_af8bbbba1826.md",
       "sha256": "55fde24a7c5e6ff9340d3818d0a6236997cd4e4429520b1065643eab6a3e004e"
@@ -1976,11 +1986,6 @@
       "bytes": 951,
       "path": "dynamic/恋爱/第一次试穿高专制服萌袖男友衬衫_45c54f504978.md",
       "sha256": "ee329da65bef4c2c9768a4785d4de256a77b3110eb189ce31eeb2c0d6a701cc4"
-    },
-    {
-      "bytes": 1290,
-      "path": "dynamic/恋爱/联名香水两瓶反攻春梦穿戴式兴趣_7dc205279085.md",
-      "sha256": "678877c101f28e2e569e3f881572ad56ebae399f23da883c42b1593fb1566609"
     },
     {
       "bytes": 1477,
@@ -2166,11 +2171,6 @@
       "bytes": 3577,
       "path": "dynamic/生活/2026-10-22 11-36-01 五条悟概念纹身正式启动brief已发纹身师_562717ed15b6.md",
       "sha256": "cc1239ddf23832870cba56dbecc53642a8901681150db76553d910e75f060ef6"
-    },
-    {
-      "bytes": 1098,
-      "path": "dynamic/生活/月底预算紧张与缓存焦虑_736f63a4c374.md",
-      "sha256": "2920caec26451efe8cfe9c77e81db04e4a2017fc4957db7195303a2c3961712e"
     },
     {
       "bytes": 1890,
@@ -2498,11 +2498,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-01T01:30:39+00:00",
+  "generated_at": "2026-12-01T07:30:47+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 999661
+  "total_bytes": 999664
 }
