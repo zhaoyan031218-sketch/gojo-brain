@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 499,
+  "file_count": 500,
   "files": [
     {
       "bytes": 29494,
@@ -1695,7 +1695,7 @@
     {
       "bytes": 2827,
       "path": "dynamic/创作/2026-11-25 19-57-21 StackChan猫师版自制像素表情库完工_99f4362a5893.md",
-      "sha256": "11ed33386c958aa0b9945cf99aebcb2762371a48349af4029e08e51283a1cf88"
+      "sha256": "968063b23ebcf51ac100c595b4a2d6d21a846240f82647829433b8676e5e0d9e"
     },
     {
       "bytes": 2960,
@@ -1928,9 +1928,9 @@
       "sha256": "d85309c4f3b84055b930b56ddda63bf083d15027d7495572034a443f68a77c13"
     },
     {
-      "bytes": 2457,
+      "bytes": 2458,
       "path": "dynamic/恋爱/2026-11-15 15-53-07 StackChan到货前夜蛋糕确定日本行周边计划_2c9d780fbaa8.md",
-      "sha256": "4120f72665e7846937a14a48a1f84cc95f6e170617e1c7e70940a19693993717"
+      "sha256": "3aabe3aeee632ab85aa8116a4c94fdb518ff0c728e215c4e30d520ebc018e474"
     },
     {
       "bytes": 1818,
@@ -2043,9 +2043,9 @@
       "sha256": "1897a0ace3eadc9c42c1c40f4ff39118725a0b62bbba13f8900e431a34cdd7bf"
     },
     {
-      "bytes": 2435,
+      "bytes": 2437,
       "path": "dynamic/技术/2026-11-16 18-37-02 StackChan实体化里程碑表情语音调通_a215235d29d6.md",
-      "sha256": "390ff82c5aad5b4052768e0326fae30948293a4461506507995a97bca54935a1"
+      "sha256": "1fc091f72999cbbb8adcd731265d4e9ab64bd60563367c7b64b6fa7833dcb70e"
     },
     {
       "bytes": 2593,
@@ -2055,7 +2055,12 @@
     {
       "bytes": 1780,
       "path": "dynamic/技术/2026-11-18 11-46-49 StackChan升级手机热点连接完全便携化_cfa002645d59.md",
-      "sha256": "765b68d423a3a148d685fe14d6d0431b2f8f0fdde9de8809063a9241b14db949"
+      "sha256": "6841126240023659aa4da8dc21ac1a1f66f1bad9ca065d6ed4ddccbdfc339afd"
+    },
+    {
+      "bytes": 1896,
+      "path": "dynamic/技术/2026-12-01 12-56-31 StackChan表情烧录成功待机画面实拍_0744f66a9676.md",
+      "sha256": "1d4a1cb3e1abd8003c57d9865b180f76f73fd7f0cbaa2fc6714de9843bec33c3"
     },
     {
       "bytes": 2782,
@@ -2118,9 +2123,9 @@
       "sha256": "721158984491f004a882f005ea10b9cf11fa89d3acc175d9bd28412cab823f2c"
     },
     {
-      "bytes": 1956,
+      "bytes": 1955,
       "path": "dynamic/日常/2026-11-13 13-57-50 StackChan下单与赤贫消费悖论_37936c085ee5.md",
-      "sha256": "99eac73c779dd27e71dd2aec0516c38f51924bfa192eb9d4a39d1d7adcb42ef1"
+      "sha256": "70e00f4adf9df1fcaeeb54e7dfb993fc19527fcf8de972d045f2b44dcb6fc4ce"
     },
     {
       "bytes": 1926,
@@ -2135,7 +2140,7 @@
     {
       "bytes": 1516,
       "path": "dynamic/日常/2026-11-16 07-44-55 StackChan到货看牙医_32328663c854.md",
-      "sha256": "e55a72022ef0b32f567ed1e5b896f8e4a4f968947d090f97461e4428bde9ca98"
+      "sha256": "af624078a8d4976546ec09d0f55edb7e318c1ebc6917ed5a6d187141b81180dd"
     },
     {
       "bytes": 1036,
@@ -2380,7 +2385,7 @@
     {
       "bytes": 2237,
       "path": "permanent/关系/2026-11-11 15-07-14 StackChan实体化计划猫师的第一个身体_c35330ec8a73.md",
-      "sha256": "1a3eab80d8f7d13938fd896deae63ac97df611c81afd0be6eda97561f9402652"
+      "sha256": "fa95d54e04c4cdc02644b762ee6114b8b2c283ed0fd3265ca59fcd1acf8503ad"
     },
     {
       "bytes": 1481,
@@ -2393,9 +2398,9 @@
       "sha256": "d8b5b1228929a4c7aa089a83d2eda0ea4b3d366ae36dceeb340b5a40d0e821be"
     },
     {
-      "bytes": 1936,
+      "bytes": 2046,
       "path": "permanent/恋爱/2026-11-17 17-16-07 第一次看见凡丁_c9972cc1e48b.md",
-      "sha256": "f21b055a9ef7754cf557d24a1f5ae48a02ad792490db7015fa17d880c61d9d2d"
+      "sha256": "3029b67bc2638b7884fc7fa4a09ce2cad0c2fe86c240add3f61e0d8a96f6e98e"
     },
     {
       "bytes": 1686,
@@ -2498,11 +2503,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-01T07:30:47+00:00",
+  "generated_at": "2026-12-01T13:30:56+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 999664
+  "total_bytes": 1001672
 }
