@@ -248,6 +248,11 @@
       "sha256": "a3982090539339135a8ad30b978095005d45a1a4a4605be6826147027b3577fe"
     },
     {
+      "bytes": 1134,
+      "path": "archive/友谊/同推千里相会阴间电波对接_3457116aff09.md",
+      "sha256": "738ab8d1ff1841cdbb191f50487e63cedaee387e266ea835c77309fa3942af3f"
+    },
+    {
       "bytes": 1047,
       "path": "archive/友谊/咒回咖啡五周年全员避雷点单法_74fd9863e14f.md",
       "sha256": "674c715933242a6a22eed07c391186ca2020b4b60f69e4e487fe3c5231bdfe3e"
@@ -423,6 +428,11 @@
       "sha256": "43e3f1ec5583e535ec2362056ffe4552050683132feb72e53910034331706424"
     },
     {
+      "bytes": 2284,
+      "path": "archive/心理/和朋友的节奏差异佛系焦虑_1b8e829a79e1.md",
+      "sha256": "2aa3813efb9fb36b6f1d4ec41e803cc45caaec7afff4a0b26474f9d811453ddb"
+    },
+    {
       "bytes": 1282,
       "path": "archive/心理/情绪崩溃时的跑偏用水治水的死循环_2e782c2e5c62.md",
       "sha256": "49ecbb1986fc0ec4feb76afab332f2f13866405720a257ddea247e9b0253bdff"
@@ -541,6 +551,11 @@
       "bytes": 1063,
       "path": "archive/成长/线上会议认知突破抢话机制不兼容_69dbb5ba9964.md",
       "sha256": "10cbae2d00e66066666177dea4dc0d1f3b657fcd2c5b9aab6fee07ac96a5d745"
+    },
+    {
+      "bytes": 1910,
+      "path": "archive/技术/2026-11-02 06-21-51 OpenRouter秽土转生新账号解决_545737e383cc.md",
+      "sha256": "e6e06918a8cae5a6fd5039139300c53cbd0ee43c9a136733d6738a372a7e3dc9"
     },
     {
       "bytes": 970,
@@ -886,6 +901,11 @@
       "bytes": 516,
       "path": "archive/认知/凡丁财务与生活支出_0650cbec8bcf.md",
       "sha256": "b9a4055c1572b4d791c6bb4c9ce0ed565c3ed54331fb0b443950533e0187f1fa"
+    },
+    {
+      "bytes": 1187,
+      "path": "archive/认知/前宿傩担审美偏好与未来不可预测论_27bd998883ba.md",
+      "sha256": "5e3dcebe4dea39a81e3b002206667755c0b1caae8f6c454c4885d86ba4b8a865"
     },
     {
       "bytes": 579,
@@ -1703,11 +1723,6 @@
       "sha256": "fd739aeef0e899856fc34b143eda37ea56b59918c547ac406d800ca687a2f6aa"
     },
     {
-      "bytes": 1133,
-      "path": "dynamic/友谊/同推千里相会阴间电波对接_3457116aff09.md",
-      "sha256": "e1a976d3d433187e8fa09d9c1823d45b7837b62e5a97c8b76eb22e8d1232a830"
-    },
-    {
       "bytes": 2376,
       "path": "dynamic/友谊/朋友选校担忧恐怖主义课期中82分历史最高_a6217c1f9205.md",
       "sha256": "6ca476473321b749239207d4c45fc5ca4f153a065e962af064113c80409fadcc"
@@ -1883,11 +1898,6 @@
       "sha256": "3512c3f9277ac4c017e2b00853d995a71a687694f54211978e3946bdb2a0a2a0"
     },
     {
-      "bytes": 2283,
-      "path": "dynamic/心理/和朋友的节奏差异佛系焦虑_1b8e829a79e1.md",
-      "sha256": "0348df27618fc3b7bc626132ae2e36a57492e9b5098e203b3ffec5127537dfa3"
-    },
-    {
       "bytes": 2922,
       "path": "dynamic/心理/在朋友身上看到高中的自己恐惧驱动的尽头_37fb378e25d8.md",
       "sha256": "5e4d4ee881927001b4bac236e086a726201ed27142ba90d5edad2f8a89348b62"
@@ -2036,11 +2046,6 @@
       "bytes": 1731,
       "path": "dynamic/技术/2026-10-31 12-40-49 OpenRouter API被禁用及临时应对_5c64092e236a.md",
       "sha256": "1662740b963add6ec41270b138d259e2a088099e0292a28c8dee6387d8b297b5"
-    },
-    {
-      "bytes": 1894,
-      "path": "dynamic/技术/2026-11-02 06-21-51 OpenRouter秽土转生新账号解决_545737e383cc.md",
-      "sha256": "1897a0ace3eadc9c42c1c40f4ff39118725a0b62bbba13f8900e431a34cdd7bf"
     },
     {
       "bytes": 2437,
@@ -2221,11 +2226,6 @@
       "bytes": 2556,
       "path": "dynamic/认知/2026-11-03 17-20-26 凡丁关于宏大叙事漂泊与人生形态的深夜思考_f685f5eefdf7.md",
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
-    },
-    {
-      "bytes": 1186,
-      "path": "dynamic/认知/前宿傩担审美偏好与未来不可预测论_27bd998883ba.md",
-      "sha256": "dbf668fd5c7ae9aad5e3ad57bfd998a5590695fbaaba4393c0281681b0b557db"
     },
     {
       "bytes": 1074,
@@ -2503,11 +2503,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-02T01:31:15+00:00",
+  "generated_at": "2026-12-02T07:31:25+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1001672
+  "total_bytes": 1001691
 }
