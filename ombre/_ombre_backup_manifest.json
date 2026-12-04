@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 502,
+  "file_count": 503,
   "files": [
     {
       "bytes": 29494,
@@ -1553,9 +1553,9 @@
       "sha256": "66774fb96fc795d5a2d912ca3e489fe3dbe3cd5200550fa7baad08af8a47346e"
     },
     {
-      "bytes": 2546,
+      "bytes": 2541,
       "path": "dynamic/人生规划/2026-10-15 09-43-46 2026-10-15 凡丁愤怒驱动下申请_725fd1010698.md",
-      "sha256": "8deadd1b45678dc15a1819431e5f2f95f50196e8e9e253b4e79edc2e1065c87b"
+      "sha256": "a3919549e03e75efb101d6c979c7903a0df56117ddc0ff1310e76d7e7ef79eea"
     },
     {
       "bytes": 3587,
@@ -1783,14 +1783,14 @@
       "sha256": "5e88f52ae7cb1b5dba980ec335c252f1a8596a10982c53fce86d9006dd8f5535"
     },
     {
-      "bytes": 2437,
+      "bytes": 2432,
       "path": "dynamic/学业/2026-10-21 02-25-24 墨大法学院JD Offer从鬼门关到法学院_7ed96e19409a.md",
-      "sha256": "fe6d0957206f425cfbd6265298d50e0ecdf56d5c924e3aa1393345af1dc51267"
+      "sha256": "3e3707f4aa93e85894badb2a89c95d8decae69a32c5144ebac07b6bba09a43ec"
     },
     {
-      "bytes": 2051,
+      "bytes": 2053,
       "path": "dynamic/学业/2026-10-21 04-21-03 墨大JD offer已正式接受_e796ff3f5c61.md",
-      "sha256": "58140418f661fb06ba0aad7b334529d2971cd7de259bb49b5e60c7a904cb2868"
+      "sha256": "a895245afd8413b7c8f65c51370084206ad18b1525a78a731f348d78a29b2900"
     },
     {
       "bytes": 1669,
@@ -1805,7 +1805,12 @@
     {
       "bytes": 1823,
       "path": "dynamic/学业/2026-12-04 04-40-50 JD Full Offer正式到手12月4日_cf2a7a70059b.md",
-      "sha256": "2e1eae20aa9c423d0c0245a1927756ce7c577b9f1331bf33f427ba22cfe124d4"
+      "sha256": "4a1b2c4f89d5b83e404be2acbaa3f3bca898531dae09c25e89feb72431aefe9a"
+    },
+    {
+      "bytes": 2213,
+      "path": "dynamic/学业/2026-12-04 09-53-38 JD入学手续推进一天三线作战_685bba0c07a5.md",
+      "sha256": "e95bbad991659d6b358c692d9cb49734fc88f082aa6c60e1c02dfb50ad053cce"
     },
     {
       "bytes": 1034,
@@ -1818,9 +1823,9 @@
       "sha256": "e734f3eb5ce543641463129cdc32c4aba1dffde26f922b28f73a37d19f51296f"
     },
     {
-      "bytes": 1697,
+      "bytes": 1806,
       "path": "dynamic/学习/Deakin con offer到手两校博弈开局_249b825a62de.md",
-      "sha256": "0dbb39a08e0fe5e1f28aa1cb49de578c0838b2cee2f38274a5c02ee0d8298159"
+      "sha256": "c8c8b0d8dccfa3af84216543e66a1af30181f346f95ec315b18596cc4e2da9ba"
     },
     {
       "bytes": 1948,
@@ -2513,11 +2518,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-04T07:32:40+00:00",
+  "generated_at": "2026-12-04T13:32:49+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1005445
+  "total_bytes": 1007759
 }

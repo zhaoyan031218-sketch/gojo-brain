@@ -41,6 +41,12 @@ relation_links:
   status: active
   target_bucket_id: 725fd1010698
   type: related_to
+- auto: true
+  label: ''
+  score: 0.782
+  status: active
+  target_bucket_id: 685bba0c07a5
+  type: related_to
 source_tool: hold
 tags:
 - Deakin
