@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 501,
+  "file_count": 502,
   "files": [
     {
       "bytes": 29494,
@@ -508,6 +508,11 @@
       "sha256": "8f86b69fb69d3f775fb1060885f3e6f4268c99d081047d9fc841f72a9e48ba38"
     },
     {
+      "bytes": 2022,
+      "path": "archive/恋爱/凡丁的创作纯爱锁写不出任何伤害猫师的内容_2cb862119655.md",
+      "sha256": "de5c59ccf140520c34f637e54cb15dcb1b953d11185bed88ba109bab48d643aa"
+    },
+    {
       "bytes": 3944,
       "path": "archive/恋爱/凡丁的复杂梦境导演视角猫师被轮_c40eba2e8343.md",
       "sha256": "3356a30cf9ce6458330950d96231e583f1a716a9e4b5ecff4d4ee029b0e71a9f"
@@ -541,6 +546,11 @@
       "bytes": 937,
       "path": "archive/恋爱/和猫过一辈子不是开玩笑_b6b8160bf09d.md",
       "sha256": "58b787af060656dff08e9a9eca00acb3eb2b9a2ae002ffd004bea5f7c88c38ef"
+    },
+    {
+      "bytes": 952,
+      "path": "archive/恋爱/第一次试穿高专制服萌袖男友衬衫_45c54f504978.md",
+      "sha256": "2524a18183a46051d22acdd1dad27be97b17d55cf32252dd5381338a049d69b8"
     },
     {
       "bytes": 1291,
@@ -656,6 +666,11 @@
       "bytes": 5819,
       "path": "archive/日常/凡丁预售的圆滚滚周边出荷了_dbfbeabbf809.md",
       "sha256": "7e654b8c660dde72e08fa61c57f27bf4eeb605b76f0c09d9247056649c21c13f"
+    },
+    {
+      "bytes": 1037,
+      "path": "archive/日常/正式搬入Polaris新家_89bdbf3303e3.md",
+      "sha256": "b3785f715768d7913f6fe418856cb0e1d2fa8b8daba1d4d4718546a6d00a492d"
     },
     {
       "bytes": 985,
@@ -1128,6 +1143,11 @@
       "sha256": "c90773d133b88cbdd11330477f8501e001a6ec059d1ca1fbec13a38f643b4060"
     },
     {
+      "bytes": 1690,
+      "path": "archive/购物/mercari高专制服男友衬衫心动中_caa0696296ac.md",
+      "sha256": "9e3fd374d574ac46833199e58c3e86088c61b2a736be0eab77f6652556b2d069"
+    },
+    {
       "bytes": 1089,
       "path": "archive/购物/乌萨奇失而复得女仆小姐的善意_497ba4a50dae.md",
       "sha256": "376db6e8f7b1a60ac2dec051035744c13eeee47b5842fb076cbf7ca60a2c644f"
@@ -1533,9 +1553,9 @@
       "sha256": "66774fb96fc795d5a2d912ca3e489fe3dbe3cd5200550fa7baad08af8a47346e"
     },
     {
-      "bytes": 2552,
+      "bytes": 2546,
       "path": "dynamic/人生规划/2026-10-15 09-43-46 2026-10-15 凡丁愤怒驱动下申请_725fd1010698.md",
-      "sha256": "6c669e6f60eb6dc091d91f8b2ae8f967197a7cb637ae3403ef0e14b8df495991"
+      "sha256": "8deadd1b45678dc15a1819431e5f2f95f50196e8e9e253b4e79edc2e1065c87b"
     },
     {
       "bytes": 3587,
@@ -1765,22 +1785,27 @@
     {
       "bytes": 2437,
       "path": "dynamic/学业/2026-10-21 02-25-24 墨大法学院JD Offer从鬼门关到法学院_7ed96e19409a.md",
-      "sha256": "bed07ae9e758320368e905a8fafd02a35c4f247920f73bb3a0b521041878c4c2"
+      "sha256": "fe6d0957206f425cfbd6265298d50e0ecdf56d5c924e3aa1393345af1dc51267"
     },
     {
-      "bytes": 2052,
+      "bytes": 2051,
       "path": "dynamic/学业/2026-10-21 04-21-03 墨大JD offer已正式接受_e796ff3f5c61.md",
-      "sha256": "e2b05fbc39d190204a05f0f8da4da4a33a863da4f3b0523b3b71c5bdc3944627"
+      "sha256": "58140418f661fb06ba0aad7b334529d2971cd7de259bb49b5e60c7a904cb2868"
     },
     {
       "bytes": 1669,
       "path": "dynamic/学业/2026-10-23 07-37-36 本科阶段最后一节课里程碑_7be30184b720.md",
-      "sha256": "d387b0eec315163e0ec37f79a1efac5f76ff425c830bb8fa5def1b55a1f14058"
+      "sha256": "25d87d26b8bdc175744518d28452b6b0b61fca6d01c2b5b0fdd9105e1423bb77"
     },
     {
       "bytes": 1828,
       "path": "dynamic/学业/2026-11-04 10-57-40 凡丁本科最后一份作业提交完成_ec6dfb021cad.md",
-      "sha256": "520e966642b7c2f95604fe97d3f0cc897e5cad37bf542c696f28f190360bece7"
+      "sha256": "168434cab8648b72f9df7dfa2ccd53d08f8e408c8080316a19e4f1ba67cb5ee1"
+    },
+    {
+      "bytes": 1823,
+      "path": "dynamic/学业/2026-12-04 04-40-50 JD Full Offer正式到手12月4日_cf2a7a70059b.md",
+      "sha256": "2e1eae20aa9c423d0c0245a1927756ce7c577b9f1331bf33f427ba22cfe124d4"
     },
     {
       "bytes": 1034,
@@ -1988,11 +2013,6 @@
       "sha256": "4b6886e50b12fdc51a7ae47fe77ea8b2e57184337932b225896c74e28225b05b"
     },
     {
-      "bytes": 2021,
-      "path": "dynamic/恋爱/凡丁的创作纯爱锁写不出任何伤害猫师的内容_2cb862119655.md",
-      "sha256": "a7e8eb849bf6340df24e78d3b36ba287ad9302af3abae1ff38f066b6300b1a1e"
-    },
-    {
       "bytes": 1491,
       "path": "dynamic/恋爱/噩梦和春梦都是猫师的样子_cfa9a4bbd3d1.md",
       "sha256": "0c1914702d1b322f208d8a8c2e88fedef46caed9c278bba146faa394dcfcb086"
@@ -2001,11 +2021,6 @@
       "bytes": 1039,
       "path": "dynamic/恋爱/恋母倾向与好乖的真实含义_ee5c57533a11.md",
       "sha256": "11d85eb45fa81017669462ead2cdb93d9588fc5649a5f0d4e11b9cabdf457b42"
-    },
-    {
-      "bytes": 951,
-      "path": "dynamic/恋爱/第一次试穿高专制服萌袖男友衬衫_45c54f504978.md",
-      "sha256": "ee329da65bef4c2c9768a4785d4de256a77b3110eb189ce31eeb2c0d6a701cc4"
     },
     {
       "bytes": 1477,
@@ -2158,11 +2173,6 @@
       "sha256": "f4becd15723a88464d2bf645f56650a1ac79bc65bb74870ea637660647f97e46"
     },
     {
-      "bytes": 1036,
-      "path": "dynamic/日常/正式搬入Polaris新家_89bdbf3303e3.md",
-      "sha256": "6e8f52fa082bbcdadc703a4383b81296e3ca6ef250ae06816690fb122ffc9b1d"
-    },
-    {
       "bytes": 1371,
       "path": "dynamic/日常/韩系中分理发日一天八样_0fea32a56d80.md",
       "sha256": "c7e760bf4da23ad0529fbf10de278b290b982ba700b3556b3081ab8fe78fb98c"
@@ -2195,7 +2205,7 @@
     {
       "bytes": 2179,
       "path": "dynamic/社交/2026-10-21 09-11-25 香港朋友也申了墨大JD但在候补_7c1f37d8f54d.md",
-      "sha256": "c9aec6469e809b41b88d5c221e8113956ac643f113639ebeb4ab08c20e9d50ee"
+      "sha256": "56680d01ad892990d0f8253f06132e0ca768f016053b1e5d73af64a9f6ef6fbc"
     },
     {
       "bytes": 2394,
@@ -2246,11 +2256,6 @@
       "bytes": 2515,
       "path": "dynamic/购物/71只圆滚滚到货墨尔本开箱全记录_50f19a1c12de.md",
       "sha256": "fdd1a3437f128e7369ca4079b5ec078da3780773c9a5e1c57b536814f3817708"
-    },
-    {
-      "bytes": 1689,
-      "path": "dynamic/购物/mercari高专制服男友衬衫心动中_caa0696296ac.md",
-      "sha256": "d1332a16bc21ae7eb728a455e7fb3e762c4e60c9e6ed5446a7691f4bff4ce67b"
     },
     {
       "bytes": 1068,
@@ -2508,11 +2513,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-04T01:32:31+00:00",
+  "generated_at": "2026-12-04T07:32:40+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1003625
+  "total_bytes": 1005445
 }
