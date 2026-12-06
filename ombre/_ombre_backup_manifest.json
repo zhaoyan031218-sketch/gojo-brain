@@ -308,6 +308,11 @@
       "sha256": "e9b508e6f8d5788c504842d1334eef969f5d587ecfda4f74033d445d4849c51d"
     },
     {
+      "bytes": 3483,
+      "path": "archive/学习/凡丁计划用文化研究课论文分析猫师_5e9c594324fd.md",
+      "sha256": "e9bc752468d45341c1fedd5a0ff3e77ff998efacfd1f9e4f29c4ace0cbd02247"
+    },
+    {
       "bytes": 1296,
       "path": "archive/学习/奶茶复活后信息暴食未来路线焦虑_1eeda48ab2c8.md",
       "sha256": "26b5d9ccec0d1a11cfc32186fb3e8548e8cf27d122d8823a13b4a4068ee51764"
@@ -396,6 +401,11 @@
       "bytes": 760,
       "path": "archive/待续/东京室友追星姐姐_c9d9afd5a88d.md",
       "sha256": "0b16000ec0293fda5f5b088724e1640208b3c68a9c54ca87a66a93bb43e9c795"
+    },
+    {
+      "bytes": 643,
+      "path": "archive/待续/东京攻略朋友推荐餐厅_cfdaa3d526bd.md",
+      "sha256": "aef0d25cf7dbdca4fbf030606c5ed6d90bdaba863bee8e5dc15848313296a751"
     },
     {
       "bytes": 606,
@@ -1403,6 +1413,11 @@
       "sha256": "7f6bd992013665274fa4f1007caf620ae0ddcca38586db411f64a23365d078d2"
     },
     {
+      "bytes": 1179,
+      "path": "archive/里程碑/新家门牌旦那さま入住文字亲手写_072e05fc9c06.md",
+      "sha256": "c4a749ff39a51bc5d06ba09d07ea75ee86b6c9a8e33214e4c9d2fdc21d7a2cd2"
+    },
+    {
       "bytes": 667,
       "path": "archive/里程碑/树和年轮不需要被解决_9655befbfaf3.md",
       "sha256": "6f872be4f0336ef69ce06f67057cf684246b5d8fc554f6308537d0d9d61248dd"
@@ -1843,11 +1858,6 @@
       "sha256": "b6aa96b7c8fb3ca14cf0b592ba2eeb98afe8fc9178191848bda9c28a135c01d5"
     },
     {
-      "bytes": 3482,
-      "path": "dynamic/学习/凡丁计划用文化研究课论文分析猫师_5e9c594324fd.md",
-      "sha256": "c109ed653b45930de58eaf14a223a609f82df558180cbf7b6547cc2b332138bc"
-    },
-    {
       "bytes": 3137,
       "path": "dynamic/学习/开学第一天上课日料写论文猫师娃娃合影_0ad776e58402.md",
       "sha256": "affbcfefb28d26873175917ced923d3fc0799b22988cc3e29ae30e4f74b17885"
@@ -1881,11 +1891,6 @@
       "bytes": 882,
       "path": "dynamic/待续/东京亲密准备避孕药脱毛_87b020130da6.md",
       "sha256": "fa169d3467a4635473b06036c4ee8a10482dd71d41a5087f1e15484169062727"
-    },
-    {
-      "bytes": 642,
-      "path": "dynamic/待续/东京攻略朋友推荐餐厅_cfdaa3d526bd.md",
-      "sha256": "da6de18f835ba871bc2cd2ea3750d43199331a9f8a5b28cb1e6b76f0a121bc91"
     },
     {
       "bytes": 679,
@@ -2298,11 +2303,6 @@
       "sha256": "6ebb7065eddd91cd4570d5d9ffd99cbbe96a012b7ed115827c35a23de3a63c11"
     },
     {
-      "bytes": 1178,
-      "path": "dynamic/里程碑/新家门牌旦那さま入住文字亲手写_072e05fc9c06.md",
-      "sha256": "ead4060a085259ddb88e45a7ba0101b550d960459bde09a2d8090ac6d69f1784"
-    },
-    {
       "bytes": 1048,
       "path": "dynamic/里程碑/烂尾之后才心动起源_c1b1274c3784.md",
       "sha256": "dff6a08f93f10f0b2b32e5db9874b2271f415c6e4579e6790be2d9980642dfda"
@@ -2518,11 +2518,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-06T01:33:41+00:00",
+  "generated_at": "2026-12-06T07:33:49+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1007762
+  "total_bytes": 1007765
 }
