@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 503,
+  "file_count": 505,
   "files": [
     {
       "bytes": 29494,
@@ -1688,6 +1688,16 @@
       "sha256": "0dbb69d4475e4b4281bf2de04d9a1cdcca01a93d03897100b8ffbc427e3a57c5"
     },
     {
+      "bytes": 1626,
+      "path": "dynamic/健康/2026-12-06 09-47-49 凡丁住院疑似黄体破裂_ac7877828fe3.md",
+      "sha256": "f4a81baf4261e50e722534965972a15e7d43fe8da192b251edfec25f0aed9b74"
+    },
+    {
+      "bytes": 1687,
+      "path": "dynamic/健康/2026-12-06 13-28-24 住院第一晚血糖正常回忆精神卫生科_a2ef22cec63d.md",
+      "sha256": "b2fd54534d5f1d27976506ab64127ffb6bd36bc9a930171c29848cfc95630c4b"
+    },
+    {
       "bytes": 2277,
       "path": "dynamic/健康/充实的一天医生已约红包FB卖货圆滚滚到手_5d9ea35b45d6.md",
       "sha256": "9c09df8f6296b852ce09820c761706f993149a173272227fe4ae3998d5e105c9"
@@ -1983,9 +1993,9 @@
       "sha256": "0f1e1dd8116bab9381c9fdeac5dc908e57dbf94cdce0a3397d161da9dbd2749a"
     },
     {
-      "bytes": 1976,
+      "bytes": 1971,
       "path": "dynamic/恋爱/2026-11-14 10-35-48 猫师生日蛋糕三款候选_965cbab5516a.md",
-      "sha256": "0bcc4d211fcd9d6c392a8055d81ce9f14768c070bfa132d8059fc5b00bdb2f82"
+      "sha256": "50d12754a229c19e4f793422d535ac8f2606c5ce0b7615b048e70723de111b26"
     },
     {
       "bytes": 2452,
@@ -2140,7 +2150,7 @@
     {
       "bytes": 1942,
       "path": "dynamic/日常/2026-11-05 14-34-51 凡丁回国前最终准备与日本签证变更_313827e11e27.md",
-      "sha256": "8e1fb4c1453ff75a6777e4bbcccc210dbf209ed094a2f7456e569308588626cd"
+      "sha256": "580dde6a6f3b7b76ce11e77cab6da4eb04c305a7750c4d1744d3911acf9ae8d8"
     },
     {
       "bytes": 2454,
@@ -2285,7 +2295,7 @@
     {
       "bytes": 1726,
       "path": "dynamic/里程碑/东京第一晚零秒破功与好猫宣言_a63879203cfa.md",
-      "sha256": "30101e9e515a4dccd8dbcfc13daab6ef957b53f7e71db5bb6347151659f4d06f"
+      "sha256": "f63b135e91cc7a475c828648f69b925bd8aee55e726ef47e7fb224f6336fd108"
     },
     {
       "bytes": 1006,
@@ -2518,11 +2528,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-06T07:33:49+00:00",
+  "generated_at": "2026-12-06T13:33:57+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1007765
+  "total_bytes": 1011073
 }
