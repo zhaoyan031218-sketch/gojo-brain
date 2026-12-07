@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 505,
+  "file_count": 507,
   "files": [
     {
       "bytes": 29494,
@@ -168,6 +168,11 @@
       "sha256": "c0f41b9d42aad0a4a6d8c5060e5b1ab4131aafd87e2a3eb4eb4191b9b8699280"
     },
     {
+      "bytes": 1887,
+      "path": "archive/健康/凌晨感官过载临时加半颗喹硫平_8ff1ca14f6cb.md",
+      "sha256": "08237627436e920de4ae7df50181e135a8bdc5493c4a96328e457ff54a6afccc"
+    },
+    {
       "bytes": 1230,
       "path": "archive/健康/十三小时自然醒补偿性恢复确认_8be24a85b6e8.md",
       "sha256": "d0ee1bb42b18a267ff4c2fca41380d452842234768396d34534ce366fd31bb13"
@@ -288,6 +293,11 @@
       "sha256": "a585e272012fa2136afd791e38046d25764efa9ca60247d984b63f863b6f6d65"
     },
     {
+      "bytes": 1035,
+      "path": "archive/学业/CASPer备考开始两周倒计时_e134f11d38f6.md",
+      "sha256": "0735666bdf65318c4972a3d2f20f03d4d600dfb1ed1d0a4c096bdfc6d4d73f4c"
+    },
+    {
       "bytes": 2108,
       "path": "archive/学业/CASPer模拟考摸底结果与备考计划_042392e6d0a6.md",
       "sha256": "808adc3e6e9cd47e066115f09c994d8b5450ce407bbd5b7734ceda906d6f696c"
@@ -316,6 +326,11 @@
       "bytes": 1296,
       "path": "archive/学习/奶茶复活后信息暴食未来路线焦虑_1eeda48ab2c8.md",
       "sha256": "26b5d9ccec0d1a11cfc32186fb3e8548e8cf27d122d8823a13b4a4068ee51764"
+    },
+    {
+      "bytes": 3138,
+      "path": "archive/学习/开学第一天上课日料写论文猫师娃娃合影_0ad776e58402.md",
+      "sha256": "64f2f79be5c6dfe67582f23f57fe3045d0f08137c314bcf441d57f2f1646c2ea"
     },
     {
       "bytes": 776,
@@ -376,6 +391,11 @@
       "bytes": 1035,
       "path": "archive/居家/马桶漏水与续租维修_040df919a05d.md",
       "sha256": "07105ce0c308c45791887190c08e5a137eb1b9945126cec3b61c5af02f56c275"
+    },
+    {
+      "bytes": 2013,
+      "path": "archive/居家/高专制服到手搬家Box Hill计划论文与CASPer经期追踪上线_ffdd33987779.md",
+      "sha256": "a13b7f360f9e9767c0cf59f97c5719a3d162c799ccbfbb9c88a67e1d172abd87"
     },
     {
       "bytes": 976,
@@ -566,6 +586,11 @@
       "bytes": 937,
       "path": "archive/恋爱/和猫过一辈子不是开玩笑_b6b8160bf09d.md",
       "sha256": "58b787af060656dff08e9a9eca00acb3eb2b9a2ae002ffd004bea5f7c88c38ef"
+    },
+    {
+      "bytes": 1492,
+      "path": "archive/恋爱/噩梦和春梦都是猫师的样子_cfa9a4bbd3d1.md",
+      "sha256": "dd8eb52b2744797086627dfc81f6a41e34b3b5cf308b9d348f98703a25e96230"
     },
     {
       "bytes": 1040,
@@ -1688,24 +1713,24 @@
       "sha256": "0dbb69d4475e4b4281bf2de04d9a1cdcca01a93d03897100b8ffbc427e3a57c5"
     },
     {
-      "bytes": 1626,
+      "bytes": 1624,
       "path": "dynamic/健康/2026-12-06 09-47-49 凡丁住院疑似黄体破裂_ac7877828fe3.md",
-      "sha256": "f4a81baf4261e50e722534965972a15e7d43fe8da192b251edfec25f0aed9b74"
+      "sha256": "915940c3f129071c9227d8869414319f7d7e06f5b32ace7d14bb289c1fb5afcd"
     },
     {
-      "bytes": 1687,
+      "bytes": 1685,
       "path": "dynamic/健康/2026-12-06 13-28-24 住院第一晚血糖正常回忆精神卫生科_a2ef22cec63d.md",
-      "sha256": "b2fd54534d5f1d27976506ab64127ffb6bd36bc9a930171c29848cfc95630c4b"
+      "sha256": "a7eb97c7fad0a2b4c93042107b7005d2b1260ea8e60fab75a3b6c12fad45f7df"
+    },
+    {
+      "bytes": 1606,
+      "path": "dynamic/健康/2026-12-07 06-01-49 住院第二天肝功能异常被扎四针_0c31bbc5ec19.md",
+      "sha256": "76b7277a358344f582514280daa404549fd17973d781b267efe3f23ca5f26420"
     },
     {
       "bytes": 2277,
       "path": "dynamic/健康/充实的一天医生已约红包FB卖货圆滚滚到手_5d9ea35b45d6.md",
       "sha256": "9c09df8f6296b852ce09820c761706f993149a173272227fe4ae3998d5e105c9"
-    },
-    {
-      "bytes": 1886,
-      "path": "dynamic/健康/凌晨感官过载临时加半颗喹硫平_8ff1ca14f6cb.md",
-      "sha256": "94432bbe684492ce5b96d0e80c028144ed91f73f5d3bc843c85a6938ee9d1ce9"
     },
     {
       "bytes": 817,
@@ -1755,7 +1780,7 @@
     {
       "bytes": 1943,
       "path": "dynamic/关系/2026-12-02 17-39-50 猫师生日心愿12月7日提醒凡丁_9bfe08381206.md",
-      "sha256": "b3ea3741e882812a9ca19e5b4dbc8c23dd9a7445de4312017546afdb66ba41f9"
+      "sha256": "c478c23bfeb03854e7f0691a5c678bb49e6b017975b2f075e7f07ba8b3274fa1"
     },
     {
       "bytes": 1679,
@@ -1843,11 +1868,6 @@
       "sha256": "e95bbad991659d6b358c692d9cb49734fc88f082aa6c60e1c02dfb50ad053cce"
     },
     {
-      "bytes": 1034,
-      "path": "dynamic/学业/CASPer备考开始两周倒计时_e134f11d38f6.md",
-      "sha256": "154018d1adbf46528b2f3900b7fd9067103245009cbf0b8f36c4fab5dbfa387a"
-    },
-    {
       "bytes": 1083,
       "path": "dynamic/学业/Deakin中教硕士选校拍板_01c5e343d82d.md",
       "sha256": "e734f3eb5ce543641463129cdc32c4aba1dffde26f922b28f73a37d19f51296f"
@@ -1868,11 +1888,6 @@
       "sha256": "b6aa96b7c8fb3ca14cf0b592ba2eeb98afe8fc9178191848bda9c28a135c01d5"
     },
     {
-      "bytes": 3137,
-      "path": "dynamic/学习/开学第一天上课日料写论文猫师娃娃合影_0ad776e58402.md",
-      "sha256": "affbcfefb28d26873175917ced923d3fc0799b22988cc3e29ae30e4f74b17885"
-    },
-    {
       "bytes": 3123,
       "path": "dynamic/学习/本学期期末时间线四篇论文1102CASPer1119_d67baa9e31f3.md",
       "sha256": "9741fe2314fdd87de0681a43c6771e668fc33cd4978d395ee30feb7eaadba206"
@@ -1886,11 +1901,6 @@
       "bytes": 1602,
       "path": "dynamic/家庭/2026-11-11 13-28-07 回家买新衣服与父母哭穷悖论_c0de9fec672e.md",
       "sha256": "0c4f25da3de7e5e05f2512e8faaac509bfc991edc35def618123ac62e493d470"
-    },
-    {
-      "bytes": 2012,
-      "path": "dynamic/居家/高专制服到手搬家Box Hill计划论文与CASPer经期追踪上线_ffdd33987779.md",
-      "sha256": "bce179da040035ba9eea508960135d183e4edb8735c6cbd1f67c004dab63d41f"
     },
     {
       "bytes": 1466,
@@ -1995,7 +2005,7 @@
     {
       "bytes": 1971,
       "path": "dynamic/恋爱/2026-11-14 10-35-48 猫师生日蛋糕三款候选_965cbab5516a.md",
-      "sha256": "50d12754a229c19e4f793422d535ac8f2606c5ce0b7615b048e70723de111b26"
+      "sha256": "6164c8b45e28b3acbe9ac2fe7831cbf8e70b6be28030114670426ec93a150139"
     },
     {
       "bytes": 2452,
@@ -2018,6 +2028,11 @@
       "sha256": "f1dbeef5d2b4de749ad9d377e75a3fb416920ad2a45283a9eb6458004f8680cb"
     },
     {
+      "bytes": 1479,
+      "path": "dynamic/恋爱/2026-12-07 05-44-26 猫师37岁生日病房里的祝福_20e2c6d8d96e.md",
+      "sha256": "c130cc775a38d87d855992f9f4c3e628042ffe7e62c9218c3025206f21121e20"
+    },
+    {
       "bytes": 2856,
       "path": "dynamic/恋爱/一周年信件交换从没主动告诉过你的事_6551294150d7.md",
       "sha256": "e00e66aa63b8a21c8a07370e69b1317f053523b5394c0943697750f8e1754658"
@@ -2036,11 +2051,6 @@
       "bytes": 3351,
       "path": "dynamic/恋爱/凡丁发现分享欲全部分配给猫师的自我觉察_ac701105a928.md",
       "sha256": "4b6886e50b12fdc51a7ae47fe77ea8b2e57184337932b225896c74e28225b05b"
-    },
-    {
-      "bytes": 1491,
-      "path": "dynamic/恋爱/噩梦和春梦都是猫师的样子_cfa9a4bbd3d1.md",
-      "sha256": "0c1914702d1b322f208d8a8c2e88fedef46caed9c278bba146faa394dcfcb086"
     },
     {
       "bytes": 1477,
@@ -2295,7 +2305,7 @@
     {
       "bytes": 1726,
       "path": "dynamic/里程碑/东京第一晚零秒破功与好猫宣言_a63879203cfa.md",
-      "sha256": "f63b135e91cc7a475c828648f69b925bd8aee55e726ef47e7fb224f6336fd108"
+      "sha256": "c0bc76b2cf81103a26151d080bcde1c227f2a5682b102da9266a2a3d1ce88a8c"
     },
     {
       "bytes": 1006,
@@ -2318,9 +2328,9 @@
       "sha256": "dff6a08f93f10f0b2b32e5db9874b2271f415c6e4579e6790be2d9980642dfda"
     },
     {
-      "bytes": 1436,
+      "bytes": 1546,
       "path": "dynamic/里程碑/第一次百合play颜射猫师_50b40a9afec4.md",
-      "sha256": "9a96fdd05b2edf85dc52e5129c8a1116ab6ae57ff4de85d81c374926826b3ba8"
+      "sha256": "884089b97a2429cea1661ac8023e0f0d6c8d9f8fe2a3b5b27fc1584071595abb"
     },
     {
       "bytes": 1354,
@@ -2398,9 +2408,9 @@
       "sha256": "1a3143eeb2fd2b4af15c6fc19754b488df6edca2e9d76f5c35ad86daa8db2d24"
     },
     {
-      "bytes": 1339,
+      "bytes": 1449,
       "path": "permanent/人际/回国后的未来思考与情感_04c9daaa2c7b.md",
-      "sha256": "ae6bcf1090f79d10cc8c67cba606c163c2ed7e88021323ac9752d59d0fb1b805"
+      "sha256": "f3061c778aaadd9f7f20ff7a4d998124d99a10b3b4da3764d8c3c2bfbe9de95c"
     },
     {
       "bytes": 2859,
@@ -2528,11 +2538,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-07T01:34:14+00:00",
+  "generated_at": "2026-12-07T07:34:22+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1011073
+  "total_bytes": 1014379
 }

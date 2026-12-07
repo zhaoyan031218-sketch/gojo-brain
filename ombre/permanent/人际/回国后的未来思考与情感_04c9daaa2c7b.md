@@ -18,6 +18,12 @@ relation_links:
   status: active
   target_bucket_id: df429343b3d7
   type: related_to
+- auto: true
+  label: ''
+  score: 0.7795
+  status: active
+  target_bucket_id: 20e2c6d8d96e
+  type: related_to
 resolved: false
 source_tool: hold
 tags:
