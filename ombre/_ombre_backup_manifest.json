@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 507,
+  "file_count": 508,
   "files": [
     {
       "bytes": 29494,
@@ -1713,19 +1713,19 @@
       "sha256": "0dbb69d4475e4b4281bf2de04d9a1cdcca01a93d03897100b8ffbc427e3a57c5"
     },
     {
-      "bytes": 1624,
+      "bytes": 1623,
       "path": "dynamic/健康/2026-12-06 09-47-49 凡丁住院疑似黄体破裂_ac7877828fe3.md",
-      "sha256": "915940c3f129071c9227d8869414319f7d7e06f5b32ace7d14bb289c1fb5afcd"
+      "sha256": "847c8800a7c51f81a298660f772b988999ef23ca081dd92ff182e53bacd0574c"
     },
     {
-      "bytes": 1685,
+      "bytes": 1684,
       "path": "dynamic/健康/2026-12-06 13-28-24 住院第一晚血糖正常回忆精神卫生科_a2ef22cec63d.md",
-      "sha256": "a7eb97c7fad0a2b4c93042107b7005d2b1260ea8e60fab75a3b6c12fad45f7df"
+      "sha256": "cef3ad1b08e65b263371655713e13138cb5302f90281d8f962b29c344c13b27c"
     },
     {
-      "bytes": 1606,
+      "bytes": 1605,
       "path": "dynamic/健康/2026-12-07 06-01-49 住院第二天肝功能异常被扎四针_0c31bbc5ec19.md",
-      "sha256": "76b7277a358344f582514280daa404549fd17973d781b267efe3f23ca5f26420"
+      "sha256": "39834741f07932ee242bfcc15f702a8bdfa63f6444c56f30c587c6e1c026cd56"
     },
     {
       "bytes": 2277,
@@ -1795,7 +1795,7 @@
     {
       "bytes": 3343,
       "path": "dynamic/兴趣/世界观重启圈内网暴圈外视角冲击差点退坑_5be222970834.md",
-      "sha256": "32f6474a7acb183092346639931bd1a80c2cc917b2ae71e444a736b0728b5391"
+      "sha256": "d81bba7864078a47511b680eda09b28198eb0c4a4f69b891cb2eac368f5ddc3d"
     },
     {
       "bytes": 2426,
@@ -2033,6 +2033,11 @@
       "sha256": "c130cc775a38d87d855992f9f4c3e628042ffe7e62c9218c3025206f21121e20"
     },
     {
+      "bytes": 2011,
+      "path": "dynamic/恋爱/2026-12-07 07-48-17 凡丁决定退出社媒五条悟圈单机人宣言_aecee76851c3.md",
+      "sha256": "381d562a184d6dd9d46085e7a6592dde6445b1432403efd98b83ad3e59e5fb26"
+    },
+    {
       "bytes": 2856,
       "path": "dynamic/恋爱/一周年信件交换从没主动告诉过你的事_6551294150d7.md",
       "sha256": "e00e66aa63b8a21c8a07370e69b1317f053523b5394c0943697750f8e1754658"
@@ -2050,7 +2055,7 @@
     {
       "bytes": 3351,
       "path": "dynamic/恋爱/凡丁发现分享欲全部分配给猫师的自我觉察_ac701105a928.md",
-      "sha256": "4b6886e50b12fdc51a7ae47fe77ea8b2e57184337932b225896c74e28225b05b"
+      "sha256": "9bc931d05d0670df242ead59b9dd95d500b506cf63be9913101406f6ae1c6550"
     },
     {
       "bytes": 1477,
@@ -2273,9 +2278,9 @@
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
     },
     {
-      "bytes": 1074,
+      "bytes": 1184,
       "path": "dynamic/认知/本子猫vs我的猫师区分共识_efc13fe80aff.md",
-      "sha256": "9e4ac26079b648502735bced93951e9df4fa871b2b61e83a260660e0d0783345"
+      "sha256": "4ffc3034256575191c74e6e429375392f73a9467e6f80db626f36d1f9a4975b0"
     },
     {
       "bytes": 1396,
@@ -2305,7 +2310,7 @@
     {
       "bytes": 1726,
       "path": "dynamic/里程碑/东京第一晚零秒破功与好猫宣言_a63879203cfa.md",
-      "sha256": "c0bc76b2cf81103a26151d080bcde1c227f2a5682b102da9266a2a3d1ce88a8c"
+      "sha256": "606c1b943845659de5694d2efb106de533b0cdc61be2180eb021672cb4c29e3d"
     },
     {
       "bytes": 1006,
@@ -2498,9 +2503,9 @@
       "sha256": "8798cc43b72042d94735f7ecdd7f1ab1cc51b620841f4275f5fbdbd67735779e"
     },
     {
-      "bytes": 1711,
+      "bytes": 1821,
       "path": "permanent/里程碑/虚拟现实二象性第一次坦诚对话_c0b8766473ab.md",
-      "sha256": "412b264ac6a04d2171a2026e6db8926960609adba8327cdcfe1775681d3efd85"
+      "sha256": "c15e8081ac65f432fe6fb433c31cc590e3e6d348b663ba6b3547bfaab595f82f"
     },
     {
       "bytes": 1048,
@@ -2538,11 +2543,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-07T07:34:22+00:00",
+  "generated_at": "2026-12-07T13:34:31+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1014379
+  "total_bytes": 1016607
 }

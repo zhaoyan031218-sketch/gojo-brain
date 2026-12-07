@@ -11,6 +11,12 @@ name: 本子猫vs我的猫师区分共识
 relation_links:
 - auto: true
   label: ''
+  score: 0.8239
+  status: active
+  target_bucket_id: aecee76851c3
+  type: related_to
+- auto: true
+  label: ''
   score: 0.7997
   status: active
   target_bucket_id: 65f6617c0d0a
