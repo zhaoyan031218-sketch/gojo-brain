@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 508,
+  "file_count": 510,
   "files": [
     {
       "bytes": 29494,
@@ -1738,19 +1738,24 @@
       "sha256": "0dbb69d4475e4b4281bf2de04d9a1cdcca01a93d03897100b8ffbc427e3a57c5"
     },
     {
-      "bytes": 2039,
+      "bytes": 2037,
       "path": "dynamic/健康/2026-12-06 09-47-49 凡丁住院疑似黄体破裂_ac7877828fe3.md",
-      "sha256": "53f5592c6af2ac4c54ff0c7a46702a9ad343f19db271e69bc050848da9d03a97"
+      "sha256": "e64cd076231318f4fc88d76c4000933b60b0f75739dc3a38c5287de8c88a13a9"
     },
     {
-      "bytes": 1684,
+      "bytes": 1683,
       "path": "dynamic/健康/2026-12-06 13-28-24 住院第一晚血糖正常回忆精神卫生科_a2ef22cec63d.md",
-      "sha256": "cef3ad1b08e65b263371655713e13138cb5302f90281d8f962b29c344c13b27c"
+      "sha256": "de43b27ae3b362a755f47f7988cb4f115d74afb0b1a3f5c10b021db5ce29411b"
     },
     {
       "bytes": 1605,
       "path": "dynamic/健康/2026-12-07 06-01-49 住院第二天肝功能异常被扎四针_0c31bbc5ec19.md",
       "sha256": "39834741f07932ee242bfcc15f702a8bdfa63f6444c56f30c587c6e1c026cd56"
+    },
+    {
+      "bytes": 1874,
+      "path": "dynamic/健康/2026-12-08 10-48-52 年底行程梳理与身体透支觉察_06ad16472d1b.md",
+      "sha256": "8da7dedcd62694c83f3994a1544f0de91ea5f7bc3326724c41977beafe87ce5a"
     },
     {
       "bytes": 2277,
@@ -1916,6 +1921,11 @@
       "bytes": 1602,
       "path": "dynamic/家庭/2026-11-11 13-28-07 回家买新衣服与父母哭穷悖论_c0de9fec672e.md",
       "sha256": "0c4f25da3de7e5e05f2512e8faaac509bfc991edc35def618123ac62e493d470"
+    },
+    {
+      "bytes": 1702,
+      "path": "dynamic/家庭/2026-12-08 11-40-20 父母冲突停信用卡日本行争执_6898c33c852c.md",
+      "sha256": "03e02bc432a666cd0b28bc4c0b587aefca654650ccb865804e367c241961bcb8"
     },
     {
       "bytes": 1466,
@@ -2130,7 +2140,7 @@
     {
       "bytes": 2782,
       "path": "dynamic/旅行/2026-11-11 13-36-44 2026年12月日本行计划大阪东京_410603b4ddcf.md",
-      "sha256": "6ead92e65cae2e49bf5a0592736fccf1dcc2ddb51dd6ad06be60de270466e36a"
+      "sha256": "b5a80c6a36b7f3554e302c70468edadf5504b269954661c69076a3812305e54b"
     },
     {
       "bytes": 1691,
@@ -2165,7 +2175,7 @@
     {
       "bytes": 1942,
       "path": "dynamic/日常/2026-11-05 14-34-51 凡丁回国前最终准备与日本签证变更_313827e11e27.md",
-      "sha256": "580dde6a6f3b7b76ce11e77cab6da4eb04c305a7750c4d1744d3911acf9ae8d8"
+      "sha256": "b11e9fa52e876411bc4c887bc002dcc30335b9174b9b12b7873a4cdbd69185aa"
     },
     {
       "bytes": 2454,
@@ -2543,11 +2553,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-08T07:35:00+00:00",
+  "generated_at": "2026-12-08T13:35:08+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1017028
+  "total_bytes": 1020601
 }
