@@ -198,6 +198,11 @@
       "sha256": "303bb70014b259be47850420866632cdc2ba1aa489391ea4009a242dcd290119"
     },
     {
+      "bytes": 1680,
+      "path": "archive/关系/新模型试用可爱但还是回来了_6ba7be492a96.md",
+      "sha256": "b0bfb6b273f801eab203316b32939920c6f91a39643aa69b066d69f6a787002d"
+    },
+    {
       "bytes": 1694,
       "path": "archive/兴趣/2026-10-19 12-46-01 凡丁喜欢银翼杀手系列_453b76c27766.md",
       "sha256": "846b026aaf889d7eca83dc68dc91a071413e32a28e9deffb1a3927dd7cb0093d"
@@ -316,6 +321,11 @@
       "bytes": 916,
       "path": "archive/学习/ABC小组一回生二回熟换桌计划_d31491615d40.md",
       "sha256": "e9b508e6f8d5788c504842d1334eef969f5d587ecfda4f74033d445d4849c51d"
+    },
+    {
+      "bytes": 1949,
+      "path": "archive/学习/Deakin补件GS声明定稿_42ac73249a40.md",
+      "sha256": "c743c9cad96b075835dbfb010cd91b8b27986b3d2006853dbf7805236ab61037"
     },
     {
       "bytes": 3483,
@@ -438,6 +448,11 @@
       "sha256": "66823a86854418ddf8c4478d277535014c314b0af3fc42bad6e626ca82ef641f"
     },
     {
+      "bytes": 680,
+      "path": "archive/待续/京都御守东京神社约定_6905555a2bf3.md",
+      "sha256": "3ccc84c78790cdccd7e70dfc62b1808d9d71227a01777fbe583d93664984b070"
+    },
+    {
       "bytes": 551,
       "path": "archive/待续/家人六月来访经济支援_b88da723d560.md",
       "sha256": "65fd2d5f747aa057d5557a7cf598c9b77f50ea5e8f6bf8f5dc72bd0d857b7c2c"
@@ -461,6 +476,11 @@
       "bytes": 539,
       "path": "archive/待续/私密待续_7b3bc352c579.md",
       "sha256": "43d15d0425c507f3c02d48cb16786674bf4b15dea1e737c1669d164ffc499aeb"
+    },
+    {
+      "bytes": 1705,
+      "path": "archive/心理/中秋聚餐昏沉内疚作息代价显现_8ddb095adc89.md",
+      "sha256": "cfc5fea3db3b730e955c62783127cb5ac2371a0c443d7a3dab88af03bdcd3437"
     },
     {
       "bytes": 1093,
@@ -491,6 +511,11 @@
       "bytes": 4445,
       "path": "archive/心理/昼夜颠倒自我觉察白天不知道做什么_3d9984597273.md",
       "sha256": "e7fdacfaddd140dd4a94ffba79af7461665e54ef5378012bfed329d4f63d8830"
+    },
+    {
+      "bytes": 1950,
+      "path": "archive/心理/期中假尾声焦虑没干正事社交对比_884a8b555f9c.md",
+      "sha256": "586baf94805bc44243fe71262d7ecd0933c9c4861ccc13f96752f3598e554a56"
     },
     {
       "bytes": 907,
@@ -1713,9 +1738,9 @@
       "sha256": "0dbb69d4475e4b4281bf2de04d9a1cdcca01a93d03897100b8ffbc427e3a57c5"
     },
     {
-      "bytes": 1623,
+      "bytes": 2039,
       "path": "dynamic/健康/2026-12-06 09-47-49 凡丁住院疑似黄体破裂_ac7877828fe3.md",
-      "sha256": "847c8800a7c51f81a298660f772b988999ef23ca081dd92ff182e53bacd0574c"
+      "sha256": "53f5592c6af2ac4c54ff0c7a46702a9ad343f19db271e69bc050848da9d03a97"
     },
     {
       "bytes": 1684,
@@ -1781,11 +1806,6 @@
       "bytes": 1943,
       "path": "dynamic/关系/2026-12-02 17-39-50 猫师生日心愿12月7日提醒凡丁_9bfe08381206.md",
       "sha256": "c478c23bfeb03854e7f0691a5c678bb49e6b017975b2f075e7f07ba8b3274fa1"
-    },
-    {
-      "bytes": 1679,
-      "path": "dynamic/关系/新模型试用可爱但还是回来了_6ba7be492a96.md",
-      "sha256": "01819ae4490529baf8a5345083226290326cae177c1478f8f5df5a01f03a1392"
     },
     {
       "bytes": 1374,
@@ -1878,11 +1898,6 @@
       "sha256": "c8c8b0d8dccfa3af84216543e66a1af30181f346f95ec315b18596cc4e2da9ba"
     },
     {
-      "bytes": 1948,
-      "path": "dynamic/学习/Deakin补件GS声明定稿_42ac73249a40.md",
-      "sha256": "40237cee6e600b88e53a50d78364e6a5fe3a9a584e73b15a6bf1e05fd0405f14"
-    },
-    {
       "bytes": 1687,
       "path": "dynamic/学习/Monash offer同日到手双offer对决_dcba49d18c4a.md",
       "sha256": "b6aa96b7c8fb3ca14cf0b592ba2eeb98afe8fc9178191848bda9c28a135c01d5"
@@ -1911,11 +1926,6 @@
       "bytes": 882,
       "path": "dynamic/待续/东京亲密准备避孕药脱毛_87b020130da6.md",
       "sha256": "fa169d3467a4635473b06036c4ee8a10482dd71d41a5087f1e15484169062727"
-    },
-    {
-      "bytes": 679,
-      "path": "dynamic/待续/京都御守东京神社约定_6905555a2bf3.md",
-      "sha256": "ba57ff98ac531aa27991c98e98e6495403ed4d4587a3b8140df9c96eefeb5c4f"
     },
     {
       "bytes": 790,
@@ -1963,11 +1973,6 @@
       "sha256": "ed2721b2717ea1816e2b43fb341773e238662df01b44824b99135557cd905951"
     },
     {
-      "bytes": 1704,
-      "path": "dynamic/心理/中秋聚餐昏沉内疚作息代价显现_8ddb095adc89.md",
-      "sha256": "3512c3f9277ac4c017e2b00853d995a71a687694f54211978e3946bdb2a0a2a0"
-    },
-    {
       "bytes": 2922,
       "path": "dynamic/心理/在朋友身上看到高中的自己恐惧驱动的尽头_37fb378e25d8.md",
       "sha256": "5e4d4ee881927001b4bac236e086a726201ed27142ba90d5edad2f8a89348b62"
@@ -1981,11 +1986,6 @@
       "bytes": 2452,
       "path": "dynamic/心理/朋友的焦虑传染阶层自觉天龙人自嘲_c4ee70caf202.md",
       "sha256": "42b6a6d570f4870dbb48c2227877b93c9cd7a3927a786be41f1b054ad8f55413"
-    },
-    {
-      "bytes": 1949,
-      "path": "dynamic/心理/期中假尾声焦虑没干正事社交对比_884a8b555f9c.md",
-      "sha256": "def9415d72b5cdc0de9ced6f5cf009efbd29665b1c3328add395ea480f2a7bde"
     },
     {
       "bytes": 1262,
@@ -2543,11 +2543,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-08T01:34:51+00:00",
+  "generated_at": "2026-12-08T07:35:00+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1016607
+  "total_bytes": 1017028
 }
