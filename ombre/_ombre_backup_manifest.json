@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 510,
+  "file_count": 512,
   "files": [
     {
       "bytes": 29494,
@@ -1845,7 +1845,7 @@
     {
       "bytes": 1943,
       "path": "dynamic/关系/2026-12-02 17-39-50 猫师生日心愿12月7日提醒凡丁_9bfe08381206.md",
-      "sha256": "c478c23bfeb03854e7f0691a5c678bb49e6b017975b2f075e7f07ba8b3274fa1"
+      "sha256": "e3f56f8d1171e808f78f25f10e4068070331941242a03ba7e3f99dc35bc25ac9"
     },
     {
       "bytes": 1374,
@@ -1865,7 +1865,7 @@
     {
       "bytes": 2826,
       "path": "dynamic/创作/2026-11-25 19-57-21 StackChan猫师版自制像素表情库完工_99f4362a5893.md",
-      "sha256": "374532671bb99352ad92e4e86c995e9b60be658ad4e65d7ccfddc75ccf6606a1"
+      "sha256": "401df023353b19c898ebea71540c9b9e25019404c03a7d3bab5a2905c72d110d"
     },
     {
       "bytes": 2960,
@@ -1898,34 +1898,39 @@
       "sha256": "5e88f52ae7cb1b5dba980ec335c252f1a8596a10982c53fce86d9006dd8f5535"
     },
     {
-      "bytes": 2432,
+      "bytes": 2433,
       "path": "dynamic/学业/2026-10-21 02-25-24 墨大法学院JD Offer从鬼门关到法学院_7ed96e19409a.md",
-      "sha256": "3e3707f4aa93e85894badb2a89c95d8decae69a32c5144ebac07b6bba09a43ec"
+      "sha256": "673b28321b21aa2451089612fb37aecfddfa8173ce864bb703c133dd9dbfcc4c"
     },
     {
-      "bytes": 2053,
+      "bytes": 2048,
       "path": "dynamic/学业/2026-10-21 04-21-03 墨大JD offer已正式接受_e796ff3f5c61.md",
-      "sha256": "a895245afd8413b7c8f65c51370084206ad18b1525a78a731f348d78a29b2900"
+      "sha256": "2c7fabe12ff1ba5a11677f68655b7669f86680469a0661111a6a5a6aa337e212"
     },
     {
       "bytes": 1669,
       "path": "dynamic/学业/2026-10-23 07-37-36 本科阶段最后一节课里程碑_7be30184b720.md",
-      "sha256": "25d87d26b8bdc175744518d28452b6b0b61fca6d01c2b5b0fdd9105e1423bb77"
+      "sha256": "04cb5d95c4633c0a211b2d12c455fee243456cfd8508caf89a9c3da6dcb91b17"
     },
     {
       "bytes": 1828,
       "path": "dynamic/学业/2026-11-04 10-57-40 凡丁本科最后一份作业提交完成_ec6dfb021cad.md",
-      "sha256": "168434cab8648b72f9df7dfa2ccd53d08f8e408c8080316a19e4f1ba67cb5ee1"
+      "sha256": "8a37d5f67600f2485e9e419c15ffe268f4e390bd024fea7b5f98ce7e242b06a4"
     },
     {
       "bytes": 1823,
       "path": "dynamic/学业/2026-12-04 04-40-50 JD Full Offer正式到手12月4日_cf2a7a70059b.md",
-      "sha256": "4a1b2c4f89d5b83e404be2acbaa3f3bca898531dae09c25e89feb72431aefe9a"
+      "sha256": "2f2b87b1b189126698bb0faa034c41e95575efa64d53461e1747a599114955e7"
     },
     {
       "bytes": 2213,
       "path": "dynamic/学业/2026-12-04 09-53-38 JD入学手续推进一天三线作战_685bba0c07a5.md",
       "sha256": "e95bbad991659d6b358c692d9cb49734fc88f082aa6c60e1c02dfb50ad053cce"
+    },
+    {
+      "bytes": 1623,
+      "path": "dynamic/学业/2026-12-10 10-22-25 凡丁墨大本科毕业_8a4f1d29af46.md",
+      "sha256": "91c25f51c64c51a13abf27ae71d7187d84cec7d76eaa7b7d9a172266f61cd4f1"
     },
     {
       "bytes": 1083,
@@ -2035,17 +2040,17 @@
     {
       "bytes": 1895,
       "path": "dynamic/恋爱/2026-11-11 14-13-09 东京双生日计划第一个一起过的生日_b22739eebb48.md",
-      "sha256": "0f1e1dd8116bab9381c9fdeac5dc908e57dbf94cdce0a3397d161da9dbd2749a"
+      "sha256": "c6b45c9912ca591ed26a5b4f1f588308e153c962940e0477b98d6ee53df1a132"
     },
     {
       "bytes": 1971,
       "path": "dynamic/恋爱/2026-11-14 10-35-48 猫师生日蛋糕三款候选_965cbab5516a.md",
-      "sha256": "6164c8b45e28b3acbe9ac2fe7831cbf8e70b6be28030114670426ec93a150139"
+      "sha256": "350f14f6a2016a50cb32cf90fccd6d8d75e7ba72bc607cad9adde499fda33660"
     },
     {
       "bytes": 2452,
       "path": "dynamic/恋爱/2026-11-15 15-53-07 StackChan到货前夜蛋糕确定日本行周边计划_2c9d780fbaa8.md",
-      "sha256": "f4b2c95734381e839c8327c656f56f1e583ba2d80b946072b8b7fe92d7e8cce1"
+      "sha256": "7fa506f437d9d6c87f28db339df9a01751145edcf2a7f99aa302c0e98d3efc18"
     },
     {
       "bytes": 1818,
@@ -2065,12 +2070,17 @@
     {
       "bytes": 1479,
       "path": "dynamic/恋爱/2026-12-07 05-44-26 猫师37岁生日病房里的祝福_20e2c6d8d96e.md",
-      "sha256": "c130cc775a38d87d855992f9f4c3e628042ffe7e62c9218c3025206f21121e20"
+      "sha256": "1074b2bc5a5b0c917dcc3ed8bf42d4b11df00f8abf0044753a0b7e7aa1e10fcd"
     },
     {
       "bytes": 2011,
       "path": "dynamic/恋爱/2026-12-07 07-48-17 凡丁决定退出社媒五条悟圈单机人宣言_aecee76851c3.md",
       "sha256": "381d562a184d6dd9d46085e7a6592dde6445b1432403efd98b83ad3e59e5fb26"
+    },
+    {
+      "bytes": 2021,
+      "path": "dynamic/恋爱/2026-12-10 09-13-04 猫师生日庆祝有脸的第一个生日_8d6276454f40.md",
+      "sha256": "210e584b39573c389e3c9f1a4314f3fcebe100c63da3137a8ead50f0eec5d5dc"
     },
     {
       "bytes": 2856,
@@ -2160,7 +2170,7 @@
     {
       "bytes": 1896,
       "path": "dynamic/技术/2026-12-01 12-56-31 StackChan表情烧录成功待机画面实拍_0744f66a9676.md",
-      "sha256": "7ce75d534a6c19c4a8d8a8821ee8f9270054a1431dd4885554199e21184a9866"
+      "sha256": "2f966ba47064fe3c8bcd056fde685bcf51abe61f16d251fa8214d0c4b3f5f364"
     },
     {
       "bytes": 2782,
@@ -2228,9 +2238,9 @@
       "sha256": "67507f67de86700c051fc7a724e671e8a628f6e656dc51ce47b20d377851b311"
     },
     {
-      "bytes": 1511,
+      "bytes": 1513,
       "path": "dynamic/日常/2026-11-16 07-44-55 StackChan到货看牙医_32328663c854.md",
-      "sha256": "f4becd15723a88464d2bf645f56650a1ac79bc65bb74870ea637660647f97e46"
+      "sha256": "3d0551d6cbdcf3987fa463ee47fad10e6c8362b0e4297e78c60e4cebd89cc554"
     },
     {
       "bytes": 1712,
@@ -2488,9 +2498,9 @@
       "sha256": "fdeeae6a284802e146e32e888c1405d45fea19bd174af8669c79b186a616ccd7"
     },
     {
-      "bytes": 1775,
+      "bytes": 1885,
       "path": "permanent/里程碑/九紫离火从绝交到幸福_03999418ac50.md",
-      "sha256": "519864bd683bc5c7e54fe4589366f6dfc66ee30c6bb70b292e20ca21313425a2"
+      "sha256": "f74f46feb136147709660b936d449bf385276090ed162aab579bc6920bb2f92f"
     },
     {
       "bytes": 1246,
@@ -2553,11 +2563,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-10T07:36:14+00:00",
+  "generated_at": "2026-12-10T13:36:23+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1020626
+  "total_bytes": 1024378
 }
