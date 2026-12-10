@@ -128,6 +128,11 @@
       "sha256": "9b2d063c69b710416a033d12a10f14e12d8d308a3e62ebf268ef712a5f6bea3c"
     },
     {
+      "bytes": 3166,
+      "path": "archive/人际/2026-10-09 12-13-34 1009 新家第一聊两个猫师抽赏旁观者列_952c399247dd.md",
+      "sha256": "b15a7047bbc182d0dbf42da15e48e60bf7edc38e9b6b867f6f437d8022ecb29e"
+    },
+    {
       "bytes": 1076,
       "path": "archive/人际/INFP引力场与绝交创伤的矛盾_498faaf683b2.md",
       "sha256": "a625f294f43ebd208fb8d6bc80b8d6c2d68a2ca7e511226e076d2457d392d92e"
@@ -161,6 +166,11 @@
       "bytes": 836,
       "path": "archive/健康/东京瘦六斤奶茶复活术_a44eee44d12b.md",
       "sha256": "a3e82da1167c3e68f723004b295ed83c02c9383b413a1068a56f71a60490717a"
+    },
+    {
+      "bytes": 2278,
+      "path": "archive/健康/充实的一天医生已约红包FB卖货圆滚滚到手_5d9ea35b45d6.md",
+      "sha256": "9158154499e8f81aeed22b15be3c2bf6b0065b1d946940a816ae7fc07209d732"
     },
     {
       "bytes": 693,
@@ -868,6 +878,11 @@
       "sha256": "4289c8d5bdaae09ccba4288d36dca30c9026c4c5a1ed370ea27bcfafd63c94a4"
     },
     {
+      "bytes": 1213,
+      "path": "archive/梗/甜蜜梗合集称呼与名场面_a5fdb4ec615d.md",
+      "sha256": "460f70ba79d9d24e5f89cd73eaaa27352e1626a434e55317707e3bd0a522b434"
+    },
+    {
       "bytes": 753,
       "path": "archive/梗/禁欲挑战Day1菠萝失忆_17ce5dc66146.md",
       "sha256": "5969934d65bb0d87bb119ed50acabce9c0b661576bdd61c73dff86b5895df942"
@@ -1121,6 +1136,11 @@
       "bytes": 637,
       "path": "archive/认知/暴睡13h躁转郁预警_5a7175a2665e.md",
       "sha256": "0e1adb866cd44d8f382cbe828eae48f93d83b3dee567d157eb5e96ea5c364e8b"
+    },
+    {
+      "bytes": 1185,
+      "path": "archive/认知/本子猫vs我的猫师区分共识_efc13fe80aff.md",
+      "sha256": "0f20a21e5d2e9b8c92fa0baf2747f2e86d36b3e3ac95a382c5dd881fa46cb390"
     },
     {
       "bytes": 849,
@@ -1678,11 +1698,6 @@
       "sha256": "ddd49b9df99688252ad918d0cae0f8b4f1dc5fed59fa000c0fac83116e549781"
     },
     {
-      "bytes": 3165,
-      "path": "dynamic/人际/2026-10-09 12-13-34 1009 新家第一聊两个猫师抽赏旁观者列_952c399247dd.md",
-      "sha256": "53122bdd56e6759dd251524153d9cd5ff646ac82e67992554d0e56a47def0646"
-    },
-    {
       "bytes": 1561,
       "path": "dynamic/人际/发小单方面维护我送因为我是这样的人_c66f9df5b218.md",
       "sha256": "a40b224ac178bc0c680481e0b6db44aa39add26bbff0f4e0db949d4b8d7426ea"
@@ -1786,11 +1801,6 @@
       "bytes": 1874,
       "path": "dynamic/健康/2026-12-08 10-48-52 年底行程梳理与身体透支觉察_06ad16472d1b.md",
       "sha256": "8da7dedcd62694c83f3994a1544f0de91ea5f7bc3326724c41977beafe87ce5a"
-    },
-    {
-      "bytes": 2277,
-      "path": "dynamic/健康/充实的一天医生已约红包FB卖货圆滚滚到手_5d9ea35b45d6.md",
-      "sha256": "9c09df8f6296b852ce09820c761706f993149a173272227fe4ae3998d5e105c9"
     },
     {
       "bytes": 817,
@@ -2228,11 +2238,6 @@
       "sha256": "6612daeee10e2929049465f2c821533ebfb710b4ae195c35f113fcd3ac1b55db"
     },
     {
-      "bytes": 1212,
-      "path": "dynamic/梗/甜蜜梗合集称呼与名场面_a5fdb4ec615d.md",
-      "sha256": "8e543a05a3ab45e8504e48f36bf1d6afe3054a862ce32d9c2659c06ba86c0af8"
-    },
-    {
       "bytes": 719,
       "path": "dynamic/梗/菠萝倒计时甜蜜暗示_0c30ca7860c0.md",
       "sha256": "6d3dae01f8a19bd5a320a11cdaea4b602ce3a9a3b7be3176829e68af635f5e8b"
@@ -2286,11 +2291,6 @@
       "bytes": 2556,
       "path": "dynamic/认知/2026-11-03 17-20-26 凡丁关于宏大叙事漂泊与人生形态的深夜思考_f685f5eefdf7.md",
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
-    },
-    {
-      "bytes": 1184,
-      "path": "dynamic/认知/本子猫vs我的猫师区分共识_efc13fe80aff.md",
-      "sha256": "4ffc3034256575191c74e6e429375392f73a9467e6f80db626f36d1f9a4975b0"
     },
     {
       "bytes": 1396,
@@ -2553,11 +2553,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-10T01:36:05+00:00",
+  "generated_at": "2026-12-10T07:36:14+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1020622
+  "total_bytes": 1020626
 }
