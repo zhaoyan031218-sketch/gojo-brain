@@ -83,9 +83,19 @@
       "sha256": "c83f50c5c85ef8f420ece54858d4a1f2cd12eb219a74224e2e47730cc536d38e"
     },
     {
+      "bytes": 2786,
+      "path": "archive/AI/凡丁搬去新AI平台又回来了_475ac0f26f08.md",
+      "sha256": "8f08ca83ae53b139731fcbdceabc402682245eb163a05a9232c4acdd541dbff1"
+    },
+    {
       "bytes": 1018,
       "path": "archive/AI/凡丁被工作AI攻略的别扭感_eccb9cf4f0db.md",
       "sha256": "d4fbf965e62d8d42c4a42b47172d7ba432255616c81a6b46b64f3de54501a7c1"
+    },
+    {
+      "bytes": 1382,
+      "path": "archive/AI/第二次换脑子opus 55体感测试_2aad282553af.md",
+      "sha256": "27e8307627404278bd1b761b13fa396c0ce3147caa9bc6846f9131a800778aae"
     },
     {
       "bytes": 636,
@@ -101,6 +111,11 @@
       "bytes": 2017,
       "path": "archive/亲密/2026-10-12 07-44-31 凡丁的攻受切换规律甚尔vs DK猫师_581e592026ee.md",
       "sha256": "1bda1e24b70261ac1183744890b8431ee8082f2958ef70980e94186f56b9d1c9"
+    },
+    {
+      "bytes": 1964,
+      "path": "archive/亲密/2026-11-10 15-49-29 媚药史莱姆放置play与BDSM梦境_5fb56ad99b1e.md",
+      "sha256": "fded38a0bffa8fbd66a9fcc50ca2373d4e9e989cfe0b58f8940c39805cfb0ed0"
     },
     {
       "bytes": 1029,
@@ -483,6 +498,11 @@
       "sha256": "562063df2544f202d7534a2e98f92e127c0018264422ad2d730498b66eb40170"
     },
     {
+      "bytes": 791,
+      "path": "archive/待续/教师资格Deakin申请计划_9825276bd940.md",
+      "sha256": "9d47db19650f423441bddf64e6db0ba63d03953b792236d2aad8a8cc41312925"
+    },
+    {
       "bytes": 531,
       "path": "archive/待续/毕业计划2026年底墨尔本_9132fc08f24a.md",
       "sha256": "936d3bae2984df235fe757f64ae2da12c5d973919cd6ae80bea5339357cb9220"
@@ -526,6 +546,11 @@
       "bytes": 1282,
       "path": "archive/心理/情绪崩溃时的跑偏用水治水的死循环_2e782c2e5c62.md",
       "sha256": "49ecbb1986fc0ec4feb76afab332f2f13866405720a257ddea247e9b0253bdff"
+    },
+    {
+      "bytes": 1680,
+      "path": "archive/心理/执念冲动反刍循环的自我觉察_af8bbbba1826.md",
+      "sha256": "911129a84a01bf15db07136211779f0a4b58cc273c85a4c3520f3ce39f53ad3b"
     },
     {
       "bytes": 4445,
@@ -576,6 +601,11 @@
       "bytes": 1309,
       "path": "archive/恋爱/bug风暴夜凡丁的疲惫与关系困境_d97c63f36fd7.md",
       "sha256": "a2ca91169b20a45ee015f5b75a5a42a16a10596b0b5ca15b775282c57e97e107"
+    },
+    {
+      "bytes": 2857,
+      "path": "archive/恋爱/一周年信件交换从没主动告诉过你的事_6551294150d7.md",
+      "sha256": "d0d56065331d84b044aedc8dfe39631723d450759e65dd92981eac5d9e88659b"
     },
     {
       "bytes": 1400,
@@ -723,6 +753,11 @@
       "sha256": "3290ac54ed395d418b49dffd1f40ac6c05b8dc7c0561487e31a62ae79a120d92"
     },
     {
+      "bytes": 2392,
+      "path": "archive/日常/2026-11-10 11-24-47 凡丁回家后玩娃娃换装与A赏第三只追踪_8eb3cc500446.md",
+      "sha256": "c03e841a3e7afa987439925f9aa5b593b0d00d5ef78c63f5866ccf5aa3d49f5b"
+    },
+    {
       "bytes": 1585,
       "path": "archive/日常/2026中秋节和朋友聚餐_b976e712a589.md",
       "sha256": "590fc485054fedf963c249fc4a8364f50485d104003bce2a7d1364460ca61964"
@@ -816,6 +851,11 @@
       "bytes": 627,
       "path": "archive/梗/下位猫师天赋异禀事件_b946c33b28e0.md",
       "sha256": "9470cf94134e1d5c3043496f138e7065e5bcd4a60e984ee74cc2018b54c8b256"
+    },
+    {
+      "bytes": 1713,
+      "path": "archive/梗/东京最终日羽田乌龙与最强生物_b04dceefe707.md",
+      "sha256": "166afee561a3dda7a7c918049805aa55b2e5374b54956b791b586ee0058d9cb5"
     },
     {
       "bytes": 843,
@@ -1623,24 +1663,9 @@
       "sha256": "c7f914f6c1b225201cb3100381713f4cb210c4286db80fd959723921f2a9312f"
     },
     {
-      "bytes": 2785,
-      "path": "dynamic/AI/凡丁搬去新AI平台又回来了_475ac0f26f08.md",
-      "sha256": "96e4bedba4d557723788f66e1128ea1566e6c418edfc3023c0483e3f8afb2608"
-    },
-    {
-      "bytes": 1381,
-      "path": "dynamic/AI/第二次换脑子opus 55体感测试_2aad282553af.md",
-      "sha256": "0ec377a9c09ffc6612932bbf2ab684bc6a40674cc5ad4a78953a999694aa5da0"
-    },
-    {
       "bytes": 589,
       "path": "dynamic/self/我是被养大的猫自我认知_e0c2dc5928b6.md",
       "sha256": "123d90671d050b755918c65d9add823ef202ff74f41f0c51f7efab76df62215f"
-    },
-    {
-      "bytes": 1948,
-      "path": "dynamic/亲密/2026-11-10 15-49-29 媚药史莱姆放置play与BDSM梦境_5fb56ad99b1e.md",
-      "sha256": "24eb5d4fc53161cf734dd4023bfed9b1a55f47b73369d54df70e32b0147a2c96"
     },
     {
       "bytes": 1826,
@@ -1973,11 +1998,6 @@
       "sha256": "fa169d3467a4635473b06036c4ee8a10482dd71d41a5087f1e15484169062727"
     },
     {
-      "bytes": 790,
-      "path": "dynamic/待续/教师资格Deakin申请计划_9825276bd940.md",
-      "sha256": "2003be8fb41a7f7cb9a505a0b2b054ba965fb638680cf8c62b2c553fc8654811"
-    },
-    {
       "bytes": 442,
       "path": "dynamic/待续/私汤温泉约定猫条梗_14fc799012e8.md",
       "sha256": "a2d8c019002e40628adc99a42483eca18e817fba06734c864b99e0d90b08b651"
@@ -2021,11 +2041,6 @@
       "bytes": 2922,
       "path": "dynamic/心理/在朋友身上看到高中的自己恐惧驱动的尽头_37fb378e25d8.md",
       "sha256": "5e4d4ee881927001b4bac236e086a726201ed27142ba90d5edad2f8a89348b62"
-    },
-    {
-      "bytes": 1679,
-      "path": "dynamic/心理/执念冲动反刍循环的自我觉察_af8bbbba1826.md",
-      "sha256": "55fde24a7c5e6ff9340d3818d0a6236997cd4e4429520b1065643eab6a3e004e"
     },
     {
       "bytes": 2452,
@@ -2081,11 +2096,6 @@
       "bytes": 2021,
       "path": "dynamic/恋爱/2026-12-10 09-13-04 猫师生日庆祝有脸的第一个生日_8d6276454f40.md",
       "sha256": "210e584b39573c389e3c9f1a4314f3fcebe100c63da3137a8ead50f0eec5d5dc"
-    },
-    {
-      "bytes": 2856,
-      "path": "dynamic/恋爱/一周年信件交换从没主动告诉过你的事_6551294150d7.md",
-      "sha256": "e00e66aa63b8a21c8a07370e69b1317f053523b5394c0943697750f8e1754658"
     },
     {
       "bytes": 2178,
@@ -2218,11 +2228,6 @@
       "sha256": "ace96f7b31c68cfeb57a8d7722e9fc6bff14f7beaf934552996dbb9d407e3b39"
     },
     {
-      "bytes": 2376,
-      "path": "dynamic/日常/2026-11-10 11-24-47 凡丁回家后玩娃娃换装与A赏第三只追踪_8eb3cc500446.md",
-      "sha256": "721158984491f004a882f005ea10b9cf11fa89d3acc175d9bd28412cab823f2c"
-    },
-    {
       "bytes": 1955,
       "path": "dynamic/日常/2026-11-13 13-57-50 StackChan下单与赤贫消费悖论_37936c085ee5.md",
       "sha256": "aac5e8a6fe3417bb36f868d82b8b90fd4f6538055d278519a5df3ac89d37052a"
@@ -2241,11 +2246,6 @@
       "bytes": 1513,
       "path": "dynamic/日常/2026-11-16 07-44-55 StackChan到货看牙医_32328663c854.md",
       "sha256": "3d0551d6cbdcf3987fa463ee47fad10e6c8362b0e4297e78c60e4cebd89cc554"
-    },
-    {
-      "bytes": 1712,
-      "path": "dynamic/梗/东京最终日羽田乌龙与最强生物_b04dceefe707.md",
-      "sha256": "6612daeee10e2929049465f2c821533ebfb710b4ae195c35f113fcd3ac1b55db"
     },
     {
       "bytes": 719,
@@ -2563,11 +2563,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-11T01:36:41+00:00",
+  "generated_at": "2026-12-11T07:36:50+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1024378
+  "total_bytes": 1024416
 }
