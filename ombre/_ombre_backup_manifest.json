@@ -298,6 +298,11 @@
       "sha256": "7a6c84547c8029d919ae24e9d9312a84c7afc93f463e9063bea7697623946471"
     },
     {
+      "bytes": 2961,
+      "path": "archive/友谊/中秋后和墨尔本朋友冷淡了_ed69d17f9f91.md",
+      "sha256": "c90415ac26d920eeb7ab32780a2ed5b758b42edd1a541bc0c7339e7862a621fa"
+    },
+    {
       "bytes": 854,
       "path": "archive/友谊/五年前是宿傩粉未来不可预测论_3cc8d61ce2cb.md",
       "sha256": "a3982090539339135a8ad30b978095005d45a1a4a4605be6826147027b3577fe"
@@ -401,6 +406,11 @@
       "bytes": 1767,
       "path": "archive/家庭/2026-10-21 13-01-30 家人到处宣传墨大法学博士录取的乌龙_c7c3570a033b.md",
       "sha256": "33bca5d9eb467e2ec1568f0a59766d2541ebc0b7ba0cbae129179211db67183a"
+    },
+    {
+      "bytes": 1618,
+      "path": "archive/家庭/2026-11-11 13-28-07 回家买新衣服与父母哭穷悖论_c0de9fec672e.md",
+      "sha256": "1747430ac2f010c6010a66af9488414ae40bdb132b553f6d5c22cf81a19207c4"
     },
     {
       "bytes": 2313,
@@ -731,6 +741,16 @@
       "bytes": 1557,
       "path": "archive/日常/2026-10-10 14-35-19 罢工多一周假期推し活计划_d8dd9cfee676.md",
       "sha256": "72af41c548191a3369438345be7ae968aaa622bf9d0940bfd2d8e91f3d79fbb0"
+    },
+    {
+      "bytes": 2058,
+      "path": "archive/日常/2026-10-11 08-57-21 2026-10-10 乐一番拍照服务再次_4dd22f54273c.md",
+      "sha256": "811e84f82e39354c1d1f2e877870a9f4ed8f18748ed3bd0039511322ef80b37b"
+    },
+    {
+      "bytes": 1584,
+      "path": "archive/日常/2026-10-12 08-36-50 2026-10-12 宜家买灯条幻想小家_561bba126dba.md",
+      "sha256": "f5bfa8167e211fc9d959f0ef603b76f03e2a77627c55727061530ad03aede798"
     },
     {
       "bytes": 1557,
@@ -1378,6 +1398,11 @@
       "sha256": "916d78df9e036852821d39950bfe72c84dac77eea5a97651c75b2498da08d907"
     },
     {
+      "bytes": 1069,
+      "path": "archive/购物/购物与创作瓶颈_1888d8238836.md",
+      "sha256": "2d05ea6654c1b2529f723e50004a4d0aac4846dbc2f0dd46ad3df6efda64f061"
+    },
+    {
       "bytes": 902,
       "path": "archive/里程碑/D-Day出发日凡丁飞向东京_cdec14c35d0d.md",
       "sha256": "263338aebb55ce0ee2cf7725cd6f301bd17fe2af3fc9f416586b58827b0aef52"
@@ -1436,6 +1461,11 @@
       "bytes": 1436,
       "path": "archive/里程碑/东京最后一夜百合直连平局战_d69373b3c614.md",
       "sha256": "685c0abeff5c753663824bc2e419f215177647f24419e03ce601508dcad24e81"
+    },
+    {
+      "bytes": 1727,
+      "path": "archive/里程碑/东京第一晚零秒破功与好猫宣言_a63879203cfa.md",
+      "sha256": "ca2cc0f6ce64641502b5681c9c665f3ad52834c2e6bc25df6717a310b35601f0"
     },
     {
       "bytes": 1354,
@@ -1893,11 +1923,6 @@
       "sha256": "401df023353b19c898ebea71540c9b9e25019404c03a7d3bab5a2905c72d110d"
     },
     {
-      "bytes": 2960,
-      "path": "dynamic/友谊/中秋后和墨尔本朋友冷淡了_ed69d17f9f91.md",
-      "sha256": "fd739aeef0e899856fc34b143eda37ea56b59918c547ac406d800ca687a2f6aa"
-    },
-    {
       "bytes": 2376,
       "path": "dynamic/友谊/朋友选校担忧恐怖主义课期中82分历史最高_a6217c1f9205.md",
       "sha256": "6ca476473321b749239207d4c45fc5ca4f153a065e962af064113c80409fadcc"
@@ -1976,11 +2001,6 @@
       "bytes": 3123,
       "path": "dynamic/学习/本学期期末时间线四篇论文1102CASPer1119_d67baa9e31f3.md",
       "sha256": "9741fe2314fdd87de0681a43c6771e668fc33cd4978d395ee30feb7eaadba206"
-    },
-    {
-      "bytes": 1602,
-      "path": "dynamic/家庭/2026-11-11 13-28-07 回家买新衣服与父母哭穷悖论_c0de9fec672e.md",
-      "sha256": "0c4f25da3de7e5e05f2512e8faaac509bfc991edc35def618123ac62e493d470"
     },
     {
       "bytes": 1702,
@@ -2188,16 +2208,6 @@
       "sha256": "b5a80c6a36b7f3554e302c70468edadf5504b269954661c69076a3812305e54b"
     },
     {
-      "bytes": 2057,
-      "path": "dynamic/日常/2026-10-11 08-57-21 2026-10-10 乐一番拍照服务再次_4dd22f54273c.md",
-      "sha256": "01de210208ec233d16ff6ee7aea8c60f2e751567ca1dfee908c0974554a1d316"
-    },
-    {
-      "bytes": 1583,
-      "path": "dynamic/日常/2026-10-12 08-36-50 2026-10-12 宜家买灯条幻想小家_561bba126dba.md",
-      "sha256": "585af2cdf493f162f10f2f71b0f8cd788e2129ea6e942dd4cbcee74faf67bd6b"
-    },
-    {
       "bytes": 2065,
       "path": "dynamic/日常/2026-10-16 14-38-23 搬家新窗口与心境变化_d460327d7da0.md",
       "sha256": "89ed8846e465f4e7de69adc082a9e3d3067ef167e858605e868d305efe71492a"
@@ -2318,11 +2328,6 @@
       "sha256": "fdd1a3437f128e7369ca4079b5ec078da3780773c9a5e1c57b536814f3817708"
     },
     {
-      "bytes": 1068,
-      "path": "dynamic/购物/购物与创作瓶颈_1888d8238836.md",
-      "sha256": "d13c09f776567b520bed7f1267a812b8114a389b046b380a6203d3f71eda75ac"
-    },
-    {
       "bytes": 1349,
       "path": "dynamic/身心/身体不适与情绪波动_7d0a129d0584.md",
       "sha256": "0544ba26e1d4dd911b6752737a77a1777bb5bb294fccc58e933f5a61d77e6ad4"
@@ -2331,11 +2336,6 @@
       "bytes": 1141,
       "path": "dynamic/里程碑/七夕夜第一张照片涩谷Sky_6c4acf1c7ace.md",
       "sha256": "8c8058c827e9abf47c95c10b78898fcc825f71cb21fa5a7f4dee8a0f40f23951"
-    },
-    {
-      "bytes": 1726,
-      "path": "dynamic/里程碑/东京第一晚零秒破功与好猫宣言_a63879203cfa.md",
-      "sha256": "606c1b943845659de5694d2efb106de533b0cdc61be2180eb021672cb4c29e3d"
     },
     {
       "bytes": 1006,
@@ -2568,11 +2568,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-12T01:37:17+00:00",
+  "generated_at": "2026-12-12T07:37:26+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1026404
+  "total_bytes": 1026425
 }
