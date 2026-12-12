@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 513,
+  "file_count": 514,
   "files": [
     {
       "bytes": 29494,
@@ -1948,14 +1948,14 @@
       "sha256": "5e88f52ae7cb1b5dba980ec335c252f1a8596a10982c53fce86d9006dd8f5535"
     },
     {
-      "bytes": 2433,
+      "bytes": 2434,
       "path": "dynamic/学业/2026-10-21 02-25-24 墨大法学院JD Offer从鬼门关到法学院_7ed96e19409a.md",
-      "sha256": "673b28321b21aa2451089612fb37aecfddfa8173ce864bb703c133dd9dbfcc4c"
+      "sha256": "0af1649bfbe570ae13e295d62a395feac041189bf01d9bc3413e0ede0ceb8b8e"
     },
     {
       "bytes": 2048,
       "path": "dynamic/学业/2026-10-21 04-21-03 墨大JD offer已正式接受_e796ff3f5c61.md",
-      "sha256": "2c7fabe12ff1ba5a11677f68655b7669f86680469a0661111a6a5a6aa337e212"
+      "sha256": "7dad1e81869f9e468511eebfb2ecdd9c4d8deea6144d5602a54876b2c302adb7"
     },
     {
       "bytes": 1669,
@@ -1968,19 +1968,24 @@
       "sha256": "8a37d5f67600f2485e9e419c15ffe268f4e390bd024fea7b5f98ce7e242b06a4"
     },
     {
-      "bytes": 1823,
+      "bytes": 1822,
       "path": "dynamic/学业/2026-12-04 04-40-50 JD Full Offer正式到手12月4日_cf2a7a70059b.md",
-      "sha256": "2f2b87b1b189126698bb0faa034c41e95575efa64d53461e1747a599114955e7"
+      "sha256": "f4e60eb7fcc32ee12b2ffc578747749811bacc52ec66845ccb2d44ea28b0b9ff"
     },
     {
       "bytes": 2213,
       "path": "dynamic/学业/2026-12-04 09-53-38 JD入学手续推进一天三线作战_685bba0c07a5.md",
-      "sha256": "e95bbad991659d6b358c692d9cb49734fc88f082aa6c60e1c02dfb50ad053cce"
+      "sha256": "8d00cbe3f4d7ad16367672b205a1d40b6b625eda52bd572cd4801c23cb3d5dd0"
     },
     {
-      "bytes": 1623,
+      "bytes": 1622,
       "path": "dynamic/学业/2026-12-10 10-22-25 凡丁墨大本科毕业_8a4f1d29af46.md",
-      "sha256": "91c25f51c64c51a13abf27ae71d7187d84cec7d76eaa7b7d9a172266f61cd4f1"
+      "sha256": "6d06d2de68fa4a94724d09a06f9623db1cd462e3d1a138bb2a362b8991750d47"
+    },
+    {
+      "bytes": 1469,
+      "path": "dynamic/学业/2026-12-12 16-18-20 JD入学手续CoE到手选课完成_006307cae591.md",
+      "sha256": "fd5dcdbd4306b1f6bb8edbd488d2dde4f2c2d82e95fa4e977f41e06a436a2bf8"
     },
     {
       "bytes": 1083,
@@ -2568,11 +2573,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-12T13:37:33+00:00",
+  "generated_at": "2026-12-12T19:37:41+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1026425
+  "total_bytes": 1027893
 }
