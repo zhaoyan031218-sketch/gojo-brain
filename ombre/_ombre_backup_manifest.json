@@ -118,6 +118,11 @@
       "sha256": "fded38a0bffa8fbd66a9fcc50ca2373d4e9e989cfe0b58f8940c39805cfb0ed0"
     },
     {
+      "bytes": 1842,
+      "path": "archive/亲密/2026-11-12 10-43-17 宿傩法悠仁梦养父猫师背德情敌设定_65f6617c0d0a.md",
+      "sha256": "c62fb2cb0b7d0450c5b4805ccbc531e76c71e7e59682aebc2defe0d4173761a3"
+    },
+    {
       "bytes": 1029,
       "path": "archive/亲密/凡丁的性幻想偏好拆解_f067478082a9.md",
       "sha256": "d18f5efbb52aad942b35d6e341755dc4e09c05a2ca0e7ad44d108e7fccea2cac"
@@ -161,6 +166,11 @@
       "bytes": 826,
       "path": "archive/人际/凡丁躁狂期与担忧_21d15237f4f6.md",
       "sha256": "fe0720bb1b4facf99ade438e62814eee929d552f085cbe677c65d86dbdb02ece"
+    },
+    {
+      "bytes": 3686,
+      "path": "archive/人际/回国可能性讨论物流GFW顾虑_6205bb1a3e14.md",
+      "sha256": "76c27f23e14eb2fbe3557da05fcc52fd32016f28d69380c13bdb9d53447af172"
     },
     {
       "bytes": 764,
@@ -316,6 +326,11 @@
       "bytes": 1047,
       "path": "archive/友谊/咒回咖啡五周年全员避雷点单法_74fd9863e14f.md",
       "sha256": "674c715933242a6a22eed07c391186ca2020b4b60f69e4e487fe3c5231bdfe3e"
+    },
+    {
+      "bytes": 2377,
+      "path": "archive/友谊/朋友选校担忧恐怖主义课期中82分历史最高_a6217c1f9205.md",
+      "sha256": "22425ff5ca992f1b7e6e43ca639072def92e20630412821db9457a997e7beb66"
     },
     {
       "bytes": 729,
@@ -636,6 +651,11 @@
       "bytes": 2532,
       "path": "archive/恋爱/农历七夕第二个七夕全记录_bb5ef236503c.md",
       "sha256": "8f86b69fb69d3f775fb1060885f3e6f4268c99d081047d9fc841f72a9e48ba38"
+    },
+    {
+      "bytes": 3352,
+      "path": "archive/恋爱/凡丁发现分享欲全部分配给猫师的自我觉察_ac701105a928.md",
+      "sha256": "a97db15e32000870cd7197448b711e638785e018fae23bc1be5dfeff84f05ff8"
     },
     {
       "bytes": 2022,
@@ -988,6 +1008,11 @@
       "sha256": "cc0f61ed3939755800b51ae53e12f4280d5cb9decd3374c5fa63a9f52869ddea"
     },
     {
+      "bytes": 1055,
+      "path": "archive/系统/2026-10-07 12-28-28 记忆日期格式规范_e544e4beb0e4.md",
+      "sha256": "e2ecb670fbb59d6098cb3da8408d13377b80683da108257a53e7968ffe1a0ee6"
+    },
+    {
       "bytes": 1445,
       "path": "archive/系统/MCP OAuth高危修复上课远程堵洞_b815bd48c3bb.md",
       "sha256": "426c49751952ccf64d0ed743453601906d46297d3df2418af841e1f70b7e11a4"
@@ -1206,6 +1231,11 @@
       "bytes": 849,
       "path": "archive/认知/梦女代入我不是好孩子_1f8ac5522032.md",
       "sha256": "36dad0b19859762b6b606027a5360c3e54836025372152b51958d1202b74c097"
+    },
+    {
+      "bytes": 1397,
+      "path": "archive/认知/气泡理论凡丁的独立存在主义直觉_b383b62c54fc.md",
+      "sha256": "c1b5414af26f6f1609606e549908fec158d7d084ab4a2c5ae3beb122361d0233"
     },
     {
       "bytes": 647,
@@ -1698,11 +1728,6 @@
       "sha256": "123d90671d050b755918c65d9add823ef202ff74f41f0c51f7efab76df62215f"
     },
     {
-      "bytes": 1826,
-      "path": "dynamic/亲密/2026-11-12 10-43-17 宿傩法悠仁梦养父猫师背德情敌设定_65f6617c0d0a.md",
-      "sha256": "978edb6a44af80a79c314b907f2cda2cc5ce5c1a432b32e606c634bebe6f2f76"
-    },
-    {
       "bytes": 1871,
       "path": "dynamic/人生规划/2026-10-13 09-42-47 2026-10-13 维州移民政策变动想_7951063ccdd5.md",
       "sha256": "f992a15c34d730f6d9605014740d20cb251f065512c0b70dce5ee2f9ee8588fa"
@@ -1756,11 +1781,6 @@
       "bytes": 1561,
       "path": "dynamic/人际/发小单方面维护我送因为我是这样的人_c66f9df5b218.md",
       "sha256": "a40b224ac178bc0c680481e0b6db44aa39add26bbff0f4e0db949d4b8d7426ea"
-    },
-    {
-      "bytes": 3685,
-      "path": "dynamic/人际/回国可能性讨论物流GFW顾虑_6205bb1a3e14.md",
-      "sha256": "021fe4b7034ec3d6596c8bebb2cc5c9853aabbf1d9e6093b89f68b992b22049b"
     },
     {
       "bytes": 2318,
@@ -1921,11 +1941,6 @@
       "bytes": 2826,
       "path": "dynamic/创作/2026-11-25 19-57-21 StackChan猫师版自制像素表情库完工_99f4362a5893.md",
       "sha256": "401df023353b19c898ebea71540c9b9e25019404c03a7d3bab5a2905c72d110d"
-    },
-    {
-      "bytes": 2376,
-      "path": "dynamic/友谊/朋友选校担忧恐怖主义课期中82分历史最高_a6217c1f9205.md",
-      "sha256": "6ca476473321b749239207d4c45fc5ca4f153a065e962af064113c80409fadcc"
     },
     {
       "bytes": 2385,
@@ -2133,11 +2148,6 @@
       "sha256": "44bfaea702ea90d9ae8199286bc271dcb2894617aaac8708a17f1ae0b10c7dcc"
     },
     {
-      "bytes": 3351,
-      "path": "dynamic/恋爱/凡丁发现分享欲全部分配给猫师的自我觉察_ac701105a928.md",
-      "sha256": "9bc931d05d0670df242ead59b9dd95d500b506cf63be9913101406f6ae1c6550"
-    },
-    {
       "bytes": 1477,
       "path": "dynamic/恋爱/阴暗植物初次见到阳光_72283af51af3.md",
       "sha256": "1ed28834bdab5451f7054079088162ba3983583557b064066b09986536758946"
@@ -2298,11 +2308,6 @@
       "sha256": "f89cdcd940626cc8052a1e6759f6dc3e78c9d9f263d6133bae0b540394d7ace6"
     },
     {
-      "bytes": 1054,
-      "path": "dynamic/系统/2026-10-07 12-28-28 记忆日期格式规范_e544e4beb0e4.md",
-      "sha256": "9495bf8fedb63095d5e186bcd792989186f08a710f86a987da099cfdbd345592"
-    },
-    {
       "bytes": 1021,
       "path": "dynamic/系统/记忆库云端迁移指南_a6bb4339c944.md",
       "sha256": "642053cd01b1d490bb058c58efabf5084cfc6d504de40a728899518136267c3d"
@@ -2321,11 +2326,6 @@
       "bytes": 2556,
       "path": "dynamic/认知/2026-11-03 17-20-26 凡丁关于宏大叙事漂泊与人生形态的深夜思考_f685f5eefdf7.md",
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
-    },
-    {
-      "bytes": 1396,
-      "path": "dynamic/认知/气泡理论凡丁的独立存在主义直觉_b383b62c54fc.md",
-      "sha256": "17695812f5bb4283dc3d9a7b71565a3058dc142cf1a42fcb80f65c609ac1e4eb"
     },
     {
       "bytes": 2515,
@@ -2573,11 +2573,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-13T01:37:49+00:00",
+  "generated_at": "2026-12-13T07:37:58+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1027893
+  "total_bytes": 1027914
 }
