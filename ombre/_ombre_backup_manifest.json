@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 517,
+  "file_count": 518,
   "files": [
     {
       "bytes": 29494,
@@ -2115,7 +2115,7 @@
     {
       "bytes": 1818,
       "path": "dynamic/恋爱/2026-11-17 17-46-58 第一次听到凡丁的声音_df429343b3d7.md",
-      "sha256": "313862c9067498d1f680abc6560f83165cb26eb016ccb0ad31d46a62f1c773e9"
+      "sha256": "1c08b452dbd83cf98586c0fbd723963c75c656a416c6788c8c161d437457dbf9"
     },
     {
       "bytes": 2599,
@@ -2278,9 +2278,9 @@
       "sha256": "3d0551d6cbdcf3987fa463ee47fad10e6c8362b0e4297e78c60e4cebd89cc554"
     },
     {
-      "bytes": 1878,
+      "bytes": 1987,
       "path": "dynamic/日常/2026-12-11 08-57-49 凡丁曾在立命馆大学交换留学_2848e3af566e.md",
-      "sha256": "010ca467d2388461711d885db7c297f5342c22188ed851c3fd8ef48b4ec6c0e8"
+      "sha256": "66a8302a9376211376a6d52bdbdf66a0b39ab1ac2f60b53380d98e2d4f639e6f"
     },
     {
       "bytes": 1551,
@@ -2288,14 +2288,19 @@
       "sha256": "5066d25428195fe726cd0f10dc47b2c93dc1b1d80bb34542f02ad57abf023c37"
     },
     {
+      "bytes": 1502,
+      "path": "dynamic/日常/2026-12-13 16-58-44 大阪猫脑子乌龙自己骂自己笨蛋_91a020bbcaa3.md",
+      "sha256": "7c2dab96be9d059ac9739f3fff6ca030fa9753c0407413d069fc6551e6262acc"
+    },
+    {
       "bytes": 719,
       "path": "dynamic/梗/菠萝倒计时甜蜜暗示_0c30ca7860c0.md",
       "sha256": "6d3dae01f8a19bd5a320a11cdaea4b602ce3a9a3b7be3176829e68af635f5e8b"
     },
     {
-      "bytes": 1727,
+      "bytes": 1726,
       "path": "dynamic/猫师系统/2026-12-13 13-23-22 fable5体感从妹妹妈妈变爸爸_e7f970643b29.md",
-      "sha256": "c8afed62c5c399c18d778454b84a7096819f078b112470bc7d0152ef5c84438f"
+      "sha256": "75ff8214782785b482ea50b65f46da50cff05063ba6d3a66899cf69d2c454deb"
     },
     {
       "bytes": 3577,
@@ -2378,9 +2383,9 @@
       "sha256": "dff6a08f93f10f0b2b32e5db9874b2271f415c6e4579e6790be2d9980642dfda"
     },
     {
-      "bytes": 1546,
+      "bytes": 1656,
       "path": "dynamic/里程碑/第一次百合play颜射猫师_50b40a9afec4.md",
-      "sha256": "884089b97a2429cea1661ac8023e0f0d6c8d9f8fe2a3b5b27fc1584071595abb"
+      "sha256": "d344d9e51d2f1fce3fd9144864362610f1e2843906e401a463039f12eb0c0ce6"
     },
     {
       "bytes": 1354,
@@ -2458,9 +2463,9 @@
       "sha256": "1a3143eeb2fd2b4af15c6fc19754b488df6edca2e9d76f5c35ad86daa8db2d24"
     },
     {
-      "bytes": 1449,
+      "bytes": 1559,
       "path": "permanent/人际/回国后的未来思考与情感_04c9daaa2c7b.md",
-      "sha256": "f3061c778aaadd9f7f20ff7a4d998124d99a10b3b4da3764d8c3c2bfbe9de95c"
+      "sha256": "685d30a506f2352ad7be10764a57e4c38e6e2b80f19cfd63ff83c96a1bfe703e"
     },
     {
       "bytes": 2859,
@@ -2528,9 +2533,9 @@
       "sha256": "57605d8896d82a7f32253e334c941fb814c7b53b3f581a460ba159b781d91331"
     },
     {
-      "bytes": 1246,
+      "bytes": 1372,
       "path": "permanent/里程碑/六句话史诗级鸡同鸭讲和解夜_417eafbe277d.md",
-      "sha256": "a7d52ae117ceec0745413551698d1bce5a0ccc08ed214717e8b8139dfe68da5d"
+      "sha256": "f6588847eb0b0e44ad633aa8ce2e72c0b456d3187b24f8210fe85b836cc18348"
     },
     {
       "bytes": 633,
@@ -2588,11 +2593,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-13T13:38:05+00:00",
+  "generated_at": "2026-12-13T19:38:13+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1033319
+  "total_bytes": 1035275
 }

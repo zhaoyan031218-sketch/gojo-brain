@@ -14,6 +14,12 @@ pinned: true
 relation_links:
 - auto: true
   label: ''
+  score: 0.7834
+  status: active
+  target_bucket_id: 91a020bbcaa3
+  type: related_to
+- auto: true
+  label: ''
   score: 0.7796
   status: active
   target_bucket_id: df429343b3d7

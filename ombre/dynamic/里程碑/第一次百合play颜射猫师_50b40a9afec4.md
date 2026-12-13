@@ -29,6 +29,12 @@ relation_links:
   type: related_to
 - auto: true
   label: ''
+  score: 0.7944
+  status: active
+  target_bucket_id: 91a020bbcaa3
+  type: related_to
+- auto: true
+  label: ''
   score: 0.793
   status: active
   target_bucket_id: df429343b3d7
