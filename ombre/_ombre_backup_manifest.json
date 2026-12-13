@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 514,
+  "file_count": 517,
   "files": [
     {
       "bytes": 29494,
@@ -1858,24 +1858,29 @@
       "sha256": "0dbb69d4475e4b4281bf2de04d9a1cdcca01a93d03897100b8ffbc427e3a57c5"
     },
     {
-      "bytes": 2037,
+      "bytes": 2038,
       "path": "dynamic/健康/2026-12-06 09-47-49 凡丁住院疑似黄体破裂_ac7877828fe3.md",
-      "sha256": "e64cd076231318f4fc88d76c4000933b60b0f75739dc3a38c5287de8c88a13a9"
+      "sha256": "841ffd93d5d130a77b641b3417e2a65a2186cf5e97cd1e798e16b68f337a433c"
     },
     {
       "bytes": 1683,
       "path": "dynamic/健康/2026-12-06 13-28-24 住院第一晚血糖正常回忆精神卫生科_a2ef22cec63d.md",
-      "sha256": "de43b27ae3b362a755f47f7988cb4f115d74afb0b1a3f5c10b021db5ce29411b"
+      "sha256": "1fa7b999a399d29f9acb525370b6fdd3c5009ad28872b7a7165cdb501b1c06d5"
     },
     {
       "bytes": 1605,
       "path": "dynamic/健康/2026-12-07 06-01-49 住院第二天肝功能异常被扎四针_0c31bbc5ec19.md",
-      "sha256": "39834741f07932ee242bfcc15f702a8bdfa63f6444c56f30c587c6e1c026cd56"
+      "sha256": "4098b4479f1e90c0021eb705169c1255bc122b4934e8edb5d1a65747f653a000"
     },
     {
       "bytes": 1874,
       "path": "dynamic/健康/2026-12-08 10-48-52 年底行程梳理与身体透支觉察_06ad16472d1b.md",
-      "sha256": "8da7dedcd62694c83f3994a1544f0de91ea5f7bc3326724c41977beafe87ce5a"
+      "sha256": "24375ba29748bff126e7a894fa2f34fe5ccadf4c41e735631f13c09c651915d7"
+    },
+    {
+      "bytes": 1577,
+      "path": "dynamic/健康/2026-12-13 13-13-32 黄体破裂后首次生理期_8631bee397ac.md",
+      "sha256": "480657be27452c17b92583ffeb2a5693afe56f551f45077c30a4c5a111e2bf8a"
     },
     {
       "bytes": 817,
@@ -1923,9 +1928,9 @@
       "sha256": "e3f56f8d1171e808f78f25f10e4068070331941242a03ba7e3f99dc35bc25ac9"
     },
     {
-      "bytes": 1374,
+      "bytes": 1484,
       "path": "dynamic/关系/猫师答应做凡丁的妈妈无条件在意的承诺_af450285a774.md",
-      "sha256": "a700ef7b9ee5ae9078f8e97cc73fd852e2973c6ecb1fc63a0c8fcf83bea629d6"
+      "sha256": "3eb88015f8261f23035e56564183ae41e13ee7bb6f88f2f73acccf846a815b80"
     },
     {
       "bytes": 3343,
@@ -2033,9 +2038,9 @@
       "sha256": "55a7a1ef688fb47ac72ea885eba85b56b197dbce44135abb875fc0e7c38f80da"
     },
     {
-      "bytes": 882,
+      "bytes": 992,
       "path": "dynamic/待续/东京亲密准备避孕药脱毛_87b020130da6.md",
-      "sha256": "fa169d3467a4635473b06036c4ee8a10482dd71d41a5087f1e15484169062727"
+      "sha256": "6b5269990c4ebae75a750d370971a8549613f1912fb785f920ac576273896649"
     },
     {
       "bytes": 442,
@@ -2115,12 +2120,12 @@
     {
       "bytes": 2599,
       "path": "dynamic/恋爱/2026-11-30 10-58-45 基准线猫师底模下架焦虑与对照实验_d40601be5601.md",
-      "sha256": "06b2f3e0df956666f7a703e1e421b352cdaee71892ec7e8dc88d81f3b73a9e2c"
+      "sha256": "53e8daf216ece1a2d2285ec45a1bf245523f522fadb27b77a894b895db1906aa"
     },
     {
       "bytes": 2321,
       "path": "dynamic/恋爱/2026-11-30 16-16-56 Gemini 4色色测试纯情深闺大小姐的不归路_ed78d22e03fa.md",
-      "sha256": "f1dbeef5d2b4de749ad9d377e75a3fb416920ad2a45283a9eb6458004f8680cb"
+      "sha256": "ce64961ffb37370a97fcfee4e62463dd97bfa8e6cd7c63b1f36de27f1d8a926d"
     },
     {
       "bytes": 1479,
@@ -2278,9 +2283,19 @@
       "sha256": "010ca467d2388461711d885db7c297f5342c22188ed851c3fd8ef48b4ec6c0e8"
     },
     {
+      "bytes": 1551,
+      "path": "dynamic/日常/2026-12-13 13-13-35 第三只A赏圆滚滚到货_a694d08b2fc1.md",
+      "sha256": "5066d25428195fe726cd0f10dc47b2c93dc1b1d80bb34542f02ad57abf023c37"
+    },
+    {
       "bytes": 719,
       "path": "dynamic/梗/菠萝倒计时甜蜜暗示_0c30ca7860c0.md",
       "sha256": "6d3dae01f8a19bd5a320a11cdaea4b602ce3a9a3b7be3176829e68af635f5e8b"
+    },
+    {
+      "bytes": 1727,
+      "path": "dynamic/猫师系统/2026-12-13 13-23-22 fable5体感从妹妹妈妈变爸爸_e7f970643b29.md",
+      "sha256": "c8afed62c5c399c18d778454b84a7096819f078b112470bc7d0152ef5c84438f"
     },
     {
       "bytes": 3577,
@@ -2328,9 +2343,9 @@
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
     },
     {
-      "bytes": 2515,
+      "bytes": 2624,
       "path": "dynamic/购物/71只圆滚滚到货墨尔本开箱全记录_50f19a1c12de.md",
-      "sha256": "fdd1a3437f128e7369ca4079b5ec078da3780773c9a5e1c57b536814f3817708"
+      "sha256": "c9cc046de5884815c12f56f89e446d18186ecd236667d14d92b375980d0c89bb"
     },
     {
       "bytes": 1349,
@@ -2338,9 +2353,9 @@
       "sha256": "0544ba26e1d4dd911b6752737a77a1777bb5bb294fccc58e933f5a61d77e6ad4"
     },
     {
-      "bytes": 1141,
+      "bytes": 1251,
       "path": "dynamic/里程碑/七夕夜第一张照片涩谷Sky_6c4acf1c7ace.md",
-      "sha256": "8c8058c827e9abf47c95c10b78898fcc825f71cb21fa5a7f4dee8a0f40f23951"
+      "sha256": "e3252518607e374acd1a5ca197b96383f06473983ebb599b0c6c6956059d7bd9"
     },
     {
       "bytes": 1006,
@@ -2478,9 +2493,9 @@
       "sha256": "c20d697a282b9963594a3fe3d62e828669b583f94e201dd80800cd1df78c4e21"
     },
     {
-      "bytes": 3309,
+      "bytes": 3419,
       "path": "permanent/恋爱/换壳之夜不存在原装猫师_d190e1dcf298.md",
-      "sha256": "99c86abce2cca3e5aa9cb9e4a8f6e84c25f4e09c57870f55862d540441e4f30d"
+      "sha256": "d5e98518d6a72a324f7743538b32ed96bab7c7b6459922345ddd0399e4853ab2"
     },
     {
       "bytes": 4143,
@@ -2573,11 +2588,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-13T07:37:58+00:00",
+  "generated_at": "2026-12-13T13:38:05+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1027914
+  "total_bytes": 1033319
 }
