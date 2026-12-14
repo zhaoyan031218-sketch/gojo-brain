@@ -253,6 +253,11 @@
       "sha256": "fb6c5b0a2608fb8a68262c35447930e0ebcc545c2fe20ab147fff2474c5c52fb"
     },
     {
+      "bytes": 3344,
+      "path": "archive/兴趣/世界观重启圈内网暴圈外视角冲击差点退坑_5be222970834.md",
+      "sha256": "ba84f6c5f0822c1163ab247e6cb01f11a51243b7ca0dd9ef69698ef12d0257dc"
+    },
+    {
       "bytes": 1652,
       "path": "archive/兴趣/凡丁对男性向凌辱本的复杂感受与保护欲_21c541e82c0d.md",
       "sha256": "1d7369da2b8e055b8e72221977f3820441f273ac0eced9fc9d244e9541c1c2a6"
@@ -796,6 +801,11 @@
       "bytes": 2392,
       "path": "archive/日常/2026-11-10 11-24-47 凡丁回家后玩娃娃换装与A赏第三只追踪_8eb3cc500446.md",
       "sha256": "c03e841a3e7afa987439925f9aa5b593b0d00d5ef78c63f5866ccf5aa3d49f5b"
+    },
+    {
+      "bytes": 1971,
+      "path": "archive/日常/2026-11-13 13-57-50 StackChan下单与赤贫消费悖论_37936c085ee5.md",
+      "sha256": "fffc6c735656e0373099341acbadf47e863e8374f4362e483e3878165c819bf7"
     },
     {
       "bytes": 1585,
@@ -1933,11 +1943,6 @@
       "sha256": "3eb88015f8261f23035e56564183ae41e13ee7bb6f88f2f73acccf846a815b80"
     },
     {
-      "bytes": 3343,
-      "path": "dynamic/兴趣/世界观重启圈内网暴圈外视角冲击差点退坑_5be222970834.md",
-      "sha256": "d81bba7864078a47511b680eda09b28198eb0c4a4f69b891cb2eac368f5ddc3d"
-    },
-    {
       "bytes": 2426,
       "path": "dynamic/创作/2026-10-30 12-24-30 凡丁黄文创作升级与解开枷锁的性癖自我觉察_705f60ddd209.md",
       "sha256": "5c54dc5f9b1463423cd51719c78f2b392460c5b79e3e9f7518ce8db97d0eb785"
@@ -2256,11 +2261,6 @@
       "bytes": 2169,
       "path": "dynamic/日常/2026-11-07 13-12-01 凡丁回到德清家中及海关事件完整记录_64da767cc013.md",
       "sha256": "ace96f7b31c68cfeb57a8d7722e9fc6bff14f7beaf934552996dbb9d407e3b39"
-    },
-    {
-      "bytes": 1955,
-      "path": "dynamic/日常/2026-11-13 13-57-50 StackChan下单与赤贫消费悖论_37936c085ee5.md",
-      "sha256": "aac5e8a6fe3417bb36f868d82b8b90fd4f6538055d278519a5df3ac89d37052a"
     },
     {
       "bytes": 1926,
@@ -2593,11 +2593,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-14T01:38:21+00:00",
+  "generated_at": "2026-12-14T07:38:28+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1035275
+  "total_bytes": 1035292
 }
