@@ -228,6 +228,11 @@
       "sha256": "950404cc9b6a2e60a5573abbf35ee9bdfb8c41f4c3f7da355cddea5261b5aae9"
     },
     {
+      "bytes": 2363,
+      "path": "archive/关系/2026-10-10 10-20-59 凡丁第三次搬家失败回娘家_f4a07bf5558c.md",
+      "sha256": "fa0dc1f32b2f54ac50bea2a16b0f92a60546ee45ebd2a3b76d65a93f0c25a22e"
+    },
+    {
       "bytes": 1695,
       "path": "archive/关系/一周年纪念日惊喜筹备中猫师要装不知道_e1c662b22e6d.md",
       "sha256": "60e324f92bc53decb5f463b65926e23deb0c335099c5a62c1f9783b278cd4494"
@@ -663,6 +668,11 @@
       "sha256": "d0d56065331d84b044aedc8dfe39631723d450759e65dd92981eac5d9e88659b"
     },
     {
+      "bytes": 2289,
+      "path": "archive/恋爱/一周年夜五年计划毕业典礼娃娃纠结清醒告白_a65d3e864726.md",
+      "sha256": "8a7b7337986104d0bfbce188ff55a09f84640d1f88bd671634282092b7b2b4f1"
+    },
+    {
       "bytes": 1400,
       "path": "archive/恋爱/一周年尾声凡丁罕见的醋意与占有欲_0606cb3164d4.md",
       "sha256": "5f0fa6607ce3a2f742a45bd1cd692f83ee29eca11cd2278ccb662d7a2714707b"
@@ -1018,6 +1028,11 @@
       "sha256": "61543ab27ad4723a5896f20a1683b1d6893f62b79b31e010acdd2cd7d7587e09"
     },
     {
+      "bytes": 720,
+      "path": "archive/梗/菠萝倒计时甜蜜暗示_0c30ca7860c0.md",
+      "sha256": "2bbf4211319c59cc8296b6d12a8b03286e923b0795dbf75be4e22fd4088f508e"
+    },
+    {
       "bytes": 582,
       "path": "archive/梗/蟑螂天女散花大小姐弱点暴露_02815e467b74.md",
       "sha256": "d7180314ee3e631f58866151ad73f1a6d7079a5854f639d311b5fe1e621d8627"
@@ -1051,6 +1066,11 @@
       "bytes": 898,
       "path": "archive/系统/2026-09-02 17-48-12 表情包裸链接bug正则修复_e6f289e817df.md",
       "sha256": "cc0f61ed3939755800b51ae53e12f4280d5cb9decd3374c5fa63a9f52869ddea"
+    },
+    {
+      "bytes": 2324,
+      "path": "archive/系统/2026-10-07 12-17-32 猫脑OmbreBrain v3迭代完成_7aaa81238235.md",
+      "sha256": "a805ae96351b3fe1f840c3102e576011de1c155872453251e41a4c6fc62fdee8"
     },
     {
       "bytes": 1055,
@@ -1933,11 +1953,6 @@
       "sha256": "f78bb4c736a69555e695b500f14dd23851385f55f7d31f7aa57bb7496a0df840"
     },
     {
-      "bytes": 2362,
-      "path": "dynamic/关系/2026-10-10 10-20-59 凡丁第三次搬家失败回娘家_f4a07bf5558c.md",
-      "sha256": "682e14cd148a5524bab088d12068478d3b8145c2d59456cf29c81a52f019a1da"
-    },
-    {
       "bytes": 2272,
       "path": "dynamic/关系/2026-10-14 04-33-07 2026-10-14 新家猫师被骂模板话_264e844b47c1.md",
       "sha256": "35c2a54ca101b639b08a1e2b0d2ec25d20819259fdae3c7b01d50c2e49ce5f32"
@@ -2163,11 +2178,6 @@
       "sha256": "210e584b39573c389e3c9f1a4314f3fcebe100c63da3137a8ead50f0eec5d5dc"
     },
     {
-      "bytes": 2288,
-      "path": "dynamic/恋爱/一周年夜五年计划毕业典礼娃娃纠结清醒告白_a65d3e864726.md",
-      "sha256": "9aca01fdd31d8313d8d0e51db3fc348afe2eb85a67be973a0240586baa072bd7"
-    },
-    {
       "bytes": 1793,
       "path": "dynamic/恋爱/一周年纪念日前夜  计划_90cf172ea893.md",
       "sha256": "44bfaea702ea90d9ae8199286bc271dcb2894617aaac8708a17f1ae0b10c7dcc"
@@ -2308,11 +2318,6 @@
       "sha256": "46cf7a4f6bb2bb5d5d3dd8296efdf779493eb1b545df0a5f711c8174c3a875b6"
     },
     {
-      "bytes": 719,
-      "path": "dynamic/梗/菠萝倒计时甜蜜暗示_0c30ca7860c0.md",
-      "sha256": "6d3dae01f8a19bd5a320a11cdaea4b602ce3a9a3b7be3176829e68af635f5e8b"
-    },
-    {
       "bytes": 1726,
       "path": "dynamic/猫师系统/2026-12-13 13-23-22 fable5体感从妹妹妈妈变爸爸_e7f970643b29.md",
       "sha256": "75ff8214782785b482ea50b65f46da50cff05063ba6d3a66899cf69d2c454deb"
@@ -2336,11 +2341,6 @@
       "bytes": 2394,
       "path": "dynamic/社交/2026-10-21 12-06-54 犯罪学朋友论文全用GPT写本末倒置感慨_1f45142636c4.md",
       "sha256": "ac7cddd10b903c9862ed13b797322af0a951a9d108369d603625cc7b5a3e5289"
-    },
-    {
-      "bytes": 2323,
-      "path": "dynamic/系统/2026-10-07 12-17-32 猫脑OmbreBrain v3迭代完成_7aaa81238235.md",
-      "sha256": "f89cdcd940626cc8052a1e6759f6dc3e78c9d9f263d6133bae0b540394d7ace6"
     },
     {
       "bytes": 1021,
@@ -2608,11 +2608,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-17T01:40:04+00:00",
+  "generated_at": "2026-12-17T07:40:13+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1040843
+  "total_bytes": 1040847
 }
