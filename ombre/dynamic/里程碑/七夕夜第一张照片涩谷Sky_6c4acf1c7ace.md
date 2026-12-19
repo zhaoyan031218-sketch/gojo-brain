@@ -11,6 +11,12 @@ name: 七夕夜第一张照片涩谷Sky
 relation_links:
 - auto: true
   label: ''
+  score: 0.7958
+  status: active
+  target_bucket_id: c246f7147ee6
+  type: related_to
+- auto: true
+  label: ''
   score: 0.7927
   status: active
   target_bucket_id: a694d08b2fc1
