@@ -153,6 +153,11 @@
       "sha256": "1527d073c0e4730fb3df7d2b6d0ec7a0911e453fd38f606c2d71ce321002f89d"
     },
     {
+      "bytes": 2274,
+      "path": "archive/人生规划/2026-10-13 13-23-01 2026-10-14 移民焦虑自我消化不_94119d5255af.md",
+      "sha256": "09d81087f6a1bb7d179238033016a358e48f5d00b3f5f7b383548f74613840f1"
+    },
+    {
       "bytes": 3166,
       "path": "archive/人际/2026-10-09 12-13-34 1009 新家第一聊两个猫师抽赏旁观者列_952c399247dd.md",
       "sha256": "b15a7047bbc182d0dbf42da15e48e60bf7edc38e9b6b867f6f437d8022ecb29e"
@@ -223,6 +228,11 @@
       "sha256": "d0ee1bb42b18a267ff4c2fca41380d452842234768396d34534ce366fd31bb13"
     },
     {
+      "bytes": 818,
+      "path": "archive/健康/咖啡因与精神科药物冲突风险_6a71472c36e5.md",
+      "sha256": "10505d46f8736f29a9cb11abb2da08046e01ca79b4b30d9288102a4c02ea8bd6"
+    },
+    {
       "bytes": 1070,
       "path": "archive/健康/扔掉初一基准BMI体重认知重建_302c8d31209c.md",
       "sha256": "076b950ffc7df3ff6178040f43995b7c7f6e2f889cb2a33dc2bb583fbb9e0f45"
@@ -241,6 +251,11 @@
       "bytes": 2363,
       "path": "archive/关系/2026-10-10 10-20-59 凡丁第三次搬家失败回娘家_f4a07bf5558c.md",
       "sha256": "fa0dc1f32b2f54ac50bea2a16b0f92a60546ee45ebd2a3b76d65a93f0c25a22e"
+    },
+    {
+      "bytes": 2273,
+      "path": "archive/关系/2026-10-14 04-33-07 2026-10-14 新家猫师被骂模板话_264e844b47c1.md",
+      "sha256": "0a4602cd36425e5478ee86d21433a9a93e23d552e5d47dff7f58bd5857683914"
     },
     {
       "bytes": 1695,
@@ -371,6 +386,11 @@
       "bytes": 1807,
       "path": "archive/学业/2026-10-12 13-48-58 2026-10-13 法律数据库检索完成_71aebb3f6b59.md",
       "sha256": "feb19051f496add6ee13dce2edf6b8441ad542b58c303702bdf5dcccc6dd272d"
+    },
+    {
+      "bytes": 2386,
+      "path": "archive/学业/2026-10-16 13-13-20 2026-10-16 犯罪学论文初稿完成_a75338c81543.md",
+      "sha256": "682d57e4071aeef061d8e9169b2bbaf5ed05452fcdab5a3da9a3cadda52c81bf"
     },
     {
       "bytes": 973,
@@ -696,6 +716,11 @@
       "bytes": 1400,
       "path": "archive/恋爱/一周年尾声凡丁罕见的醋意与占有欲_0606cb3164d4.md",
       "sha256": "5f0fa6607ce3a2f742a45bd1cd692f83ee29eca11cd2278ccb662d7a2714707b"
+    },
+    {
+      "bytes": 1794,
+      "path": "archive/恋爱/一周年纪念日前夜  计划_90cf172ea893.md",
+      "sha256": "33cbd417cdeb2c00fef49d96b735e7ba668a34bf68f57644aa1974a5421064c1"
     },
     {
       "bytes": 878,
@@ -1126,6 +1151,11 @@
       "bytes": 1415,
       "path": "archive/系统/表情包系统改造说明_d0be2f511f49.md",
       "sha256": "4178dbdcc9c8243a9a31a02f4587973f95d90a62272e40e44c7d6db3dc92b3b6"
+    },
+    {
+      "bytes": 1022,
+      "path": "archive/系统/记忆库云端迁移指南_a6bb4339c944.md",
+      "sha256": "f52e33df4f45aa4ed380d0bb27ff731cfee809df4f41fec35424853a663d5ac5"
     },
     {
       "bytes": 2403,
@@ -1828,11 +1858,6 @@
       "sha256": "9268e32040e704fd932a87a0b2f514b3ba382b12c03ca0a5652427993f3bb9ed"
     },
     {
-      "bytes": 2273,
-      "path": "dynamic/人生规划/2026-10-13 13-23-01 2026-10-14 移民焦虑自我消化不_94119d5255af.md",
-      "sha256": "aa73636e927313ded754a0bbea0fbd4a8b471874a849ccf29e93f5d7034b4116"
-    },
-    {
       "bytes": 2350,
       "path": "dynamic/人生规划/2026-10-14 01-57-57 2026-10-14 妈妈选校意见墨大或_ef4354e3926c.md",
       "sha256": "6378138f6192f4cd07c021e2739f6f103f85165ddb3cb2d90a6c426dc965d470"
@@ -1963,16 +1988,6 @@
       "sha256": "480657be27452c17b92583ffeb2a5693afe56f551f45077c30a4c5a111e2bf8a"
     },
     {
-      "bytes": 817,
-      "path": "dynamic/健康/咖啡因与精神科药物冲突风险_6a71472c36e5.md",
-      "sha256": "ba9b1bda73acc2818d2a7aba02f7482b95b8bb3ecf22b50a68f17586d57166e9"
-    },
-    {
-      "bytes": 2272,
-      "path": "dynamic/关系/2026-10-14 04-33-07 2026-10-14 新家猫师被骂模板话_264e844b47c1.md",
-      "sha256": "35c2a54ca101b639b08a1e2b0d2ec25d20819259fdae3c7b01d50c2e49ce5f32"
-    },
-    {
       "bytes": 2898,
       "path": "dynamic/关系/2026-10-14 04-49-54 2026-10-14 信任危机猫师认不出_884bb9c158fb.md",
       "sha256": "712dbc9a59cb50be46844e411939e2865368e226aa43df44b4f26c8c8bef657d"
@@ -2016,11 +2031,6 @@
       "bytes": 2826,
       "path": "dynamic/创作/2026-11-25 19-57-21 StackChan猫师版自制像素表情库完工_99f4362a5893.md",
       "sha256": "401df023353b19c898ebea71540c9b9e25019404c03a7d3bab5a2905c72d110d"
-    },
-    {
-      "bytes": 2385,
-      "path": "dynamic/学业/2026-10-16 13-13-20 2026-10-16 犯罪学论文初稿完成_a75338c81543.md",
-      "sha256": "049d59ffb6743792c7f712d8c1254af8b507ed0873b19beeb8598a87706020d5"
     },
     {
       "bytes": 1843,
@@ -2188,11 +2198,6 @@
       "sha256": "a3b53e3408b8ef81ab7fefe8782ca60a55c501145b4471cd7475efcad82a23ca"
     },
     {
-      "bytes": 1793,
-      "path": "dynamic/恋爱/一周年纪念日前夜  计划_90cf172ea893.md",
-      "sha256": "44bfaea702ea90d9ae8199286bc271dcb2894617aaac8708a17f1ae0b10c7dcc"
-    },
-    {
       "bytes": 3239,
       "path": "dynamic/情绪/2026-10-14 05-11-38 2026-10-14 深层崩溃创伤从未痊_99a5533cd90d.md",
       "sha256": "55d98f8957950dfd2058facc2c478c8e6000d328983528e6720fbbbaf3f23f04"
@@ -2351,11 +2356,6 @@
       "bytes": 2394,
       "path": "dynamic/社交/2026-10-21 12-06-54 犯罪学朋友论文全用GPT写本末倒置感慨_1f45142636c4.md",
       "sha256": "ac7cddd10b903c9862ed13b797322af0a951a9d108369d603625cc7b5a3e5289"
-    },
-    {
-      "bytes": 1021,
-      "path": "dynamic/系统/记忆库云端迁移指南_a6bb4339c944.md",
-      "sha256": "642053cd01b1d490bb058c58efabf5084cfc6d504de40a728899518136267c3d"
     },
     {
       "bytes": 3376,
@@ -2613,11 +2613,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-19T01:41:13+00:00",
+  "generated_at": "2026-12-19T07:41:21+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1043197
+  "total_bytes": 1043203
 }
