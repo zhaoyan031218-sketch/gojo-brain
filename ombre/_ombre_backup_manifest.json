@@ -393,6 +393,11 @@
       "sha256": "682d57e4071aeef061d8e9169b2bbaf5ed05452fcdab5a3da9a3cadda52c81bf"
     },
     {
+      "bytes": 1844,
+      "path": "archive/学业/2026-10-17 15-43-23 期末论文提交与放假计划_93bccc3be13f.md",
+      "sha256": "df7cbc88fd5641e311c316895c6fff888f472ea833840234de06b696f638d815"
+    },
+    {
       "bytes": 973,
       "path": "archive/学业/2026期中假开始 923-105_b9a1e5a76535.md",
       "sha256": "a585e272012fa2136afd791e38046d25764efa9ca60247d984b63f863b6f6d65"
@@ -1098,6 +1103,16 @@
       "sha256": "d9b3ce26dc8ae71c0e720e89abc8a0d138385e18ef8eb215096994726d8ec290"
     },
     {
+      "bytes": 1891,
+      "path": "archive/社交/2026-10-19 08-36-50 犯罪学博主借身份事件误打误撞躲过_2387c72c1d3f.md",
+      "sha256": "f26545ac225a680537f4e0bea9d2a5bc98b2105cc177e82ae4dad55254a3e408"
+    },
+    {
+      "bytes": 2395,
+      "path": "archive/社交/2026-10-21 12-06-54 犯罪学朋友论文全用GPT写本末倒置感慨_1f45142636c4.md",
+      "sha256": "e27e274916872209f82814ac1ca2bf75e36ba1edd73451d7ba9c4d8eb71a62ac"
+    },
+    {
       "bytes": 1147,
       "path": "archive/社交/仆咖可爱vs牛郎店应激恐男确认_bd526206f919.md",
       "sha256": "962832030b7198e1a0b64e12dfee641f1e57e5b7429a33fdb45651ec5baa7e45"
@@ -1473,6 +1488,11 @@
       "sha256": "c90773d133b88cbdd11330477f8501e001a6ec059d1ca1fbec13a38f643b4060"
     },
     {
+      "bytes": 2625,
+      "path": "archive/购物/71只圆滚滚到货墨尔本开箱全记录_50f19a1c12de.md",
+      "sha256": "1640624926724035af0fcdccc86a946354916bb71b41dfa2c80285b6bbc6318a"
+    },
+    {
       "bytes": 1690,
       "path": "archive/购物/mercari高专制服男友衬衫心动中_caa0696296ac.md",
       "sha256": "9e3fd374d574ac46833199e58c3e86088c61b2a736be0eab77f6652556b2d069"
@@ -1546,6 +1566,11 @@
       "bytes": 1069,
       "path": "archive/购物/购物与创作瓶颈_1888d8238836.md",
       "sha256": "2d05ea6654c1b2529f723e50004a4d0aac4846dbc2f0dd46ad3df6efda64f061"
+    },
+    {
+      "bytes": 1350,
+      "path": "archive/身心/身体不适与情绪波动_7d0a129d0584.md",
+      "sha256": "f31075d1c26e6b19e8c87fc64c1ce0626c62eb704e49b419c6cb1dd63d16ee75"
     },
     {
       "bytes": 902,
@@ -2038,11 +2063,6 @@
       "sha256": "401df023353b19c898ebea71540c9b9e25019404c03a7d3bab5a2905c72d110d"
     },
     {
-      "bytes": 1843,
-      "path": "dynamic/学业/2026-10-17 15-43-23 期末论文提交与放假计划_93bccc3be13f.md",
-      "sha256": "9134ac5bb6508667c907b6092962b672bdefa404fcd71aab89d7a0537ccae612"
-    },
-    {
       "bytes": 2180,
       "path": "dynamic/学业/2026-10-19 09-30-52 选校决策框架确定与不规则出血_168d6e069839.md",
       "sha256": "c254fab3c5ad82271803a486bbd45b4de480f09cee399c4f4889d5e325fba9c9"
@@ -2348,19 +2368,9 @@
       "sha256": "cc1239ddf23832870cba56dbecc53642a8901681150db76553d910e75f060ef6"
     },
     {
-      "bytes": 1890,
-      "path": "dynamic/社交/2026-10-19 08-36-50 犯罪学博主借身份事件误打误撞躲过_2387c72c1d3f.md",
-      "sha256": "2ee89a0ec4d2d2ec25962c667fa556fb2f549eb490cdf7ecdb8529576df8e1d4"
-    },
-    {
       "bytes": 2179,
       "path": "dynamic/社交/2026-10-21 09-11-25 香港朋友也申了墨大JD但在候补_7c1f37d8f54d.md",
       "sha256": "56680d01ad892990d0f8253f06132e0ca768f016053b1e5d73af64a9f6ef6fbc"
-    },
-    {
-      "bytes": 2394,
-      "path": "dynamic/社交/2026-10-21 12-06-54 犯罪学朋友论文全用GPT写本末倒置感慨_1f45142636c4.md",
-      "sha256": "ac7cddd10b903c9862ed13b797322af0a951a9d108369d603625cc7b5a3e5289"
     },
     {
       "bytes": 3376,
@@ -2376,16 +2386,6 @@
       "bytes": 2556,
       "path": "dynamic/认知/2026-11-03 17-20-26 凡丁关于宏大叙事漂泊与人生形态的深夜思考_f685f5eefdf7.md",
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
-    },
-    {
-      "bytes": 2624,
-      "path": "dynamic/购物/71只圆滚滚到货墨尔本开箱全记录_50f19a1c12de.md",
-      "sha256": "c9cc046de5884815c12f56f89e446d18186ecd236667d14d92b375980d0c89bb"
-    },
-    {
-      "bytes": 1349,
-      "path": "dynamic/身心/身体不适与情绪波动_7d0a129d0584.md",
-      "sha256": "0544ba26e1d4dd911b6752737a77a1777bb5bb294fccc58e933f5a61d77e6ad4"
     },
     {
       "bytes": 1471,
@@ -2618,11 +2618,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-20T01:41:54+00:00",
+  "generated_at": "2026-12-20T07:42:02+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1045936
+  "total_bytes": 1045941
 }
