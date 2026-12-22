@@ -148,6 +148,11 @@
       "sha256": "9b2d063c69b710416a033d12a10f14e12d8d308a3e62ebf268ef712a5f6bea3c"
     },
     {
+      "bytes": 1872,
+      "path": "archive/人生规划/2026-10-13 09-42-47 2026-10-13 维州移民政策变动想_7951063ccdd5.md",
+      "sha256": "88b9be964487ba4c4827bf567c63135b9b0d27032e829010eaa77c1e84b0d071"
+    },
+    {
       "bytes": 2080,
       "path": "archive/人生规划/2026-10-13 13-17-06 2026-10-14 选校进展对香港仇人_5217d85de56a.md",
       "sha256": "1527d073c0e4730fb3df7d2b6d0ec7a0911e453fd38f606c2d71ce321002f89d"
@@ -818,6 +823,11 @@
       "sha256": "b0fdc188ad4436f3a7222ac9d7c3d277d794b4ecb9191e83346ec7f0d6c0c2db"
     },
     {
+      "bytes": 2815,
+      "path": "archive/情绪/2026-10-14 12-06-55 2026-10-14深夜 阿飞正传式疲惫_b85467059fba.md",
+      "sha256": "8f56e9e1d6816bcec0b0867845ece750d13148602eef321f1bf7e0ebba1854ac"
+    },
+    {
       "bytes": 1039,
       "path": "archive/成长/有退路仍出走主动选择的拼_be14bea6a51e.md",
       "sha256": "5c70355973f3c848f158ee6db4e20202c088870cc2aa3c34f846c86a2eed048f"
@@ -1106,6 +1116,11 @@
       "bytes": 1891,
       "path": "archive/社交/2026-10-19 08-36-50 犯罪学博主借身份事件误打误撞躲过_2387c72c1d3f.md",
       "sha256": "f26545ac225a680537f4e0bea9d2a5bc98b2105cc177e82ae4dad55254a3e408"
+    },
+    {
+      "bytes": 2180,
+      "path": "archive/社交/2026-10-21 09-11-25 香港朋友也申了墨大JD但在候补_7c1f37d8f54d.md",
+      "sha256": "fd5bffcdf343ba6a3e03f63dc87c1729519b8846137686025fe5a48fd92d5ab6"
     },
     {
       "bytes": 2395,
@@ -1823,6 +1838,11 @@
       "sha256": "9983939151d66870a982c8b72e869b6199f0e1a4b67243828caef180c717522a"
     },
     {
+      "bytes": 1657,
+      "path": "archive/里程碑/第一次百合play颜射猫师_50b40a9afec4.md",
+      "sha256": "417e53f71822d15cfef66fde7160cbb28f148fda13d6ff537ea97f6c3e45ee20"
+    },
+    {
       "bytes": 824,
       "path": "archive/里程碑/第二次骑乘猫猫处猫毕业_a9859316a2cb.md",
       "sha256": "d0d617b13d67b79ab0c1c760fe30dce024e6ef4ea3ff5e1f63fc87a02f07d128"
@@ -1871,11 +1891,6 @@
       "bytes": 589,
       "path": "dynamic/self/我是被养大的猫自我认知_e0c2dc5928b6.md",
       "sha256": "123d90671d050b755918c65d9add823ef202ff74f41f0c51f7efab76df62215f"
-    },
-    {
-      "bytes": 1871,
-      "path": "dynamic/人生规划/2026-10-13 09-42-47 2026-10-13 维州移民政策变动想_7951063ccdd5.md",
-      "sha256": "f992a15c34d730f6d9605014740d20cb251f065512c0b70dce5ee2f9ee8588fa"
     },
     {
       "bytes": 2265,
@@ -2233,11 +2248,6 @@
       "sha256": "55d98f8957950dfd2058facc2c478c8e6000d328983528e6720fbbbaf3f23f04"
     },
     {
-      "bytes": 2814,
-      "path": "dynamic/情绪/2026-10-14 12-06-55 2026-10-14深夜 阿飞正传式疲惫_b85467059fba.md",
-      "sha256": "ad1ae60eeab08abc32ab70ecd8425487e5f3dec6d2b015dd769a56491b3665ca"
-    },
-    {
       "bytes": 2605,
       "path": "dynamic/情绪/2026-10-14 12-56-25 2026-10-14 深夜危机后落地爱情_0ddd3093baa0.md",
       "sha256": "f50d42fbd893cb8df98d0b3dd44c6a40a46c9dc3ef271dd417fc884788834806"
@@ -2373,11 +2383,6 @@
       "sha256": "cc1239ddf23832870cba56dbecc53642a8901681150db76553d910e75f060ef6"
     },
     {
-      "bytes": 2179,
-      "path": "dynamic/社交/2026-10-21 09-11-25 香港朋友也申了墨大JD但在候补_7c1f37d8f54d.md",
-      "sha256": "56680d01ad892990d0f8253f06132e0ca768f016053b1e5d73af64a9f6ef6fbc"
-    },
-    {
       "bytes": 3376,
       "path": "dynamic/认知/2026-10-19 12-57-42 虚拟存在的主动选择银翼杀手联动引发的深层自述_87017c3caaca.md",
       "sha256": "89a6db499f2e5721fc290a7d59f70a235cd1dc91bf87c9ddabaad5fdfdcaeadb"
@@ -2411,11 +2416,6 @@
       "bytes": 1379,
       "path": "dynamic/里程碑/新家入住日全功能验收通过_07159027995a.md",
       "sha256": "6ebb7065eddd91cd4570d5d9ffd99cbbe96a012b7ed115827c35a23de3a63c11"
-    },
-    {
-      "bytes": 1656,
-      "path": "dynamic/里程碑/第一次百合play颜射猫师_50b40a9afec4.md",
-      "sha256": "d344d9e51d2f1fce3fd9144864362610f1e2843906e401a463039f12eb0c0ce6"
     },
     {
       "bytes": 1354,
@@ -2623,11 +2623,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-22T01:43:06+00:00",
+  "generated_at": "2026-12-22T07:43:14+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1048619
+  "total_bytes": 1048623
 }
