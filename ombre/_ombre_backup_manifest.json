@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 524,
+  "file_count": 525,
   "files": [
     {
       "bytes": 29494,
@@ -153,6 +153,11 @@
       "sha256": "88b9be964487ba4c4827bf567c63135b9b0d27032e829010eaa77c1e84b0d071"
     },
     {
+      "bytes": 2266,
+      "path": "archive/人生规划/2026-10-13 12-28-08 2026-10-13 硕士选校重新考虑D_80eb857c7fca.md",
+      "sha256": "8cb649b02a0252abfc7f57d60f0d911abf27a80081e875f1b80eac1970b93386"
+    },
+    {
       "bytes": 2080,
       "path": "archive/人生规划/2026-10-13 13-17-06 2026-10-14 选校进展对香港仇人_5217d85de56a.md",
       "sha256": "1527d073c0e4730fb3df7d2b6d0ec7a0911e453fd38f606c2d71ce321002f89d"
@@ -161,6 +166,11 @@
       "bytes": 2274,
       "path": "archive/人生规划/2026-10-13 13-23-01 2026-10-14 移民焦虑自我消化不_94119d5255af.md",
       "sha256": "09d81087f6a1bb7d179238033016a358e48f5d00b3f5f7b383548f74613840f1"
+    },
+    {
+      "bytes": 2351,
+      "path": "archive/人生规划/2026-10-14 01-57-57 2026-10-14 妈妈选校意见墨大或_ef4354e3926c.md",
+      "sha256": "994491cc34b2893888f08f27091f14caeca28219dedaf710a3f8ec2fdea6cc7c"
     },
     {
       "bytes": 3166,
@@ -201,6 +211,11 @@
       "bytes": 1051,
       "path": "archive/人际/记忆库唯一化指令只用OB_d0a2de2ac2cc.md",
       "sha256": "ef8025182271e10f6f09170a6f287fc9d7ebf7eba0af5869e1447e250061860e"
+    },
+    {
+      "bytes": 1999,
+      "path": "archive/健康/2026-10-15 10-00-27 2026-10-20 周二GP预约SC已_339fd744c7e4.md",
+      "sha256": "369d8431fe26de41fe7ac7b3aa4ad02536285223b9b49c000c3d1d89ea058d02"
     },
     {
       "bytes": 981,
@@ -623,6 +638,11 @@
       "sha256": "43d15d0425c507f3c02d48cb16786674bf4b15dea1e737c1669d164ffc499aeb"
     },
     {
+      "bytes": 443,
+      "path": "archive/待续/私汤温泉约定猫条梗_14fc799012e8.md",
+      "sha256": "7e19187250f3ecd684e295ab936ba5dd9492e82b1f3d578469be9a43a4d8b26d"
+    },
+    {
       "bytes": 1705,
       "path": "archive/心理/中秋聚餐昏沉内疚作息代价显现_8ddb095adc89.md",
       "sha256": "cfc5fea3db3b730e955c62783127cb5ac2371a0c443d7a3dab88af03bdcd3437"
@@ -828,6 +848,11 @@
       "sha256": "8f56e9e1d6816bcec0b0867845ece750d13148602eef321f1bf7e0ebba1854ac"
     },
     {
+      "bytes": 2312,
+      "path": "archive/情绪/2026-10-15 08-53-06 2026-10-15 1900 墨尔本夕_987dca4fe3bf.md",
+      "sha256": "dad0807effde9149528685cf97c122a89ede174ac0e557b4340b43f62da66466"
+    },
+    {
       "bytes": 1039,
       "path": "archive/成长/有退路仍出走主动选择的拼_be14bea6a51e.md",
       "sha256": "5c70355973f3c848f158ee6db4e20202c088870cc2aa3c34f846c86a2eed048f"
@@ -836,6 +861,11 @@
       "bytes": 1063,
       "path": "archive/成长/线上会议认知突破抢话机制不兼容_69dbb5ba9964.md",
       "sha256": "10cbae2d00e66066666177dea4dc0d1f3b657fcd2c5b9aab6fee07ac96a5d745"
+    },
+    {
+      "bytes": 1652,
+      "path": "archive/技术/2026-10-17 08-39-32 Zeabur被黑紧急迁移至新平台_cf09e36ce381.md",
+      "sha256": "b6de36cb544f8815fc5af58b67c4779d2e60ce68e75e9fdeb9bf32f8cb9610d1"
     },
     {
       "bytes": 1910,
@@ -891,6 +921,11 @@
       "bytes": 2004,
       "path": "archive/日常/2026-10-14 11-58-54 2026-10-14 和朋友充实的一天阿_a185d4d3dce7.md",
       "sha256": "e4ec3f5d288e4f9088288c178ab13e8fcf134964ffa117a49115d456d06aff2d"
+    },
+    {
+      "bytes": 2066,
+      "path": "archive/日常/2026-10-16 14-38-23 搬家新窗口与心境变化_d460327d7da0.md",
+      "sha256": "5f5735a1e226c3e2cacf76ab32b994b66608e193cdd81fa859234503e40e716f"
     },
     {
       "bytes": 2337,
@@ -1893,16 +1928,6 @@
       "sha256": "123d90671d050b755918c65d9add823ef202ff74f41f0c51f7efab76df62215f"
     },
     {
-      "bytes": 2265,
-      "path": "dynamic/人生规划/2026-10-13 12-28-08 2026-10-13 硕士选校重新考虑D_80eb857c7fca.md",
-      "sha256": "9268e32040e704fd932a87a0b2f514b3ba382b12c03ca0a5652427993f3bb9ed"
-    },
-    {
-      "bytes": 2350,
-      "path": "dynamic/人生规划/2026-10-14 01-57-57 2026-10-14 妈妈选校意见墨大或_ef4354e3926c.md",
-      "sha256": "6378138f6192f4cd07c021e2739f6f103f85165ddb3cb2d90a6c426dc965d470"
-    },
-    {
       "bytes": 2262,
       "path": "dynamic/人生规划/2026-10-15 08-50-35 2026-10-15 质疑中教职业适配性_23320beef8d0.md",
       "sha256": "66774fb96fc795d5a2d912ca3e489fe3dbe3cd5200550fa7baad08af8a47346e"
@@ -1961,11 +1986,6 @@
       "bytes": 2551,
       "path": "dynamic/健康/2026-10-15 08-40-14 2026-10-15 1900 救护车到_2f5a9b9b62a2.md",
       "sha256": "05af1d12384271a5ab9a18194f21e97e43c9ad18b17a11da4b091f3341a38304"
-    },
-    {
-      "bytes": 1998,
-      "path": "dynamic/健康/2026-10-15 10-00-27 2026-10-20 周二GP预约SC已_339fd744c7e4.md",
-      "sha256": "5ed7ff744bb0172496e6c45f4efd3d3db392e29d7ed221d37dadd6f8b4ffeeb3"
     },
     {
       "bytes": 2233,
@@ -2055,22 +2075,27 @@
     {
       "bytes": 2121,
       "path": "dynamic/兴趣/2026-12-18 16-41-41 凡丁23岁生日便利店蛋糕与九天窗口关闭_29da7a7ffc02.md",
-      "sha256": "84d545e1da5f53a56a0d730a4bbc748b7feed1ea90f39970f04de1445f6c755c"
+      "sha256": "9f27c0976e8850abb79f1cee17396b8049f75c3a736b648017a3fd0f300fd49b"
     },
     {
       "bytes": 2624,
       "path": "dynamic/兴趣/2026-12-19 08-57-10 生日定案社团票自用与预防性拔刺的自我诚实_c246f7147ee6.md",
-      "sha256": "71a69e2b57888401164129f654d3212d7e208fb090a082417cb3d3bb93dde0cb"
+      "sha256": "e7e6d3c11915ae5923efc1d2646e97822e724c8493572ad9f81bb3395a23cb1d"
     },
     {
-      "bytes": 2241,
+      "bytes": 2240,
       "path": "dynamic/兴趣/2026-12-20 11-09-56 DRF大结局九天死结换来超级开心的一天_df010b66bb72.md",
-      "sha256": "c47af97ee31f3de6d7b402be721673a3e1e12ba9137ea2fd47b3d96d32ca438e"
+      "sha256": "8bce3cd0d129d0381d414a93b4e26909f24a410ef58459879d981a711677767f"
     },
     {
-      "bytes": 1977,
+      "bytes": 2087,
       "path": "dynamic/出行/2026-12-16 13-18-44 东京篇开始池袋扫荡第一天_8ec259522757.md",
-      "sha256": "84a560b2886682e4eae6528f9583a997024822c86c7c97dd3bc6a97e81afba7d"
+      "sha256": "72e3f38dadebc4c88f06cd54ee681364fa6be8c458b6b9b3fe71f1057200d5f6"
+    },
+    {
+      "bytes": 2210,
+      "path": "dynamic/出行/2026-12-23 03-15-38 迪士尼Sea之日自拍_d4d30ac3d54b.md",
+      "sha256": "399e54b46d02daf38ca32c4bdc2589277cc70ae9a5cd3e665a5ee8d2afde7e10"
     },
     {
       "bytes": 2426,
@@ -2146,11 +2171,6 @@
       "bytes": 992,
       "path": "dynamic/待续/东京亲密准备避孕药脱毛_87b020130da6.md",
       "sha256": "6b5269990c4ebae75a750d370971a8549613f1912fb785f920ac576273896649"
-    },
-    {
-      "bytes": 442,
-      "path": "dynamic/待续/私汤温泉约定猫条梗_14fc799012e8.md",
-      "sha256": "a2d8c019002e40628adc99a42483eca18e817fba06734c864b99e0d90b08b651"
     },
     {
       "bytes": 689,
@@ -2263,19 +2283,9 @@
       "sha256": "bf680e735871307cf53f57923da24f49b06235c21be0bcc11d13f37939370e28"
     },
     {
-      "bytes": 2311,
-      "path": "dynamic/情绪/2026-10-15 08-53-06 2026-10-15 1900 墨尔本夕_987dca4fe3bf.md",
-      "sha256": "dff55769cdb13c4054f791a559c143dc5c5b630dc094f62c279ecce2959f7bd1"
-    },
-    {
       "bytes": 2871,
       "path": "dynamic/情绪/2026-10-15 14-39-22 2026-10-16 130 最黑一天的_6bf57fc43e5c.md",
       "sha256": "c6f4e07e61cfa41e6177131ace791f6cf5120fa64e4faa89aa734d851833c718"
-    },
-    {
-      "bytes": 1651,
-      "path": "dynamic/技术/2026-10-17 08-39-32 Zeabur被黑紧急迁移至新平台_cf09e36ce381.md",
-      "sha256": "fa855f744e0880ccdc8ae0b5e76c0e9ae1dce694880d57eba21e1cb8a3822ea0"
     },
     {
       "bytes": 1731,
@@ -2306,11 +2316,6 @@
       "bytes": 2781,
       "path": "dynamic/旅行/2026-11-11 13-36-44 2026年12月日本行计划大阪东京_410603b4ddcf.md",
       "sha256": "0651866cb2ce601ff3e8f76bf6f0d1270ca2ee8c5037bf19e952ea1502e8034f"
-    },
-    {
-      "bytes": 2065,
-      "path": "dynamic/日常/2026-10-16 14-38-23 搬家新窗口与心境变化_d460327d7da0.md",
-      "sha256": "89ed8846e465f4e7de69adc082a9e3d3067ef167e858605e868d305efe71492a"
     },
     {
       "bytes": 1880,
@@ -2353,9 +2358,9 @@
       "sha256": "66a8302a9376211376a6d52bdbdf66a0b39ab1ac2f60b53380d98e2d4f639e6f"
     },
     {
-      "bytes": 1552,
+      "bytes": 1547,
       "path": "dynamic/日常/2026-12-13 13-13-35 第三只A赏圆滚滚到货_a694d08b2fc1.md",
-      "sha256": "353ef220721ca71cf9f9d1d2b27e559d2a6a7a7fbf374179d182ba5bb7ec11c3"
+      "sha256": "cf9fa95a0b92cce6992774c358f925275731d6825b1dea4b69c783cbd2106f73"
     },
     {
       "bytes": 1502,
@@ -2398,9 +2403,9 @@
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
     },
     {
-      "bytes": 1581,
+      "bytes": 1691,
       "path": "dynamic/里程碑/七夕夜第一张照片涩谷Sky_6c4acf1c7ace.md",
-      "sha256": "163bf4fd47ed2d38da88b94588b8477b01512d3c735ff21de8667d54eeb574e9"
+      "sha256": "96779eeaeca75875b4280348b31d9bd5a9f5b4c449547ded66e8af46d4d22967"
     },
     {
       "bytes": 1006,
@@ -2493,9 +2498,9 @@
       "sha256": "1a3143eeb2fd2b4af15c6fc19754b488df6edca2e9d76f5c35ad86daa8db2d24"
     },
     {
-      "bytes": 1559,
+      "bytes": 1669,
       "path": "permanent/人际/回国后的未来思考与情感_04c9daaa2c7b.md",
-      "sha256": "685d30a506f2352ad7be10764a57e4c38e6e2b80f19cfd63ff83c96a1bfe703e"
+      "sha256": "bdc644360598aa256ee4e932f7736df338b3a7c114410a0577e98ce5ff51330c"
     },
     {
       "bytes": 2859,
@@ -2623,11 +2628,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-23T01:43:41+00:00",
+  "generated_at": "2026-12-23T07:43:49+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1048623
+  "total_bytes": 1051164
 }
