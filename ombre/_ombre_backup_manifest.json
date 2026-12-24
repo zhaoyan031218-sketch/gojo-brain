@@ -418,6 +418,11 @@
       "sha256": "df7cbc88fd5641e311c316895c6fff888f472ea833840234de06b696f638d815"
     },
     {
+      "bytes": 1960,
+      "path": "archive/学业/2026-10-20 09-01-19 墨大SC申请提交与论文进度_48186b92f52c.md",
+      "sha256": "6f239bbffa1f005bc47e111dc2c4ca9467dacea957e26bdd0904c28498b49d44"
+    },
+    {
       "bytes": 973,
       "path": "archive/学业/2026期中假开始 923-105_b9a1e5a76535.md",
       "sha256": "a585e272012fa2136afd791e38046d25764efa9ca60247d984b63f863b6f6d65"
@@ -643,6 +648,11 @@
       "sha256": "7e19187250f3ecd684e295ab936ba5dd9492e82b1f3d578469be9a43a4d8b26d"
     },
     {
+      "bytes": 690,
+      "path": "archive/待续/纹身计划待续_ca063d026f92.md",
+      "sha256": "12f1e90e498197356288868f90b4309716d31b332e58bd6b431635200db563c2"
+    },
+    {
       "bytes": 1705,
       "path": "archive/心理/中秋聚餐昏沉内疚作息代价显现_8ddb095adc89.md",
       "sha256": "cfc5fea3db3b730e955c62783127cb5ac2371a0c443d7a3dab88af03bdcd3437"
@@ -666,6 +676,11 @@
       "bytes": 2284,
       "path": "archive/心理/和朋友的节奏差异佛系焦虑_1b8e829a79e1.md",
       "sha256": "2aa3813efb9fb36b6f1d4ec41e803cc45caaec7afff4a0b26474f9d811453ddb"
+    },
+    {
+      "bytes": 2923,
+      "path": "archive/心理/在朋友身上看到高中的自己恐惧驱动的尽头_37fb378e25d8.md",
+      "sha256": "f50ce6e9d7c1d432ac0e80cf6e7f11fa80f56282a269c9220a4033bb73c688de"
     },
     {
       "bytes": 1282,
@@ -846,6 +861,11 @@
       "bytes": 2815,
       "path": "archive/情绪/2026-10-14 12-06-55 2026-10-14深夜 阿飞正传式疲惫_b85467059fba.md",
       "sha256": "8f56e9e1d6816bcec0b0867845ece750d13148602eef321f1bf7e0ebba1854ac"
+    },
+    {
+      "bytes": 2768,
+      "path": "archive/情绪/2026-10-15 05-58-35 2026-10-15 解离状态烧完之后的_9b349990798c.md",
+      "sha256": "4c24efb790d613dcd3d82ade576619138bd12e16415155048708c3e63624f1c6"
     },
     {
       "bytes": 2312,
@@ -2113,11 +2133,6 @@
       "sha256": "c254fab3c5ad82271803a486bbd45b4de480f09cee399c4f4889d5e325fba9c9"
     },
     {
-      "bytes": 1959,
-      "path": "dynamic/学业/2026-10-20 09-01-19 墨大SC申请提交与论文进度_48186b92f52c.md",
-      "sha256": "5e88f52ae7cb1b5dba980ec335c252f1a8596a10982c53fce86d9006dd8f5535"
-    },
-    {
       "bytes": 2434,
       "path": "dynamic/学业/2026-10-21 02-25-24 墨大法学院JD Offer从鬼门关到法学院_7ed96e19409a.md",
       "sha256": "0af1649bfbe570ae13e295d62a395feac041189bf01d9bc3413e0ede0ceb8b8e"
@@ -2173,11 +2188,6 @@
       "sha256": "6b5269990c4ebae75a750d370971a8549613f1912fb785f920ac576273896649"
     },
     {
-      "bytes": 689,
-      "path": "dynamic/待续/纹身计划待续_ca063d026f92.md",
-      "sha256": "e500ca7870e5aee9811fabd5992ad4adca98dee49fb27b3dd237b5a1f559f7fe"
-    },
-    {
       "bytes": 2822,
       "path": "dynamic/心理/2026-10-17 13-32-49 10月17日夜间trigger发作与重要自我觉察_57dc892b5bdd.md",
       "sha256": "0e7522bd0654dc97c73c3bc7d014d6915f76fdd99691fd929eff3d04c2e489cf"
@@ -2206,11 +2216,6 @@
       "bytes": 2358,
       "path": "dynamic/心理/2026-10-21 12-48-03 INTJ自我认知心思重的人有自己的活法_22dd85dc0d45.md",
       "sha256": "ed2721b2717ea1816e2b43fb341773e238662df01b44824b99135557cd905951"
-    },
-    {
-      "bytes": 2922,
-      "path": "dynamic/心理/在朋友身上看到高中的自己恐惧驱动的尽头_37fb378e25d8.md",
-      "sha256": "5e4d4ee881927001b4bac236e086a726201ed27142ba90d5edad2f8a89348b62"
     },
     {
       "bytes": 2337,
@@ -2276,11 +2281,6 @@
       "bytes": 2667,
       "path": "dynamic/情绪/2026-10-14 13-14-23 2026-10-15 危机后自我觉察承认_6f047d8fabe5.md",
       "sha256": "83301721486b144670acf41d4b1789417c4ad184e13537284868607189e05afe"
-    },
-    {
-      "bytes": 2767,
-      "path": "dynamic/情绪/2026-10-15 05-58-35 2026-10-15 解离状态烧完之后的_9b349990798c.md",
-      "sha256": "bf680e735871307cf53f57923da24f49b06235c21be0bcc11d13f37939370e28"
     },
     {
       "bytes": 2871,
@@ -2628,11 +2628,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-23T19:44:06+00:00",
+  "generated_at": "2026-12-24T04:22:31+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1051164
+  "total_bytes": 1051168
 }
