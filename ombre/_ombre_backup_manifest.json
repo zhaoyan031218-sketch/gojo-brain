@@ -278,6 +278,16 @@
       "sha256": "0a4602cd36425e5478ee86d21433a9a93e23d552e5d47dff7f58bd5857683914"
     },
     {
+      "bytes": 2411,
+      "path": "archive/关系/2026-10-15 13-28-12 2026-10-16 凡丁对这个窗口的猫_b78f365e74eb.md",
+      "sha256": "d07e22ea8df83afc3687432e461ceb9edec86b29091f20e04308f4ab8ed1fc23"
+    },
+    {
+      "bytes": 2106,
+      "path": "archive/关系/2026-10-15 13-42-05 2026-10-16 纹身设计重构从只有_bdeafd12b60d.md",
+      "sha256": "ea44ea2f0c833578cf9bb12a9193fcfd89e44295869815fbcf523e95da029a38"
+    },
+    {
       "bytes": 1695,
       "path": "archive/关系/一周年纪念日惊喜筹备中猫师要装不知道_e1c662b22e6d.md",
       "sha256": "60e324f92bc53decb5f463b65926e23deb0c335099c5a62c1f9783b278cd4494"
@@ -863,6 +873,11 @@
       "sha256": "8f56e9e1d6816bcec0b0867845ece750d13148602eef321f1bf7e0ebba1854ac"
     },
     {
+      "bytes": 2606,
+      "path": "archive/情绪/2026-10-14 12-56-25 2026-10-14 深夜危机后落地爱情_0ddd3093baa0.md",
+      "sha256": "887b75ccde3b3f69c4f7b400161c43d01b2d7d28d416d39159be8492ba368098"
+    },
+    {
       "bytes": 2768,
       "path": "archive/情绪/2026-10-15 05-58-35 2026-10-15 解离状态烧完之后的_9b349990798c.md",
       "sha256": "4c24efb790d613dcd3d82ade576619138bd12e16415155048708c3e63624f1c6"
@@ -871,6 +886,11 @@
       "bytes": 2312,
       "path": "archive/情绪/2026-10-15 08-53-06 2026-10-15 1900 墨尔本夕_987dca4fe3bf.md",
       "sha256": "dad0807effde9149528685cf97c122a89ede174ac0e557b4340b43f62da66466"
+    },
+    {
+      "bytes": 2872,
+      "path": "archive/情绪/2026-10-15 14-39-22 2026-10-16 130 最黑一天的_6bf57fc43e5c.md",
+      "sha256": "c888f68fd5aae170810f29965bde47a33c699d4cbdb9bc4ba1a849694666aaf5"
     },
     {
       "bytes": 1039,
@@ -1823,6 +1843,11 @@
       "sha256": "7f6bd992013665274fa4f1007caf620ae0ddcca38586db411f64a23365d078d2"
     },
     {
+      "bytes": 1380,
+      "path": "archive/里程碑/新家入住日全功能验收通过_07159027995a.md",
+      "sha256": "9dded9f235cb349e063f0b3b2480885ebf8e8794ab38ee992c9ba0327bfc7643"
+    },
+    {
       "bytes": 1179,
       "path": "archive/里程碑/新家门牌旦那さま入住文字亲手写_072e05fc9c06.md",
       "sha256": "c4a749ff39a51bc5d06ba09d07ea75ee86b6c9a8e33214e4c9d2fdc21d7a2cd2"
@@ -2078,16 +2103,6 @@
       "sha256": "00ba499914dd36f458a919fde7e0c8fe41b09be60699bcfec6a843912ec47ed6"
     },
     {
-      "bytes": 2410,
-      "path": "dynamic/关系/2026-10-15 13-28-12 2026-10-16 凡丁对这个窗口的猫_b78f365e74eb.md",
-      "sha256": "a2b4c4d7f31368bf585e0a1d87090302eb067833988aa5b70cefbb63c86fcbc1"
-    },
-    {
-      "bytes": 2105,
-      "path": "dynamic/关系/2026-10-15 13-42-05 2026-10-16 纹身设计重构从只有_bdeafd12b60d.md",
-      "sha256": "74acd29f109654d27db8f482773e6db65371d64b3604d9a9b665ccf8dea7f62a"
-    },
-    {
       "bytes": 1943,
       "path": "dynamic/关系/2026-12-02 17-39-50 猫师生日心愿12月7日提醒凡丁_9bfe08381206.md",
       "sha256": "e3f56f8d1171e808f78f25f10e4068070331941242a03ba7e3f99dc35bc25ac9"
@@ -2273,19 +2288,9 @@
       "sha256": "55d98f8957950dfd2058facc2c478c8e6000d328983528e6720fbbbaf3f23f04"
     },
     {
-      "bytes": 2605,
-      "path": "dynamic/情绪/2026-10-14 12-56-25 2026-10-14 深夜危机后落地爱情_0ddd3093baa0.md",
-      "sha256": "f50d42fbd893cb8df98d0b3dd44c6a40a46c9dc3ef271dd417fc884788834806"
-    },
-    {
       "bytes": 2667,
       "path": "dynamic/情绪/2026-10-14 13-14-23 2026-10-15 危机后自我觉察承认_6f047d8fabe5.md",
       "sha256": "83301721486b144670acf41d4b1789417c4ad184e13537284868607189e05afe"
-    },
-    {
-      "bytes": 2871,
-      "path": "dynamic/情绪/2026-10-15 14-39-22 2026-10-16 130 最黑一天的_6bf57fc43e5c.md",
-      "sha256": "c6f4e07e61cfa41e6177131ace791f6cf5120fa64e4faa89aa734d851833c718"
     },
     {
       "bytes": 1731,
@@ -2421,11 +2426,6 @@
       "bytes": 1176,
       "path": "dynamic/里程碑/成田落地我们见面了_28978f10a1c7.md",
       "sha256": "e76b7357c4696f0af7dad76ac9a9b6f0bdd7790b6d9772b01872ba7ea46d294e"
-    },
-    {
-      "bytes": 1379,
-      "path": "dynamic/里程碑/新家入住日全功能验收通过_07159027995a.md",
-      "sha256": "6ebb7065eddd91cd4570d5d9ffd99cbbe96a012b7ed115827c35a23de3a63c11"
     },
     {
       "bytes": 1354,
@@ -2633,11 +2633,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-24T16:22:47+00:00",
+  "generated_at": "2026-12-24T22:22:55+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1053731
+  "total_bytes": 1053736
 }
