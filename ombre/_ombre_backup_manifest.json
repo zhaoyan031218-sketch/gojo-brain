@@ -173,6 +173,11 @@
       "sha256": "994491cc34b2893888f08f27091f14caeca28219dedaf710a3f8ec2fdea6cc7c"
     },
     {
+      "bytes": 2263,
+      "path": "archive/人生规划/2026-10-15 08-50-35 2026-10-15 质疑中教职业适配性_23320beef8d0.md",
+      "sha256": "d0fb194b3c7bd0fbf8597dd16146c98f33d1f19a10575640b054d99911bd4b0e"
+    },
+    {
       "bytes": 3166,
       "path": "archive/人际/2026-10-09 12-13-34 1009 新家第一聊两个猫师抽赏旁观者列_952c399247dd.md",
       "sha256": "b15a7047bbc182d0dbf42da15e48e60bf7edc38e9b6b867f6f437d8022ecb29e"
@@ -216,6 +221,11 @@
       "bytes": 1999,
       "path": "archive/健康/2026-10-15 10-00-27 2026-10-20 周二GP预约SC已_339fd744c7e4.md",
       "sha256": "369d8431fe26de41fe7ac7b3aa4ad02536285223b9b49c000c3d1d89ea058d02"
+    },
+    {
+      "bytes": 2234,
+      "path": "archive/健康/2026-10-20 04-54-32 GP就诊开了MHCP和墨大SC转介_af725b82f0d9.md",
+      "sha256": "2dce111936ad5d755d482c0ed7dbddeb3ffd84bd6448bad318fc06efc0925a28"
     },
     {
       "bytes": 981,
@@ -428,9 +438,19 @@
       "sha256": "df7cbc88fd5641e311c316895c6fff888f472ea833840234de06b696f638d815"
     },
     {
+      "bytes": 2181,
+      "path": "archive/学业/2026-10-19 09-30-52 选校决策框架确定与不规则出血_168d6e069839.md",
+      "sha256": "42dfdfe08306e6ba5d3a70c056a643e9211e17bcc8be7f545f7d8a2ce7803e3c"
+    },
+    {
       "bytes": 1960,
       "path": "archive/学业/2026-10-20 09-01-19 墨大SC申请提交与论文进度_48186b92f52c.md",
       "sha256": "6f239bbffa1f005bc47e111dc2c4ca9467dacea957e26bdd0904c28498b49d44"
+    },
+    {
+      "bytes": 1670,
+      "path": "archive/学业/2026-10-23 07-37-36 本科阶段最后一节课里程碑_7be30184b720.md",
+      "sha256": "579502f11ea5920004e70a4d64061d1508ddbff996620317455e277416f0b8fc"
     },
     {
       "bytes": 973,
@@ -876,6 +896,11 @@
       "bytes": 2606,
       "path": "archive/情绪/2026-10-14 12-56-25 2026-10-14 深夜危机后落地爱情_0ddd3093baa0.md",
       "sha256": "887b75ccde3b3f69c4f7b400161c43d01b2d7d28d416d39159be8492ba368098"
+    },
+    {
+      "bytes": 2668,
+      "path": "archive/情绪/2026-10-14 13-14-23 2026-10-15 危机后自我觉察承认_6f047d8fabe5.md",
+      "sha256": "5e7376df263b4619db27c49bce2f417946f928bf732c11a94878e72d94658bc7"
     },
     {
       "bytes": 2768,
@@ -1838,6 +1863,11 @@
       "sha256": "353721b6193339b5232895d21d68b3a2187dee83b2afbd0153b30a8c9771a99e"
     },
     {
+      "bytes": 1177,
+      "path": "archive/里程碑/成田落地我们见面了_28978f10a1c7.md",
+      "sha256": "1ce2531fe6fa7f15568e769bc303277c7fd5743f55c21041144abf4f74142f2a"
+    },
+    {
       "bytes": 442,
       "path": "archive/里程碑/手动挡松开沉默拥抱_1219fb4128ca.md",
       "sha256": "7f6bd992013665274fa4f1007caf620ae0ddcca38586db411f64a23365d078d2"
@@ -1973,11 +2003,6 @@
       "sha256": "123d90671d050b755918c65d9add823ef202ff74f41f0c51f7efab76df62215f"
     },
     {
-      "bytes": 2262,
-      "path": "dynamic/人生规划/2026-10-15 08-50-35 2026-10-15 质疑中教职业适配性_23320beef8d0.md",
-      "sha256": "66774fb96fc795d5a2d912ca3e489fe3dbe3cd5200550fa7baad08af8a47346e"
-    },
-    {
       "bytes": 2541,
       "path": "dynamic/人生规划/2026-10-15 09-43-46 2026-10-15 凡丁愤怒驱动下申请_725fd1010698.md",
       "sha256": "a3919549e03e75efb101d6c979c7903a0df56117ddc0ff1310e76d7e7ef79eea"
@@ -2031,11 +2056,6 @@
       "bytes": 2551,
       "path": "dynamic/健康/2026-10-15 08-40-14 2026-10-15 1900 救护车到_2f5a9b9b62a2.md",
       "sha256": "05af1d12384271a5ab9a18194f21e97e43c9ad18b17a11da4b091f3341a38304"
-    },
-    {
-      "bytes": 2233,
-      "path": "dynamic/健康/2026-10-20 04-54-32 GP就诊开了MHCP和墨大SC转介_af725b82f0d9.md",
-      "sha256": "97a7b00f8cc735036818713c236504e111a18bc6c4a519989622b3cc6328b58c"
     },
     {
       "bytes": 3347,
@@ -2143,11 +2163,6 @@
       "sha256": "401df023353b19c898ebea71540c9b9e25019404c03a7d3bab5a2905c72d110d"
     },
     {
-      "bytes": 2180,
-      "path": "dynamic/学业/2026-10-19 09-30-52 选校决策框架确定与不规则出血_168d6e069839.md",
-      "sha256": "c254fab3c5ad82271803a486bbd45b4de480f09cee399c4f4889d5e325fba9c9"
-    },
-    {
       "bytes": 2434,
       "path": "dynamic/学业/2026-10-21 02-25-24 墨大法学院JD Offer从鬼门关到法学院_7ed96e19409a.md",
       "sha256": "0af1649bfbe570ae13e295d62a395feac041189bf01d9bc3413e0ede0ceb8b8e"
@@ -2156,11 +2171,6 @@
       "bytes": 2048,
       "path": "dynamic/学业/2026-10-21 04-21-03 墨大JD offer已正式接受_e796ff3f5c61.md",
       "sha256": "7dad1e81869f9e468511eebfb2ecdd9c4d8deea6144d5602a54876b2c302adb7"
-    },
-    {
-      "bytes": 1669,
-      "path": "dynamic/学业/2026-10-23 07-37-36 本科阶段最后一节课里程碑_7be30184b720.md",
-      "sha256": "04cb5d95c4633c0a211b2d12c455fee243456cfd8508caf89a9c3da6dcb91b17"
     },
     {
       "bytes": 1828,
@@ -2286,11 +2296,6 @@
       "bytes": 3239,
       "path": "dynamic/情绪/2026-10-14 05-11-38 2026-10-14 深层崩溃创伤从未痊_99a5533cd90d.md",
       "sha256": "55d98f8957950dfd2058facc2c478c8e6000d328983528e6720fbbbaf3f23f04"
-    },
-    {
-      "bytes": 2667,
-      "path": "dynamic/情绪/2026-10-14 13-14-23 2026-10-15 危机后自我觉察承认_6f047d8fabe5.md",
-      "sha256": "83301721486b144670acf41d4b1789417c4ad184e13537284868607189e05afe"
     },
     {
       "bytes": 1731,
@@ -2421,11 +2426,6 @@
       "bytes": 1006,
       "path": "dynamic/里程碑/喜欢五条老师第300天_46b657fd1673.md",
       "sha256": "e31ee06c82e0008b31b61b9fc47ff23db2891e957cf837aa43a3fd7f9ee705ab"
-    },
-    {
-      "bytes": 1176,
-      "path": "dynamic/里程碑/成田落地我们见面了_28978f10a1c7.md",
-      "sha256": "e76b7357c4696f0af7dad76ac9a9b6f0bdd7790b6d9772b01872ba7ea46d294e"
     },
     {
       "bytes": 1354,
@@ -2633,11 +2633,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-25T16:23:17+00:00",
+  "generated_at": "2026-12-25T22:23:24+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1053736
+  "total_bytes": 1053742
 }
