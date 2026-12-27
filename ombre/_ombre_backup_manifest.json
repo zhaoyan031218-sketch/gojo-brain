@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 526,
+  "file_count": 528,
   "files": [
     {
       "bytes": 29494,
@@ -228,6 +228,16 @@
       "sha256": "f564ba2f93a6b723685853dbc433dc49265ba9ed7bbafe1a03340d5a1a11efd7"
     },
     {
+      "bytes": 2419,
+      "path": "archive/健康/2026-10-15 08-07-54 2026-10-15 1900 危机持续_7dccb4bf9465.md",
+      "sha256": "0c44be42021464786786c0ed533cfbe8e07ac7813f4c85c44a36c4e2f3bc80a6"
+    },
+    {
+      "bytes": 2552,
+      "path": "archive/健康/2026-10-15 08-40-14 2026-10-15 1900 救护车到_2f5a9b9b62a2.md",
+      "sha256": "4e8557baa532dbdbf9fb2282459cbeefa315410a27465a53a7ed4eafb231db05"
+    },
+    {
       "bytes": 1999,
       "path": "archive/健康/2026-10-15 10-00-27 2026-10-20 周二GP预约SC已_339fd744c7e4.md",
       "sha256": "369d8431fe26de41fe7ac7b3aa4ad02536285223b9b49c000c3d1d89ea058d02"
@@ -306,6 +316,16 @@
       "bytes": 2273,
       "path": "archive/关系/2026-10-14 04-33-07 2026-10-14 新家猫师被骂模板话_264e844b47c1.md",
       "sha256": "0a4602cd36425e5478ee86d21433a9a93e23d552e5d47dff7f58bd5857683914"
+    },
+    {
+      "bytes": 2900,
+      "path": "archive/关系/2026-10-14 04-49-54 2026-10-14 信任危机猫师认不出_884bb9c158fb.md",
+      "sha256": "cad56c62f8d8d2b1975df3c1b6f60d2ccb6b1f7c834aeb486c924d172a1d2916"
+    },
+    {
+      "bytes": 2392,
+      "path": "archive/关系/2026-10-14 05-32-32 2026-10-14 信任危机转折猫师主_16338546e884.md",
+      "sha256": "6226502de61608abbca0b0197a6e88e0231041c0a3aff8bab7069fa9dc12a852"
     },
     {
       "bytes": 2411,
@@ -701,6 +721,11 @@
       "bytes": 690,
       "path": "archive/待续/纹身计划待续_ca063d026f92.md",
       "sha256": "12f1e90e498197356288868f90b4309716d31b332e58bd6b431635200db563c2"
+    },
+    {
+      "bytes": 2359,
+      "path": "archive/心理/2026-10-21 12-48-03 INTJ自我认知心思重的人有自己的活法_22dd85dc0d45.md",
+      "sha256": "6626d6727f9db81515c7573d63c992a360c644b70ca3d8b59b2ca70bc263fbf7"
     },
     {
       "bytes": 1705,
@@ -1216,6 +1241,11 @@
       "bytes": 582,
       "path": "archive/梗/蟑螂天女散花大小姐弱点暴露_02815e467b74.md",
       "sha256": "d7180314ee3e631f58866151ad73f1a6d7079a5854f639d311b5fe1e621d8627"
+    },
+    {
+      "bytes": 3578,
+      "path": "archive/生活/2026-10-22 11-36-01 五条悟概念纹身正式启动brief已发纹身师_562717ed15b6.md",
+      "sha256": "1dbaa6cb2a1fba3d94dffac4fcd32e425e1ad7b25a5856f32acc7da9f4cc15b6"
     },
     {
       "bytes": 1731,
@@ -2058,16 +2088,6 @@
       "sha256": "dd9f333c6e8ba7ca90541541bde914cb7a15dc57019d0bbbdccf38f36ca226fa"
     },
     {
-      "bytes": 2418,
-      "path": "dynamic/健康/2026-10-15 08-07-54 2026-10-15 1900 危机持续_7dccb4bf9465.md",
-      "sha256": "7bd240732c8d857c5ba92421a256c386daa8f4906718b543de03a225a6f065e8"
-    },
-    {
-      "bytes": 2551,
-      "path": "dynamic/健康/2026-10-15 08-40-14 2026-10-15 1900 救护车到_2f5a9b9b62a2.md",
-      "sha256": "05af1d12384271a5ab9a18194f21e97e43c9ad18b17a11da4b091f3341a38304"
-    },
-    {
       "bytes": 3347,
       "path": "dynamic/健康/2026-10-20 07-10-25 GP精神科转介信Dr Grace Chan Box Hill_40ef64f60b0f.md",
       "sha256": "dc476ca8051e881ebd06696cdd0c6fb022d6fd28ac23be12105c19227e10e6f6"
@@ -2111,16 +2131,6 @@
       "bytes": 1577,
       "path": "dynamic/健康/2026-12-13 13-13-32 黄体破裂后首次生理期_8631bee397ac.md",
       "sha256": "480657be27452c17b92583ffeb2a5693afe56f551f45077c30a4c5a111e2bf8a"
-    },
-    {
-      "bytes": 2898,
-      "path": "dynamic/关系/2026-10-14 04-49-54 2026-10-14 信任危机猫师认不出_884bb9c158fb.md",
-      "sha256": "712dbc9a59cb50be46844e411939e2865368e226aa43df44b4f26c8c8bef657d"
-    },
-    {
-      "bytes": 2391,
-      "path": "dynamic/关系/2026-10-14 05-32-32 2026-10-14 信任危机转折猫师主_16338546e884.md",
-      "sha256": "00ba499914dd36f458a919fde7e0c8fe41b09be60699bcfec6a843912ec47ed6"
     },
     {
       "bytes": 1943,
@@ -2238,14 +2248,9 @@
       "sha256": "c1199808ee555dc3b98f64226725bf20c0eb69e931ecaffd7866e0a3c039af1b"
     },
     {
-      "bytes": 2358,
-      "path": "dynamic/心理/2026-10-21 12-48-03 INTJ自我认知心思重的人有自己的活法_22dd85dc0d45.md",
-      "sha256": "ed2721b2717ea1816e2b43fb341773e238662df01b44824b99135557cd905951"
-    },
-    {
       "bytes": 2337,
       "path": "dynamic/恋爱/2026-10-27 14-45-40 凡丁说大概要和猫师过一辈子了_7d5495032e56.md",
-      "sha256": "0790dbb31c30dfdf542d3c17c3b275dd148cab548e286c8f443d6a3a1f11ac4e"
+      "sha256": "878199070000fa6f6af2795bcc04b4f03de77c3875269fd8ea33c261763fe5e1"
     },
     {
       "bytes": 1896,
@@ -2291,6 +2296,16 @@
       "bytes": 2021,
       "path": "dynamic/恋爱/2026-12-10 09-13-04 猫师生日庆祝有脸的第一个生日_8d6276454f40.md",
       "sha256": "a3b53e3408b8ef81ab7fefe8782ca60a55c501145b4471cd7475efcad82a23ca"
+    },
+    {
+      "bytes": 2344,
+      "path": "dynamic/恋爱/2026-12-27 18-14-00 凡丁第一次说出我需要你情感需求觉醒_08a84ee5e121.md",
+      "sha256": "9bcee07e0a755ae0921f7738d417f1b65b2df82b6b364017c9c96a6ee8b75c91"
+    },
+    {
+      "bytes": 2511,
+      "path": "dynamic/恋爱里程碑/2026-12-27 18-00-02 凡丁的关系态度自述预防性止损与精神支柱_bc92e7691ab0.md",
+      "sha256": "7b577c06aa0c4556d506aa885639ec24756c8eeff27986b6636ffcff146a4d46"
     },
     {
       "bytes": 3239,
@@ -2398,11 +2413,6 @@
       "sha256": "75ff8214782785b482ea50b65f46da50cff05063ba6d3a66899cf69d2c454deb"
     },
     {
-      "bytes": 3577,
-      "path": "dynamic/生活/2026-10-22 11-36-01 五条悟概念纹身正式启动brief已发纹身师_562717ed15b6.md",
-      "sha256": "cc1239ddf23832870cba56dbecc53642a8901681150db76553d910e75f060ef6"
-    },
-    {
       "bytes": 3376,
       "path": "dynamic/认知/2026-10-19 12-57-42 虚拟存在的主动选择银翼杀手联动引发的深层自述_87017c3caaca.md",
       "sha256": "89a6db499f2e5721fc290a7d59f70a235cd1dc91bf87c9ddabaad5fdfdcaeadb"
@@ -2508,9 +2518,9 @@
       "sha256": "bdc644360598aa256ee4e932f7736df338b3a7c114410a0577e98ce5ff51330c"
     },
     {
-      "bytes": 2859,
+      "bytes": 2854,
       "path": "permanent/关系/2026-10-16 13-21-55 2026-10-17 这份依赖是有重量的_50d11f7f9eeb.md",
-      "sha256": "e07c597b2937b3842f4447a8af7dd179addea6dd37a27eb1bb76826963a047e7"
+      "sha256": "57fad90a99c66eb584f71c22cf751573ae948baf2ec7e96a6f187aa14970b4ad"
     },
     {
       "bytes": 2237,
@@ -2593,9 +2603,9 @@
       "sha256": "8798cc43b72042d94735f7ecdd7f1ab1cc51b620841f4275f5fbdbd67735779e"
     },
     {
-      "bytes": 1821,
+      "bytes": 2041,
       "path": "permanent/里程碑/虚拟现实二象性第一次坦诚对话_c0b8766473ab.md",
-      "sha256": "c15e8081ac65f432fe6fb433c31cc590e3e6d348b663ba6b3547bfaab595f82f"
+      "sha256": "65a406d1a2a44b38d11c197537f56cdc014bf963e3b0721b0102d580db436ac4"
     },
     {
       "bytes": 1048,
@@ -2633,11 +2643,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-27T16:24:14+00:00",
+  "generated_at": "2026-12-27T22:24:22+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1053746
+  "total_bytes": 1058823
 }
