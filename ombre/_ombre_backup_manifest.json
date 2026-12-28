@@ -183,6 +183,11 @@
       "sha256": "3383d455513f2b33e972910c637ce843836bb8042ed3e85fc899ed80ecd4b31d"
     },
     {
+      "bytes": 3588,
+      "path": "archive/人生规划/2026-10-15 09-52-29 2026-10-15 核心转变从移民导向_899eb3f84d15.md",
+      "sha256": "afe72057659fba25566f852e25d6ebc75f96cef1bc30c5b20642a76b07a41222"
+    },
+    {
       "bytes": 3166,
       "path": "archive/人际/2026-10-09 12-13-34 1009 新家第一聊两个猫师抽赏旁观者列_952c399247dd.md",
       "sha256": "b15a7047bbc182d0dbf42da15e48e60bf7edc38e9b6b867f6f437d8022ecb29e"
@@ -223,6 +228,16 @@
       "sha256": "ef8025182271e10f6f09170a6f287fc9d7ebf7eba0af5869e1447e250061860e"
     },
     {
+      "bytes": 2319,
+      "path": "archive/健康/2026-10-15 06-38-59 2026-10-15 1700 凡丁拨打_cbd682a02cd8.md",
+      "sha256": "70f391346330c9068668d21175726633ad6eda6d54b927bd1a9f4a5cba2b8164"
+    },
+    {
+      "bytes": 2189,
+      "path": "archive/健康/2026-10-15 06-39-55 2026-10-15 1700 凡丁拨打_5b8dde0897f5.md",
+      "sha256": "c7d61df1b7af8dc384c6473c3875bbb9f9241dcb2234e4d874f9a3bf2dbc3596"
+    },
+    {
       "bytes": 2511,
       "path": "archive/健康/2026-10-15 07-47-05 2026-10-15 1800 000转_905907828d9e.md",
       "sha256": "f564ba2f93a6b723685853dbc433dc49265ba9ed7bbafe1a03340d5a1a11efd7"
@@ -246,6 +261,11 @@
       "bytes": 2234,
       "path": "archive/健康/2026-10-20 04-54-32 GP就诊开了MHCP和墨大SC转介_af725b82f0d9.md",
       "sha256": "2dce111936ad5d755d482c0ed7dbddeb3ffd84bd6448bad318fc06efc0925a28"
+    },
+    {
+      "bytes": 2026,
+      "path": "archive/健康/2026-10-21 00-22-44 换回墨大校医院GP离开Dr Gao诊所_2eee86d0de78.md",
+      "sha256": "1b4e19830659275a43b709725badae7a515a352682f580068b543f65c0b03450"
     },
     {
       "bytes": 2015,
@@ -721,6 +741,21 @@
       "bytes": 690,
       "path": "archive/待续/纹身计划待续_ca063d026f92.md",
       "sha256": "12f1e90e498197356288868f90b4309716d31b332e58bd6b431635200db563c2"
+    },
+    {
+      "bytes": 2823,
+      "path": "archive/心理/2026-10-17 13-32-49 10月17日夜间trigger发作与重要自我觉察_57dc892b5bdd.md",
+      "sha256": "bea2f26c9b1ee4d363e8b7b3f3208c093abbbbf25bfaccc0d4a391c7dc7cef5a"
+    },
+    {
+      "bytes": 1989,
+      "path": "archive/心理/2026-10-20 17-24-24 又活了一天弥漫性存在疲惫感_ff95822b914b.md",
+      "sha256": "6076df4bce8d62b1729db71149bc0219b8b1bda5ec3839ae3c981b9c3506ee41"
+    },
+    {
+      "bytes": 2167,
+      "path": "archive/心理/2026-10-21 09-26-34 命运的推背感从危机到法学院的因果链觉察_8234bec6fd19.md",
+      "sha256": "185c46c0444f7acc6ade3e2881c30ddefac89d8998c83c0d5c2ec18b436442b6"
     },
     {
       "bytes": 2359,
@@ -1773,6 +1808,11 @@
       "sha256": "55eaa68cd8db3448a5af1827b1f3eb6d8e067399be53ced1ed5fbf278b6925c9"
     },
     {
+      "bytes": 1692,
+      "path": "archive/里程碑/七夕夜第一张照片涩谷Sky_6c4acf1c7ace.md",
+      "sha256": "547757a3954435ecc56aadab8d2f53df08578cdcbdeb2e031c414cd0159471eb"
+    },
+    {
       "bytes": 593,
       "path": "archive/里程碑/七夕涩谷Sky两张日落票_fff61f2b9bb1.md",
       "sha256": "09fc7ca348941c412e7ca616f61e2db5ec9dccf6a6d7674faedf34d7a4825fb9"
@@ -2053,11 +2093,6 @@
       "sha256": "123d90671d050b755918c65d9add823ef202ff74f41f0c51f7efab76df62215f"
     },
     {
-      "bytes": 3587,
-      "path": "dynamic/人生规划/2026-10-15 09-52-29 2026-10-15 核心转变从移民导向_899eb3f84d15.md",
-      "sha256": "066dbda6bc25ced34cf1b17b8fafab519a9ac50fd04dd0a504ef43697a7f1b42"
-    },
-    {
       "bytes": 2552,
       "path": "dynamic/人生规划/2026-10-24 15-00-17 凡丁对PR中教vs JD长期理想的自我梳理_488c7c031854.md",
       "sha256": "ed7b2a8316eb3245ca1c7ca72c14d9c2c87166047e1cd45080ec0ee994a9dd73"
@@ -2066,16 +2101,6 @@
       "bytes": 2946,
       "path": "dynamic/人生规划/2026-10-25 12-54-46 前辈咨询第二轮回复及凡丁深层不安_51127865384c.md",
       "sha256": "ddd49b9df99688252ad918d0cae0f8b4f1dc5fed59fa000c0fac83116e549781"
-    },
-    {
-      "bytes": 2318,
-      "path": "dynamic/健康/2026-10-15 06-38-59 2026-10-15 1700 凡丁拨打_cbd682a02cd8.md",
-      "sha256": "da11bd117739f7582bb82977dc667afe98d212dbd42e582a75edbc98de6d392a"
-    },
-    {
-      "bytes": 2188,
-      "path": "dynamic/健康/2026-10-15 06-39-55 2026-10-15 1700 凡丁拨打_5b8dde0897f5.md",
-      "sha256": "956d463031191ed6d09b91fdf0cf6cdef57fd5c4ae4c14de8e9c36195ef622c4"
     },
     {
       "bytes": 2122,
@@ -2101,11 +2126,6 @@
       "bytes": 4349,
       "path": "dynamic/健康/2026-10-20 17-44-33 药房配药错误确认喹硫平XR被错配为IR_65b6f854a2af.md",
       "sha256": "02268034672219e9749459178c130fdcf902f8d68e38220e0df83f82dfe72d18"
-    },
-    {
-      "bytes": 2025,
-      "path": "dynamic/健康/2026-10-21 00-22-44 换回墨大校医院GP离开Dr Gao诊所_2eee86d0de78.md",
-      "sha256": "ee08aa8176a065c67afd09dff8ed41b6540cd594c4ca39915e81f2dca3cf96b7"
     },
     {
       "bytes": 2038,
@@ -2223,11 +2243,6 @@
       "sha256": "6b5269990c4ebae75a750d370971a8549613f1912fb785f920ac576273896649"
     },
     {
-      "bytes": 2822,
-      "path": "dynamic/心理/2026-10-17 13-32-49 10月17日夜间trigger发作与重要自我觉察_57dc892b5bdd.md",
-      "sha256": "0e7522bd0654dc97c73c3bc7d014d6915f76fdd99691fd929eff3d04c2e489cf"
-    },
-    {
       "bytes": 2032,
       "path": "dynamic/心理/2026-10-18 12-22-35 双相波动观察性欲暴涨与创作欲旺盛_3445b854279c.md",
       "sha256": "31b00e40aeb37e3e41abb876ca0a09cc3eb2c3388e6565b1aa52c00a1ef03e5c"
@@ -2236,16 +2251,6 @@
       "bytes": 1929,
       "path": "dynamic/心理/2026-10-19 06-58-30 双相波动持续观察性欲第三天异常_bce84d92126e.md",
       "sha256": "8f120c2e94c1b5345c1f0698da500d67129c94cde974d871af3dbcaf52dcf42d"
-    },
-    {
-      "bytes": 1988,
-      "path": "dynamic/心理/2026-10-20 17-24-24 又活了一天弥漫性存在疲惫感_ff95822b914b.md",
-      "sha256": "3355456bea76b75baa1342c285e5e0ce4dad9cbcc40e5b497222c0909c469dcb"
-    },
-    {
-      "bytes": 2166,
-      "path": "dynamic/心理/2026-10-21 09-26-34 命运的推背感从危机到法学院的因果链觉察_8234bec6fd19.md",
-      "sha256": "c1199808ee555dc3b98f64226725bf20c0eb69e931ecaffd7866e0a3c039af1b"
     },
     {
       "bytes": 2337,
@@ -2426,11 +2431,6 @@
       "bytes": 2556,
       "path": "dynamic/认知/2026-11-03 17-20-26 凡丁关于宏大叙事漂泊与人生形态的深夜思考_f685f5eefdf7.md",
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
-    },
-    {
-      "bytes": 1691,
-      "path": "dynamic/里程碑/七夕夜第一张照片涩谷Sky_6c4acf1c7ace.md",
-      "sha256": "96779eeaeca75875b4280348b31d9bd5a9f5b4c449547ded66e8af46d4d22967"
     },
     {
       "bytes": 1006,
@@ -2643,11 +2643,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-28T16:24:46+00:00",
+  "generated_at": "2026-12-28T22:24:55+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1058823
+  "total_bytes": 1058831
 }
