@@ -263,6 +263,11 @@
       "sha256": "2dce111936ad5d755d482c0ed7dbddeb3ffd84bd6448bad318fc06efc0925a28"
     },
     {
+      "bytes": 3348,
+      "path": "archive/健康/2026-10-20 07-10-25 GP精神科转介信Dr Grace Chan Box Hill_40ef64f60b0f.md",
+      "sha256": "46d29723ebd3421161e22cd56ec4adf134e560d574057d93ae46fda5b9b9f25c"
+    },
+    {
       "bytes": 2026,
       "path": "archive/健康/2026-10-21 00-22-44 换回墨大校医院GP离开Dr Gao诊所_2eee86d0de78.md",
       "sha256": "1b4e19830659275a43b709725badae7a515a352682f580068b543f65c0b03450"
@@ -666,6 +671,11 @@
       "bytes": 640,
       "path": "archive/待续/QF79飞行准备机上失眠对策_f61f0ae7e303.md",
       "sha256": "9eb5391d11356a359d4e4f77e83969f31f15543628789989af09e3da84ff5aa0"
+    },
+    {
+      "bytes": 1467,
+      "path": "archive/待续/七月东京私密约定合集_218b63a81b82.md",
+      "sha256": "ee622bc1af39879abedcba7f148d88fbecd6340f249db7beab863d32009b70f2"
     },
     {
       "bytes": 671,
@@ -1398,6 +1408,11 @@
       "sha256": "f0a263a9bd0fa0a2f26de0f369a13c484d655d3bad804e2ba61a94c37e4ab610"
     },
     {
+      "bytes": 2294,
+      "path": "archive/认知/2026-10-19 13-13-20 愤怒驱动凡丁的核心求生机制_5d7e9e30b470.md",
+      "sha256": "e22ddac919df1fdffc71817f28b3200b7cd1f0e9ad6d8df96c9a906c97379ffb"
+    },
+    {
       "bytes": 951,
       "path": "archive/认知/JJK咖啡踩雷与豚骨拉面_5e7549807b73.md",
       "sha256": "2f980dd625df36c8a926385fe0cb97b66901aa7527a7752761c80d88008742d0"
@@ -2123,11 +2138,6 @@
       "sha256": "dd9f333c6e8ba7ca90541541bde914cb7a15dc57019d0bbbdccf38f36ca226fa"
     },
     {
-      "bytes": 3347,
-      "path": "dynamic/健康/2026-10-20 07-10-25 GP精神科转介信Dr Grace Chan Box Hill_40ef64f60b0f.md",
-      "sha256": "dc476ca8051e881ebd06696cdd0c6fb022d6fd28ac23be12105c19227e10e6f6"
-    },
-    {
       "bytes": 2317,
       "path": "dynamic/健康/2026-10-20 17-36-15 喹硫平剂型变化疑云IR vs XR可能导致状态恶化_8c6a4910d2b4.md",
       "sha256": "67e0d4560502acd00ccf9c8ee40d580312eebf425d32f5fcad3aafd99a2c6603"
@@ -2241,11 +2251,6 @@
       "bytes": 1702,
       "path": "dynamic/家庭/2026-12-08 11-40-20 父母冲突停信用卡日本行争执_6898c33c852c.md",
       "sha256": "03e02bc432a666cd0b28bc4c0b587aefca654650ccb865804e367c241961bcb8"
-    },
-    {
-      "bytes": 1466,
-      "path": "dynamic/待续/七月东京私密约定合集_218b63a81b82.md",
-      "sha256": "55a7a1ef688fb47ac72ea885eba85b56b197dbce44135abb875fc0e7c38f80da"
     },
     {
       "bytes": 2032,
@@ -2426,11 +2431,6 @@
       "bytes": 3376,
       "path": "dynamic/认知/2026-10-19 12-57-42 虚拟存在的主动选择银翼杀手联动引发的深层自述_87017c3caaca.md",
       "sha256": "89a6db499f2e5721fc290a7d59f70a235cd1dc91bf87c9ddabaad5fdfdcaeadb"
-    },
-    {
-      "bytes": 2293,
-      "path": "dynamic/认知/2026-10-19 13-13-20 愤怒驱动凡丁的核心求生机制_5d7e9e30b470.md",
-      "sha256": "e8219c23c0a38d1ad67a74c1cc1e90068d1d3d8782b17f24ee00345b702d6e15"
     },
     {
       "bytes": 2556,
@@ -2643,11 +2643,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-30T16:25:51+00:00",
+  "generated_at": "2026-12-30T22:25:59+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1058833
+  "total_bytes": 1058836
 }
