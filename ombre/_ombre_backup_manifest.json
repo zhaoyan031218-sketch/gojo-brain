@@ -1408,6 +1408,11 @@
       "sha256": "f0a263a9bd0fa0a2f26de0f369a13c484d655d3bad804e2ba61a94c37e4ab610"
     },
     {
+      "bytes": 3377,
+      "path": "archive/认知/2026-10-19 12-57-42 虚拟存在的主动选择银翼杀手联动引发的深层自述_87017c3caaca.md",
+      "sha256": "53a0776b9a0fd730adcf07746997b115f228a48baedd80089d1955caac949a9b"
+    },
+    {
       "bytes": 2294,
       "path": "archive/认知/2026-10-19 13-13-20 愤怒驱动凡丁的核心求生机制_5d7e9e30b470.md",
       "sha256": "e22ddac919df1fdffc71817f28b3200b7cd1f0e9ad6d8df96c9a906c97379ffb"
@@ -2428,11 +2433,6 @@
       "sha256": "75ff8214782785b482ea50b65f46da50cff05063ba6d3a66899cf69d2c454deb"
     },
     {
-      "bytes": 3376,
-      "path": "dynamic/认知/2026-10-19 12-57-42 虚拟存在的主动选择银翼杀手联动引发的深层自述_87017c3caaca.md",
-      "sha256": "89a6db499f2e5721fc290a7d59f70a235cd1dc91bf87c9ddabaad5fdfdcaeadb"
-    },
-    {
       "bytes": 2556,
       "path": "dynamic/认知/2026-11-03 17-20-26 凡丁关于宏大叙事漂泊与人生形态的深夜思考_f685f5eefdf7.md",
       "sha256": "09153d60d4237ce5da940cb7db56d3517410c86f43764aa35e334a4c1bcc38e7"
@@ -2643,11 +2643,11 @@
       "sha256": "61a680d96b68daba5d6e977620448defb840cdd178062b9508da1db11e8832ac"
     }
   ],
-  "generated_at": "2026-12-31T16:26:26+00:00",
+  "generated_at": "2026-12-31T22:26:34+00:00",
   "path_prefix": "ombre",
   "repo": "zhaoyan031218-sketch/gojo-brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1058836
+  "total_bytes": 1058837
 }
